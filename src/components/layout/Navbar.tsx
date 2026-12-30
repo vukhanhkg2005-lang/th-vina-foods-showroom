@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { motion, useScroll, useSpring } from 'motion/react';
 import { Check, Database, Menu, Phone, RefreshCw, Unplug, X } from 'lucide-react';
+import { BrandLogo } from '@/components/common/BrandLogo';
 import type { CompanyConfig } from '@/types/catalog';
 import type { SyncState } from '@/services/sheetSync';
 
@@ -59,8 +60,8 @@ export function Navbar({
 
   const navItems = [
     { label: 'Sân khấu chủ lực', href: '#may-chu-luc' },
-    { label: 'Sàn trưng bày thực tế', href: '#san-trung-bay' },
-    { label: `12 Nhóm thiết bị (${productCount})`, href: '#danh-muc' },
+    { label: 'Chuẩn kỹ thuật', href: '#thong-so-chuan' },
+    { label: `Danh sách ${productCount} thiết bị`, href: '#danh-muc' },
     { label: 'Hệ thống 2 miền', href: '#lien-he' },
   ];
 
@@ -82,23 +83,12 @@ export function Navbar({
       }`}
     >
       <div className="mx-auto flex h-16 max-w-[1400px] items-center justify-between gap-4 px-4 sm:h-[68px] sm:px-8">
-        {/* Architectural Brand Wordmark */}
+        {/* Modern Youthful Brand Identity */}
         <a
           href="#may-chu-luc"
-          className="group flex items-center gap-3.5 text-[#F4F0E8] focus-visible:outline-[#D95D24]"
+          className="group flex items-center text-[#F4F0E8] focus-visible:outline-[#D95D24]"
         >
-          <span className="relative flex h-9 w-9 items-center justify-center border border-white/20 bg-[#16181D] font-industrial text-base font-extrabold tracking-wider text-[#F4F0E8] transition-colors group-hover:border-[#D95D24]">
-            TH
-            <span className="absolute -top-1 -right-1 h-2 w-2 bg-[#D95D24]" />
-          </span>
-          <div className="leading-none">
-            <div className="font-industrial text-lg font-bold tracking-wide text-[#F4F0E8] sm:text-xl">
-              {company.shortBrand}
-            </div>
-            <div className="tabular-specs mt-0.5 text-[10px] text-[#8E8A82]">
-              MST {company.taxCode}
-            </div>
-          </div>
+          <BrandLogo theme="dark" taxCode={company.taxCode} />
         </a>
 
         {/* Minimal Architectural Nav Links */}

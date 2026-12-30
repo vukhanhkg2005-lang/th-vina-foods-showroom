@@ -1,13 +1,15 @@
+import { useState } from 'react';
+import { CatalogListDirectory } from '@/components/catalog/CatalogListDirectory';
 import { HeroFlagshipStage } from '@/components/hero/HeroFlagshipStage';
 import { TelemetryStrip } from '@/components/hero/TelemetryStrip';
-import { CatalogOverviewPreview } from '@/components/layout/CatalogOverviewPreview';
+import { Footer } from '@/components/layout/Footer';
 import { Navbar } from '@/components/layout/Navbar';
+import { ProductDetailDrawer } from '@/components/product/ProductDetailDrawer';
 import { useCatalog } from '@/hooks/useCatalog';
 import { useSmoothScroll } from '@/hooks/useSmoothScroll';
+import type { Product } from '@/types/catalog';
 
 export function App() {
-  useSmoothScroll(false);
-
   const {
     company,
     categories,
@@ -19,6 +21,17 @@ export function App() {
     disconnectSheet,
     refreshFromSheet,
   } = useCatalog();
+
+  const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
+  const [drawerContextList, setDrawerContextList] = useState<Product[]>([]);
+
+  // Tạm dừng cuộn trang nền khi đang mở ngăn kéo thông số thiết bị
+  useSmoothScroll(Boolean(selectedProduct));
+
+  const handleOpenProduct = (product: Product, contextList?: Product[]) => {
+    setDrawerContextList(contextList && contextList.length > 0 ? contextList : products);
+    setSelectedProduct(product);
+  };
 
   return (
     <div className="grain-overlay min-h-screen overflow-x-clip bg-[#EFEAE1] text-[#141416]">
@@ -45,6 +58,7 @@ export function App() {
           products={products}
           company={company}
           totalCategories={categories.length}
+          onInspectProduct={(p) => handleOpenProduct(p, products)}
         />
 
         <TelemetryStrip
@@ -53,12 +67,24 @@ export function App() {
           categoryCount={categories.length}
         />
 
-        <CatalogOverviewPreview
+        <CatalogListDirectory
           categories={categories}
           products={products}
           company={company}
+          onSelectProduct={handleOpenProduct}
         />
+
+        <Footer company={company} />
       </main>
+
+      <ProductDetailDrawer
+        product={selectedProduct}
+        categories={categories}
+        filteredList={drawerContextList.length > 0 ? drawerContextList : products}
+        company={company}
+        onClose={() => setSelectedProduct(null)}
+        onSelectProduct={(next) => setSelectedProduct(next)}
+      />
     </div>
   );
 }

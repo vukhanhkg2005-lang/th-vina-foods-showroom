@@ -28,6 +28,7 @@ interface HeroFlagshipStageProps {
   products: Product[];
   company: CompanyConfig;
   totalCategories: number;
+  onInspectProduct?: (product: Product) => void;
 }
 
 const MECHANICAL_EASE: [number, number, number, number] = [0.16, 1, 0.3, 1];
@@ -44,6 +45,7 @@ export function HeroFlagshipStage({
   products,
   company,
   totalCategories,
+  onInspectProduct,
 }: HeroFlagshipStageProps) {
   const sectionRef = useRef<HTMLElement | null>(null);
 
@@ -349,11 +351,21 @@ export function HeroFlagshipStage({
                 )}
               </button>
 
+              {onInspectProduct && (
+                <button
+                  type="button"
+                  onClick={() => onInspectProduct(activeProduct)}
+                  className="border border-white/18 bg-white/[0.04] px-4 py-3.5 text-xs font-semibold text-[#F4F0E8] transition-colors hover:border-[#D95D24] hover:bg-white/[0.09]"
+                >
+                  Bảng thông số đầy đủ
+                </button>
+              )}
+
               <a
                 href="#danh-muc"
                 className="px-2 py-2 text-xs font-medium text-[#A9A39A] underline decoration-white/25 underline-offset-4 transition-colors hover:text-white hover:decoration-[#D95D24]"
               >
-                Xem đủ {totalCategories} danh mục ({products.length} máy)
+                Tra cứu toàn bộ {products.length} máy ({totalCategories} nhóm)
               </a>
             </div>
           </div>

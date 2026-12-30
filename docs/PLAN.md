@@ -24,13 +24,12 @@ Dự án được triển khai tuần tự theo từng bước (Phase-by-Phase) 
 
 ---
 
-## Bước 3: Khu Vực Showroom 12 Danh Mục, Bộ Lọc Thực Tế & Ngăn Kéo Chi Tiết Thiết Bị
-- [ ] Xây dựng **Bento Category Navigator (kiểu Sonu Studio)** cho 12 nhóm thiết bị làm bánh & chế biến thực phẩm.
-- [ ] Xây dựng thanh tìm kiếm tiếng Việt không dấu & bộ lọc thông minh sát thực tế:
-  - Lọc theo nguồn điện (`Điện gia đình 220V` vs `Điện công nghiệp 380V`).
-  - Lọc theo mô hình đầu tư (*Tiệm bánh ngọt & Cafe*, *Lò bánh mì chuyên nghiệp*, *Bếp bánh bao & Thực phẩm*).
-- [ ] Xây dựng công tắc chuyển đổi 2 chế độ xem: **Showroom Card View** và **Bảng Tra Cứu Kỹ Thuật Nhanh (Quick Spec Index)** cho khách sỉ B2B.
-- [ ] Xây dựng **Slide-Over Spec Drawer (kiểu Aperture + Autoforge)** với các nút chọn biến thể quy cách (tactile pills kiểu *Work Louder*) mà không làm mất vị trí cuộn trang.
+## Bước 3: Danh Sách 70 Sản Phẩm Tương Tác (List Directory), Lọc 12 Nhóm / Điện Áp & Ngăn Kéo Chi Tiết (`HOÀN THÀNH`)
+- [x] Thiết kế lại bộ nhận diện Logo **TH VINA FOODS** (`BrandLogo.tsx` & `favicon.svg`) hiện đại, trẻ trung, năng động.
+- [x] Xử lý bảo toàn 100% phần thân giữa cho toàn bộ 70 ảnh sản phẩm riêng biệt (`repair_all_70_solid_cutouts.py`), triệt tiêu hoàn toàn lỗi thủng/đen giữa máy và đảm bảo mỗi máy dùng đúng ảnh riêng từ Catalog.
+- [x] Thay thế bố cục phân khu tĩnh bằng **Danh sách 70 thiết bị tương tác dạng List (`CatalogListDirectory.tsx`)** kèm chuyển đổi *Dạng List* / *2 Cột lớn*.
+- [x] Xây dựng thanh lọc dính (Sticky Filter Bar): lọc trực tiếp 12 nhóm thiết bị, tìm kiếm tiếng Việt không dấu và lọc nguồn điện (`Điện gia đình 220V`, `Điện công nghiệp 380V`, `Dùng Gas LPG`).
+- [x] Xây dựng **Slide-Over Product Detail Drawer (`ProductDetailDrawer.tsx`)**: bấm chọn bất kỳ 1 trong 70 sản phẩm đều mở ngay ngăn kéo thông số đầy đủ, chọn quy cách biến thể, nút tiến/lùi giữa 70 máy và nhận báo giá Zalo 1 chạm.
 
 ---
 
