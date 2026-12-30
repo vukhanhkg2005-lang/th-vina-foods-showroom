@@ -1,0 +1,134 @@
+[
+  {
+    "id": "lo-nuong-banh",
+    "order": 1,
+    "name": "Lò Nướng Bánh Tầng & Đối Lưu",
+    "shortName": "Lò Nướng Bánh",
+    "tagline": "Nhiệt chuẩn 0–300°C cho tiệm bánh ngọt, pizza & bánh mì",
+    "description": "Tổng hợp các dòng lò nướng tầng (điện & gas LPG từ 1 đến 9 khay) và lò nướng đối lưu phun sương (5–10 khay) thương hiệu Southstar, GMB, Arble — nướng đồng đều bánh bông lan, bánh trung thu, pizza, sandwich và sấy thực phẩm.",
+    "image": "/images/categories/lo-nuong-banh.webp",
+    "accentBadge": "18 Cấu hình · Điện 220V/380V & Gas",
+    "defaultUseCases": ["tiem-banh-ngot", "xuong-banh-mi", "bep-nha-hang"]
+  },
+  {
+    "id": "may-danh-kem",
+    "order": 2,
+    "name": "Máy Đánh Kem Chuyên Dụng 7 Lít",
+    "shortName": "Máy Đánh Kem 7L",
+    "tagline": "Đánh bông mịn kem tươi, bơ & trứng cho tiệm bánh sinh nhật",
+    "description": "Các dòng máy để bàn 7 lít công suất 500W–650W đi kèm bộ 3 càng Inox chuyên dụng (lồng cầu đánh kem/trứng, càng chân vịt trộn nhân, càng xoắn trộn bột nhẹ), vận hành êm ái trên nguồn điện gia đình 220V.",
+    "image": "/images/categories/may-danh-kem.webp",
+    "accentBadge": "4 Mẫu · Điện 220V · 3 Càng Đa Năng",
+    "defaultUseCases": ["tiem-banh-ngot", "cafe-tra-sua"]
+  },
+  {
+    "id": "may-danh-trung",
+    "order": 3,
+    "name": "Máy Đánh Trứng Công Nghiệp 10L – 40L",
+    "shortName": "Máy Đánh Trứng",
+    "tagline": "Dung tích 10L đến 40L cho xưởng cốt bánh bông lan & nhân bánh",
+    "description": "Dòng máy đánh trứng và trộn đa năng thân gang/thép đúc vững chắc, dung tích cối Inox từ 10 – 15 – 20 – 30 – 40 lít với 3 tốc độ truyền động bánh răng bền bỉ.",
+    "image": "/images/categories/may-danh-trung.webp",
+    "accentBadge": "8 Mẫu · 10L – 40L · Điện 220V",
+    "defaultUseCases": ["tiem-banh-ngot", "bep-nha-hang"]
+  },
+  {
+    "id": "tu-trung-bay-banh-kem",
+    "order": 4,
+    "name": "Tủ Trưng Bày Bánh Kem Lốc SECOP Đức",
+    "shortName": "Tủ Trưng Bày Bánh",
+    "tagline": "Kính sấy trong suốt không đọng sương, tiết kiệm 30% điện năng",
+    "description": "Tủ trưng bày bánh sinh nhật & pastry từ 2 tầng mini để bàn đến 3–5 tầng (ngang 1.2m / 1.5m / 1.8m). Trang bị máy nén khí SECOP nhập khẩu Đức, ống tản nhiệt 100% đồng nguyên chất và công nghệ sấy kính 5 mặt.",
+    "image": "/images/categories/tu-trung-bay-banh-kem.webp",
+    "accentBadge": "8 Mẫu · Lốc SECOP Đức · 2~10°C",
+    "defaultUseCases": ["tiem-banh-ngot", "cafe-tra-sua"]
+  },
+  {
+    "id": "tu-mat-bao-quan",
+    "order": 5,
+    "name": "Tủ Mát Bảo Quản Bếp Bánh",
+    "shortName": "Tủ Mát Bảo Quản",
+    "tagline": "Giữ ẩm chuẩn 2~10°C bảo quản cốt bánh, kem tươi & nguyên liệu",
+    "description": "Tủ mát cánh kính 2 cánh và 3 cánh chuyên dụng cho khu bếp bánh & F&B, sử dụng lốc lạnh SECOP (Đức) kết hợp hệ thống sấy kính & sấy viền cửa chống đọng nước tuyệt đối.",
+    "image": "/images/categories/tu-mat-bao-quan.webp",
+    "accentBadge": "4 Mẫu · 2–3 Cánh · Lốc SECOP Đức",
+    "defaultUseCases": ["tiem-banh-ngot", "cafe-tra-sua", "bep-nha-hang"]
+  },
+  {
+    "id": "lo-xoay-cong-nghiep",
+    "order": 6,
+    "name": "Lò Xoay Nướng Bánh Mì Công Suất Lớn",
+    "shortName": "Lò Xoay Công Nghiệp",
+    "tagline": "Nướng hàng loạt 5 đến 64 khay với độ chín vàng đồng nhất 100%",
+    "description": "Hệ thống lò xoay xe đẩy tích hợp phun sương tự động cho vỏ bánh mì giòn rụm, nở đều mọi vị trí khay — giải pháp chủ lực cho lò bánh mì truyền thống, siêu thị và nhà máy thực phẩm.",
+    "image": "/images/categories/lo-xoay-cong-nghiep.webp",
+    "accentBadge": "3 Dòng · 5 – 64 Khay · Phun Sương",
+    "defaultUseCases": ["xuong-banh-mi"]
+  },
+  {
+    "id": "may-tron-bot",
+    "order": 7,
+    "name": "Máy Trộn Bột Mì & Bột Đặc",
+    "shortName": "Máy Trộn Bột",
+    "tagline": "Nhào bột khỏe, 2 tốc độ kèm đảo chiều cho mẻ bột từ 1kg đến 25kg",
+    "description": "Đầy đủ máy trộn bột xoắn ốc nhập khẩu (10L–30L, công nghiệp JCH/SM) và máy trộn bột lồng quay Inox Việt Nam — giúp khối bột tới mịn, đàn hồi chuẩn gluten mà không bị nóng bột.",
+    "image": "/images/categories/may-tron-bot.webp",
+    "accentBadge": "6 Mẫu · 1kg – 25kg Bột Khô",
+    "defaultUseCases": ["xuong-banh-mi", "banh-bao-thuc-pham"]
+  },
+  {
+    "id": "may-chia-bot",
+    "order": 8,
+    "name": "Máy Chia Bột & Vo Tròn Tự Động",
+    "shortName": "Máy Chia Bột",
+    "tagline": "Chia đều 30–36 phần bột trong vài giây, chuẩn định lượng từng gram",
+    "description": "Gồm máy chia bột cơ tay 36 phần, máy chia bột điện thủy lực 36 phần và máy chia kết hợp vo tròn tự động 30 phần (30–180g/phần), khay tiếp xúc thực phẩm Inox sạch bền.",
+    "image": "/images/categories/may-chia-bot.webp",
+    "accentBadge": "3 Mẫu · 30–36 Phần/Mẻ",
+    "defaultUseCases": ["xuong-banh-mi", "banh-bao-thuc-pham"]
+  },
+  {
+    "id": "may-ve-bot",
+    "order": 9,
+    "name": "Máy Vê Bột Tạo Hình Bánh Mì",
+    "shortName": "Máy Vê Bột",
+    "tagline": "Năng suất bằng 5 thợ lành nghề, tạo hình ổ bánh đồng đều chặt ruột",
+    "description": "Các dòng máy vê bột 1 người vận hành, máy vê băng tải dài 2.2m và máy vê bột nhập khẩu thân đúc đầm chắc — ép hết bọt khí dư và cuộn chặt khối bột bánh mì Việt Nam / baguette.",
+    "image": "/images/categories/may-ve-bot.webp",
+    "accentBadge": "3 Mẫu · Điện 220V · Băng Tải Dài",
+    "defaultUseCases": ["xuong-banh-mi"]
+  },
+  {
+    "id": "may-can-bot",
+    "order": 10,
+    "name": "Máy Cán Bột Ngàn Lớp & Vỏ Bánh",
+    "shortName": "Máy Cán Bột",
+    "tagline": "Cán mỏng mịn bột croissant, bánh pía, bánh bao & đế pizza",
+    "description": "Từ máy cán bột mini để bàn FKM220, máy cán Việt Nam đến máy cán băng tải đảo chiều để bàn & dáng đứng công nghiệp (FDD-T / FDD-F) cho lớp bột mỏng đều không rách.",
+    "image": "/images/categories/may-can-bot.webp",
+    "accentBadge": "4 Mẫu · Để Bàn & Đứng Đảo Chiều",
+    "defaultUseCases": ["tiem-banh-ngot", "xuong-banh-mi", "banh-bao-thuc-pham"]
+  },
+  {
+    "id": "tu-hap-banh-bao",
+    "order": 11,
+    "name": "Tủ Hấp Bánh Bao & Thực Phẩm Công Nghiệp",
+    "shortName": "Tủ Hấp Bánh Bao",
+    "tagline": "Tủ kính trưng bày giữ nóng & tủ Inox 304 hấp sống 20–30 phút/mẻ",
+    "description": "Bao gồm dòng tủ kính 5 khay trưng bày giữ nóng tại quầy và tủ hấp sống công nghiệp Inox 304 (6–12 khay) có phao cấp nước tự động, tự ngắt nhiệt an toàn — hấp bánh bao, giò chả, xôi, hải sản.",
+    "image": "/images/categories/tu-hap-banh-bao.webp",
+    "accentBadge": "3 Dòng · 5 – 12 Khay · Tự Ngắt Nhiệt",
+    "defaultUseCases": ["banh-bao-thuc-pham", "bep-nha-hang", "cafe-tra-sua"]
+  },
+  {
+    "id": "thiet-bi-phu-kien-che-bien",
+    "order": 12,
+    "name": "Thiết Bị Phụ Trợ Hoàn Thiện & Chế Biến",
+    "shortName": "Thiết Bị Phụ Trợ",
+    "tagline": "Máy chà láng bánh kem, máy cắt sandwich, bếp chiên & máy cắt thịt",
+    "description": "Bộ thiết bị hoàn thiện giúp tối ưu nhân sự trong tiệm bánh và bếp ăn: máy chà láng kem sinh nhật bàn xoay 36cm, máy cắt lát sandwich 25–31 lưỡi, bếp chiên nhúng Inox 6L–12L và máy thái thịt cầm tay.",
+    "image": "/images/categories/thiet-bi-phu-kien-che-bien.webp",
+    "accentBadge": "6 Mẫu · Điện 220V Tiện Dụng",
+    "defaultUseCases": ["tiem-banh-ngot", "cafe-tra-sua", "bep-nha-hang"]
+  }
+]

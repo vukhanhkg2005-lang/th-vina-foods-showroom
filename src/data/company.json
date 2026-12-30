@@ -1,0 +1,59 @@
+{
+  "companyName": "CÔNG TY TNHH TH VINA FOODS",
+  "internationalName": "TH VINA FOODS LTD., CO",
+  "shortBrand": "TH VINA FOODS",
+  "taxCode": "0317851345",
+  "legalRepresentative": "Nguyễn Chiến Thắng",
+  "tagline": "Giải Pháp Thiết Bị Làm Bánh & Chế Biến Thực Phẩm Chuẩn Công Nghiệp",
+  "hotline": "0917133702",
+  "hotlineDisplay": "0917 133 702",
+  "zaloPhone": "0917133702",
+  "email": "contact@thvinafoods.vn",
+  "workingHours": "08:00 – 18:00 (Thứ 2 – Thứ 7)",
+  "priceDefaultLabel": "Liên hệ nhận báo giá",
+  "googleSheetId": "",
+  "offices": [
+    {
+      "id": "hcm-hq",
+      "title": "Trụ Sở Chính TP. Hồ Chí Minh",
+      "taxCode": "0317851345",
+      "address": "145/10/17 TL13, Phường An Phú Đông, Quận 12, TP. Hồ Chí Minh",
+      "region": "Miền Nam",
+      "mapQuery": "145/10/17 TL13, An Phú Đông, Quận 12, Hồ Chí Minh"
+    },
+    {
+      "id": "hn-rep",
+      "title": "Văn Phòng Đại Diện Hà Nội",
+      "taxCode": "0317851345-001",
+      "address": "Số 4, hẻm 475/20/77 đường Nguyễn Trãi, Tổ 16, Phường Hạ Đình, Quận Thanh Xuân, TP. Hà Nội",
+      "region": "Miền Bắc",
+      "mapQuery": "475 Nguyễn Trãi, Hạ Đình, Thanh Xuân, Hà Nội"
+    }
+  ],
+  "telemetryMetrics": [
+    {
+      "value": "0–300",
+      "unit": "°C",
+      "label": "Dải nhiệt chuẩn xác",
+      "detail": "Gia nhiệt đối lưu & bức xạ kép giúp bánh chín đều mọi khay"
+    },
+    {
+      "value": "-30",
+      "unit": "%",
+      "label": "Tiết kiệm điện năng",
+      "detail": "Lốc lạnh SECOP (Đức) kết hợp dàn tản nhiệt 100% đồng nguyên chất"
+    },
+    {
+      "value": "304",
+      "unit": "INOX",
+      "label": "Thép chuẩn thực phẩm",
+      "detail": "Chống ăn mòn, an toàn vệ sinh & bền bỉ trong môi trường bếp nóng ẩm"
+    },
+    {
+      "value": "70",
+      "unit": "+ MẪU",
+      "label": "Trọn bộ 12 danh mục",
+      "detail": "Đáp ứng từ tiệm bánh thủ công điện 220V đến dây chuyền xưởng 380V"
+    }
+  ]
+}

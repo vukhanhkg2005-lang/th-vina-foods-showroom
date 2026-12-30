@@ -1,0 +1,3806 @@
+[
+  {
+    "id": "lo-southstar-1-tang-1-khay-yxd-10ac",
+    "sku": "YXD-10AC",
+    "name": "Lò Nướng Southstar 1 Tầng 1 Khay",
+    "categoryId": "lo-nuong-banh",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/lo-southstar-1-tang-1-khay-yxd-10ac.webp",
+    "voltage": "220V",
+    "powerKw": 3.0,
+    "powerLabel": "3.0 kW (3000W)",
+    "dimensions": "920 × 560 × 460 mm",
+    "capacityLabel": "1 khay (40×60 cm)",
+    "useCases": [
+      "tiem-banh-ngot",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "Dùng điện gia đình 220V tiện lợi",
+      "2 giàn nhiệt trên – dưới độc lập 0–300°C",
+      "Phù hợp tiệm bánh online & cafe nhỏ"
+    ],
+    "specs": [
+      {
+        "label": "Số khay",
+        "value": "1 khay chuẩn 40 × 60 cm"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V / 50Hz"
+      },
+      {
+        "label": "Công suất",
+        "value": "3000W (3.0 kW)"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "920 × 560 × 460 mm"
+      },
+      {
+        "label": "Thương hiệu",
+        "value": "Southstar"
+      }
+    ]
+  },
+  {
+    "id": "lo-gmb-1-tang-1-khay-dfl-11",
+    "sku": "DFL-11",
+    "name": "Lò Nướng GMB 1 Tầng 1 Khay DFL-11",
+    "categoryId": "lo-nuong-banh",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/lo-gmb-1-tang-1-khay-dfl-11.webp",
+    "voltage": "220V",
+    "powerKw": 4.0,
+    "powerLabel": "4.0 kW (4000W)",
+    "dimensions": "920 × 560 × 440 mm",
+    "capacityLabel": "1 khay (40×60 cm)",
+    "useCases": [
+      "tiem-banh-ngot",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "Gia nhiệt nhanh công suất 4000W",
+      "Bảng điều khiển cơ bền bỉ dễ thao tác",
+      "Cửa kính chịu nhiệt kèm đèn chiếu sáng buồng nướng"
+    ],
+    "specs": [
+      {
+        "label": "Số khay",
+        "value": "1 khay chuẩn 40 × 60 cm"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V / 50Hz"
+      },
+      {
+        "label": "Công suất",
+        "value": "4000W (4.0 kW)"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "920 × 560 × 440 mm"
+      },
+      {
+        "label": "Thương hiệu",
+        "value": "GMB (Gooden Machines Bakery)"
+      }
+    ]
+  },
+  {
+    "id": "lo-gmb-1-tang-1-khay-acl-11dh",
+    "sku": "ACL-11DH",
+    "name": "Lò Nướng GMB 1 Tầng 1 Khay Điện Tử ACL-11DH",
+    "categoryId": "lo-nuong-banh",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/lo-gmb-1-tang-1-khay-acl-11dh.webp",
+    "voltage": "220V",
+    "powerKw": 4.0,
+    "powerLabel": "4.0 kW (4000W)",
+    "dimensions": "940 × 580 × 390 mm",
+    "capacityLabel": "1 khay (40×60 cm)",
+    "useCases": [
+      "tiem-banh-ngot",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "Bảng điều khiển điện tử hiển thị nhiệt chính xác",
+      "Thiết kế mỏng gọn 390mm tiết kiệm mặt bàn",
+      "Giữ nhiệt ổn định cho bánh bông lan & macaron"
+    ],
+    "specs": [
+      {
+        "label": "Số khay",
+        "value": "1 khay chuẩn 40 × 60 cm"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V / 50Hz"
+      },
+      {
+        "label": "Công suất",
+        "value": "4000W (4.0 kW)"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "940 × 580 × 390 mm"
+      },
+      {
+        "label": "Bảng điều khiển",
+        "value": "Điện tử kỹ thuật số"
+      }
+    ]
+  },
+  {
+    "id": "lo-southstar-1-tang-2-khay-yxd-20c",
+    "sku": "YXD-20C",
+    "name": "Lò Nướng Southstar 1 Tầng 2 Khay YXD-20C",
+    "categoryId": "lo-nuong-banh",
+    "price": null,
+    "status": "active",
+    "featured": true,
+    "image": "/images/products/lo-southstar-1-tang-2-khay-yxd-20c.webp",
+    "voltage": "220V/380V",
+    "powerKw": 6.6,
+    "powerLabel": "6.6 kW (6600W)",
+    "dimensions": "1220 × 782 × 530 mm",
+    "capacityLabel": "2 khay (40×60 cm)",
+    "useCases": [
+      "tiem-banh-ngot",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "Mẫu lò quốc dân cho tiệm bánh sinh nhật & bánh ngọt",
+      "Lắp đặt linh hoạt điện 1 pha 220V hoặc 3 pha 380V",
+      "Buồng nướng rộng đặt vừa 2 khay 40×60 cm song song"
+    ],
+    "specs": [
+      {
+        "label": "Số khay",
+        "value": "2 khay chuẩn 40 × 60 cm"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V hoặc 380V"
+      },
+      {
+        "label": "Công suất",
+        "value": "6600W (6.6 kW)"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "1220 × 782 × 530 mm"
+      },
+      {
+        "label": "Thương hiệu",
+        "value": "Southstar"
+      }
+    ],
+    "variants": [
+      {
+        "id": "220v",
+        "label": "Điện 1 Pha 220V",
+        "sku": "YXD-20C-220",
+        "voltage": "220V",
+        "powerKw": 6.6
+      },
+      {
+        "id": "380v",
+        "label": "Điện 3 Pha 380V",
+        "sku": "YXD-20C-380",
+        "voltage": "380V",
+        "powerKw": 6.6
+      }
+    ]
+  },
+  {
+    "id": "lo-southstar-1-tang-2-khay-yxd-20ci",
+    "sku": "YXD-20CI",
+    "name": "Lò Nướng Southstar 1 Tầng 2 Khay Bảng Điện Tử YXD-20CI",
+    "categoryId": "lo-nuong-banh",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/lo-southstar-1-tang-2-khay-yxd-20ci.webp",
+    "voltage": "220V/380V",
+    "powerKw": 6.6,
+    "powerLabel": "6.6 kW (6600W)",
+    "dimensions": "1220 × 782 × 530 mm",
+    "capacityLabel": "2 khay (40×60 cm)",
+    "useCases": [
+      "tiem-banh-ngot",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "Bảng điều khiển điện tử hẹn giờ & kiểm soát nhiệt từng độ",
+      "Mặt kính lớn quan sát độ nở bánh trực quan",
+      "Tùy chọn đấu nối 220V hoặc 380V"
+    ],
+    "specs": [
+      {
+        "label": "Số khay",
+        "value": "2 khay chuẩn 40 × 60 cm"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V hoặc 380V"
+      },
+      {
+        "label": "Công suất",
+        "value": "6600W (6.6 kW)"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "1220 × 782 × 530 mm"
+      },
+      {
+        "label": "Bảng điều khiển",
+        "value": "Điện tử thông minh"
+      }
+    ],
+    "variants": [
+      {
+        "id": "220v",
+        "label": "Điện 1 Pha 220V",
+        "sku": "YXD-20CI-220",
+        "voltage": "220V",
+        "powerKw": 6.6
+      },
+      {
+        "id": "380v",
+        "label": "Điện 3 Pha 380V",
+        "sku": "YXD-20CI-380",
+        "voltage": "380V",
+        "powerKw": 6.6
+      }
+    ]
+  },
+  {
+    "id": "lo-gas-southstar-1-tang-2-khay-yxy-20a",
+    "sku": "YXY-20A",
+    "name": "Lò Nướng Gas Southstar 1 Tầng 2 Khay YXY-20A",
+    "categoryId": "lo-nuong-banh",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/lo-gas-southstar-1-tang-2-khay-yxy-20a.webp",
+    "voltage": "Gas + 220V",
+    "powerKw": 0.1,
+    "powerLabel": "100W + Gas LPG",
+    "dimensions": "1400 × 990 × 770 mm",
+    "capacityLabel": "2 khay (40×60 cm)",
+    "useCases": [
+      "tiem-banh-ngot",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "Giải pháp tối ưu cho mặt bằng điện yếu (chỉ tốn 100W nuôi mạch)",
+      "Sử dụng bình Gas dân dụng LPG tiết kiệm",
+      "Lên nhiệt cực nhanh và giữ hơi ẩm bánh tốt"
+    ],
+    "specs": [
+      {
+        "label": "Số khay",
+        "value": "2 khay chuẩn 40 × 60 cm"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nhiên liệu chính",
+        "value": "Gas dân dụng (LPG)"
+      },
+      {
+        "label": "Điện nuôi bảng mạch",
+        "value": "220V · 100W"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "1400 × 990 × 770 mm"
+      }
+    ]
+  },
+  {
+    "id": "lo-southstar-2-tang-4-khay-yxd-40c",
+    "sku": "YXD-40C",
+    "name": "Lò Nướng Southstar 2 Tầng 4 Khay YXD-40C",
+    "categoryId": "lo-nuong-banh",
+    "price": null,
+    "status": "active",
+    "featured": true,
+    "image": "/images/products/lo-southstar-2-tang-4-khay-yxd-40c.webp",
+    "voltage": "220V/380V",
+    "powerKw": 13.2,
+    "powerLabel": "13.2 kW (13200W)",
+    "dimensions": "1220 × 782 × 1260 mm",
+    "capacityLabel": "4 khay (40×60 cm)",
+    "useCases": [
+      "tiem-banh-ngot",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "2 tầng nướng hoàn toàn độc lập — nướng 2 loại bánh khác nhiệt cùng lúc",
+      "Trang bị bánh xe chịu lực dễ di chuyển trong bếp",
+      "Cân bằng hoàn hảo giữa diện tích sàn và sản lượng"
+    ],
+    "specs": [
+      {
+        "label": "Số khay",
+        "value": "4 khay (2 tầng × 2 khay 40×60 cm)"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V hoặc 380V"
+      },
+      {
+        "label": "Công suất",
+        "value": "13200W (13.2 kW)"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "1220 × 782 × 1260 mm"
+      }
+    ],
+    "variants": [
+      {
+        "id": "220v",
+        "label": "Đấu Điện 220V",
+        "sku": "YXD-40C-220",
+        "voltage": "220V",
+        "powerKw": 13.2
+      },
+      {
+        "id": "380v",
+        "label": "Đấu Điện 3 Pha 380V",
+        "sku": "YXD-40C-380",
+        "voltage": "380V",
+        "powerKw": 13.2
+      }
+    ]
+  },
+  {
+    "id": "lo-gas-southstar-2-tang-4-khay-yxy-40a",
+    "sku": "YXY-40A",
+    "name": "Lò Nướng Gas Southstar 2 Tầng 4 Khay YXY-40A",
+    "categoryId": "lo-nuong-banh",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/lo-gas-southstar-2-tang-4-khay-yxy-40a.webp",
+    "voltage": "Gas + 220V",
+    "powerKw": 0.2,
+    "powerLabel": "200W + Gas LPG",
+    "dimensions": "1400 × 990 × 1450 mm",
+    "capacityLabel": "4 khay (40×60 cm)",
+    "useCases": [
+      "tiem-banh-ngot",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "Vận hành bằng Gas LPG không cần hạ tầng điện 3 pha",
+      "2 buồng đốt độc lập đánh lửa tự động an toàn",
+      "Nướng bánh trung thu, bánh bông lan, cơm niêu cực đều"
+    ],
+    "specs": [
+      {
+        "label": "Số khay",
+        "value": "4 khay (40 × 60 cm)"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nhiên liệu",
+        "value": "Gas dân dụng LPG + Điện 220V (200W)"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "1400 × 990 × 1450 mm"
+      }
+    ]
+  },
+  {
+    "id": "lo-southstar-3-tang-6-khay-yxd-60c",
+    "sku": "YXD-60C",
+    "name": "Lò Nướng Southstar 3 Tầng 6 Khay YXD-60C",
+    "categoryId": "lo-nuong-banh",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/lo-southstar-3-tang-6-khay-yxd-60c.webp",
+    "voltage": "380V",
+    "powerKw": 19.8,
+    "powerLabel": "19.8 kW (19800W)",
+    "dimensions": "1350 × 955 × 1640 mm",
+    "capacityLabel": "6 khay (40×60 cm)",
+    "useCases": [
+      "tiem-banh-ngot",
+      "xuong-banh-mi",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "3 tầng độc lập năng suất lớn cho xưởng bánh ngọt & bánh trung thu",
+      "Thân vỏ Inox dày cách nhiệt bông thủy tinh chống thất thoát nhiệt",
+      "Vận hành ổn định trên lưới điện công nghiệp 380V"
+    ],
+    "specs": [
+      {
+        "label": "Số khay",
+        "value": "6 khay (3 tầng × 2 khay 40×60 cm)"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "380V (3 Pha)"
+      },
+      {
+        "label": "Công suất",
+        "value": "19800W (19.8 kW)"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "1350 × 955 × 1640 mm"
+      }
+    ]
+  },
+  {
+    "id": "lo-gas-southstar-3-tang-6-khay-yxy-60a",
+    "sku": "YXY-60A",
+    "name": "Lò Nướng Gas Southstar 3 Tầng 6 Khay YXY-60A",
+    "categoryId": "lo-nuong-banh",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/lo-gas-southstar-3-tang-6-khay-yxy-60a.webp",
+    "voltage": "Gas + 220V",
+    "powerKw": 0.3,
+    "powerLabel": "300W + Gas LPG",
+    "dimensions": "1400 × 990 × 1790 mm",
+    "capacityLabel": "6 khay (40×60 cm)",
+    "useCases": [
+      "tiem-banh-ngot",
+      "xuong-banh-mi"
+    ],
+    "highlights": [
+      "Năng suất lớn 6 khay không phụ thuộc điện 3 pha",
+      "Tiết kiệm chi phí vận hành giờ cao điểm",
+      "Cảm biến ngắt gas tự động an toàn"
+    ],
+    "specs": [
+      {
+        "label": "Số khay",
+        "value": "6 khay (40 × 60 cm)"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nhiên liệu",
+        "value": "Gas dân dụng LPG + Điện 220V (300W)"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "1400 × 990 × 1790 mm"
+      }
+    ]
+  },
+  {
+    "id": "lo-southstar-3-tang-9-khay-yxd-90c",
+    "sku": "YXD-90C",
+    "name": "Lò Nướng Southstar 3 Tầng 9 Khay YXD-90C",
+    "categoryId": "lo-nuong-banh",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/lo-southstar-3-tang-9-khay-yxd-90c.webp",
+    "voltage": "380V",
+    "powerKw": 24.0,
+    "powerLabel": "24.0 kW (24000W)",
+    "dimensions": "1650 × 860 × 1540 mm",
+    "capacityLabel": "9 khay (40×60 cm)",
+    "useCases": [
+      "tiem-banh-ngot",
+      "xuong-banh-mi"
+    ],
+    "highlights": [
+      "Sức chứa cực đại 9 khay (mỗi tầng 3 khay ngang)",
+      "Chuyên trị mùa cao điểm bánh trung thu, bánh quy & bông lan xưởng lớn",
+      "Thanh nhiệt Inox chịu nhiệt tuổi thọ cao"
+    ],
+    "specs": [
+      {
+        "label": "Số khay",
+        "value": "9 khay (3 tầng × 3 khay 40×60 cm)"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "380V (3 Pha)"
+      },
+      {
+        "label": "Công suất",
+        "value": "24000W (24.0 kW)"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "1650 × 860 × 1540 mm"
+      }
+    ]
+  },
+  {
+    "id": "lo-gas-southstar-3-tang-9-khay-yxy-90a",
+    "sku": "YXY-90A",
+    "name": "Lò Nướng Gas Southstar 3 Tầng 9 Khay YXY-90A",
+    "categoryId": "lo-nuong-banh",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/lo-gas-southstar-3-tang-9-khay-yxy-90a.webp",
+    "voltage": "Gas + 220V",
+    "powerKw": 0.3,
+    "powerLabel": "300W + Gas LPG",
+    "dimensions": "1820 × 990 × 1830 mm",
+    "capacityLabel": "9 khay (40×60 cm)",
+    "useCases": [
+      "tiem-banh-ngot",
+      "xuong-banh-mi"
+    ],
+    "highlights": [
+      "Dòng lò tầng dùng Gas lớn nhất (9 khay/mẻ)",
+      "Chỉ cần điện 220V 300W cho bảng điều khiển điện tử & đèn lò",
+      "Ống dẫn nhiệt phân bổ đều khắp chiều ngang 1.82m"
+    ],
+    "specs": [
+      {
+        "label": "Số khay",
+        "value": "9 khay (40 × 60 cm)"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nhiên liệu",
+        "value": "Gas dân dụng LPG + Điện 220V (300W)"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "1820 × 990 × 1830 mm"
+      }
+    ]
+  },
+  {
+    "id": "lo-doi-luu-5-khay-arble-ybr-5d",
+    "sku": "YBR-5D",
+    "name": "Lò Nướng Đối Lưu 5 Khay Arble YBR-5D",
+    "categoryId": "lo-nuong-banh",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/lo-doi-luu-5-khay-arble-ybr-5d.webp",
+    "voltage": "220V/380V",
+    "powerKw": 9.0,
+    "powerLabel": "9.0 kW (9000W)",
+    "dimensions": "1150 × 900 × 730 mm",
+    "capacityLabel": "5 khay (40×60 / 46×72 cm)",
+    "useCases": [
+      "xuong-banh-mi",
+      "tiem-banh-ngot",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "Quạt đối lưu đảo chiều + phun sương tự động giúp bánh mì nở giòn",
+      "Tương thích cả 2 chuẩn khay 40×60 cm và 46×72 cm",
+      "Hỗ trợ đấu điện 220V gia đình hoặc 380V"
+    ],
+    "specs": [
+      {
+        "label": "Số khay",
+        "value": "5 khay (hỗ trợ khay 40×60 và 46×72 cm)"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V hoặc 380V"
+      },
+      {
+        "label": "Công suất",
+        "value": "9000W (9.0 kW)"
+      },
+      {
+        "label": "Hệ thống phun sương",
+        "value": "Có tích hợp tự động"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "1150 × 900 × 730 mm"
+      }
+    ],
+    "variants": [
+      {
+        "id": "220v",
+        "label": "Điện 1 Pha 220V",
+        "sku": "YBR-5D-220",
+        "voltage": "220V",
+        "powerKw": 9.0
+      },
+      {
+        "id": "380v",
+        "label": "Điện 3 Pha 380V",
+        "sku": "YBR-5D-380",
+        "voltage": "380V",
+        "powerKw": 9.0
+      }
+    ]
+  },
+  {
+    "id": "lo-doi-luu-5-khay-southstar-nfc-5d",
+    "sku": "NFC-5D",
+    "name": "Lò Nướng Đối Lưu 5 Khay Southstar NFC-5D",
+    "categoryId": "lo-nuong-banh",
+    "price": null,
+    "status": "active",
+    "featured": true,
+    "image": "/images/products/lo-doi-luu-5-khay-southstar-nfc-5d.webp",
+    "voltage": "220V/380V",
+    "powerKw": 9.0,
+    "powerLabel": "9.0 kW (9000W)",
+    "dimensions": "930 × 880 × 1120 mm",
+    "capacityLabel": "5 khay (40×60 cm)",
+    "useCases": [
+      "xuong-banh-mi",
+      "tiem-banh-ngot",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "Flagship lò đối lưu bán chạy nhất cho tiệm bánh mì & croissant",
+      "Phun sương mịn tạo vỏ bánh vàng bóng giòn rụm",
+      "Nướng 50–75 ổ bánh mì mỗi mẻ chỉ trong 15–18 phút"
+    ],
+    "specs": [
+      {
+        "label": "Số khay",
+        "value": "5 khay chuẩn 40 × 60 cm"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V hoặc 380V"
+      },
+      {
+        "label": "Công suất",
+        "value": "9000W (9.0 kW)"
+      },
+      {
+        "label": "Hệ thống phun sương",
+        "value": "Có tích hợp tự động"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "930 × 880 × 1120 mm"
+      }
+    ],
+    "heroOrder": 1,
+    "variants": [
+      {
+        "id": "220v",
+        "label": "Điện 1 Pha 220V",
+        "sku": "NFC-5D-220",
+        "voltage": "220V",
+        "powerKw": 9.0
+      },
+      {
+        "id": "380v",
+        "label": "Điện 3 Pha 380V",
+        "sku": "NFC-5D-380",
+        "voltage": "380V",
+        "powerKw": 9.0
+      }
+    ]
+  },
+  {
+    "id": "lo-doi-luu-8-khay-arble-ybr-8d",
+    "sku": "YBR-8D",
+    "name": "Lò Nướng Đối Lưu 8 Khay Arble YBR-8D",
+    "categoryId": "lo-nuong-banh",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/lo-doi-luu-8-khay-arble-ybr-8d.webp",
+    "voltage": "380V",
+    "powerKw": 18.0,
+    "powerLabel": "18.0 – 22.0 kW",
+    "dimensions": "960 × 1310 × 1300 mm",
+    "capacityLabel": "8 khay (40×60 / 46×72 cm)",
+    "useCases": [
+      "xuong-banh-mi"
+    ],
+    "highlights": [
+      "Buồng nướng sâu chứa khay lớn 46×72 cm tăng sản lượng 25%",
+      "Quạt gió đối lưu công suất cao tuần hoàn nhiệt đồng đều 8 tầng",
+      "Gioăng cửa chịu nhiệt kín khít giữ hơi nước tối ưu"
+    ],
+    "specs": [
+      {
+        "label": "Số khay",
+        "value": "8 khay (khay 40×60 hoặc 46×72 cm)"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "380V (3 Pha)"
+      },
+      {
+        "label": "Công suất",
+        "value": "18 kW / 22 kW tùy cỡ khay"
+      },
+      {
+        "label": "Hệ thống phun sương",
+        "value": "Có tích hợp"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "960 × 1310 × 1300 mm"
+      }
+    ],
+    "variants": [
+      {
+        "id": "40x60",
+        "label": "Bản Khay 40×60 cm (18kW)",
+        "sku": "YBR-8D-4060",
+        "powerKw": 18.0
+      },
+      {
+        "id": "46x72",
+        "label": "Bản Khay Lớn 46×72 cm (22kW)",
+        "sku": "YBR-8D-4672",
+        "powerKw": 22.0
+      }
+    ]
+  },
+  {
+    "id": "lo-doi-luu-8-khay-southstar-nfc-8d",
+    "sku": "NFC-8D",
+    "name": "Lò Nướng Đối Lưu 8 Khay Southstar NFC-8D",
+    "categoryId": "lo-nuong-banh",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/lo-doi-luu-8-khay-southstar-nfc-8d.webp",
+    "voltage": "380V",
+    "powerKw": 16.0,
+    "powerLabel": "16.0 kW (16000W)",
+    "dimensions": "900 × 1250 × 1305 mm",
+    "capacityLabel": "8 khay (40×60 cm)",
+    "useCases": [
+      "xuong-banh-mi"
+    ],
+    "highlights": [
+      "Chuẩn mực lò bánh mì Việt Nam quy mô 80–120 ổ/mẻ",
+      "Tiết kiệm điện với công suất tối ưu 16kW",
+      "Toàn bộ buồng trong và vỏ ngoài bằng Inox bền đẹp"
+    ],
+    "specs": [
+      {
+        "label": "Số khay",
+        "value": "8 khay chuẩn 40 × 60 cm"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "380V (3 Pha)"
+      },
+      {
+        "label": "Công suất",
+        "value": "16000W (16.0 kW)"
+      },
+      {
+        "label": "Hệ thống phun sương",
+        "value": "Có tích hợp"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "900 × 1250 × 1305 mm"
+      }
+    ]
+  },
+  {
+    "id": "lo-doi-luu-10-khay-arble-ybr-10d",
+    "sku": "YBR-10D",
+    "name": "Lò Nướng Đối Lưu 10 Khay Arble YBR-10D",
+    "categoryId": "lo-nuong-banh",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/lo-doi-luu-10-khay-arble-ybr-10d.webp",
+    "voltage": "380V",
+    "powerKw": 16.0,
+    "powerLabel": "16.0 kW (16000W)",
+    "dimensions": "900 × 1250 × 1500 mm",
+    "capacityLabel": "10 khay (40×60 cm)",
+    "useCases": [
+      "xuong-banh-mi"
+    ],
+    "highlights": [
+      "Năng suất cao 10 khay trên cùng diện tích mặt sàn 0.9m ngang",
+      "Hệ thống phun sương áp lực đều cho cả 10 tầng khay",
+      "Cửa kính 2 lớp cách nhiệt an toàn"
+    ],
+    "specs": [
+      {
+        "label": "Số khay",
+        "value": "10 khay chuẩn 40 × 60 cm"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "380V (3 Pha)"
+      },
+      {
+        "label": "Công suất",
+        "value": "16000W (16.0 kW)"
+      },
+      {
+        "label": "Hệ thống phun sương",
+        "value": "Có tích hợp"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "900 × 1250 × 1500 mm"
+      }
+    ]
+  },
+  {
+    "id": "lo-doi-luu-10-khay-southstar-nfc-10d",
+    "sku": "NFC-10D",
+    "name": "Lò Nướng Đối Lưu 10 Khay Southstar NFC-10D",
+    "categoryId": "lo-nuong-banh",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/lo-doi-luu-10-khay-southstar-nfc-10d.webp",
+    "voltage": "380V",
+    "powerKw": 16.0,
+    "powerLabel": "16.0 kW (16000W)",
+    "dimensions": "900 × 1250 × 1500 mm",
+    "capacityLabel": "10 khay (40×60 cm)",
+    "useCases": [
+      "xuong-banh-mi"
+    ],
+    "highlights": [
+      "Dòng đối lưu 10 khay cao cấp nhất của Southstar",
+      "Nướng 120–150 ổ bánh mì/mẻ hoặc sấy nông sản thực phẩm số lượng lớn",
+      "Hẹn giờ chuông báo & phun sương tự động"
+    ],
+    "specs": [
+      {
+        "label": "Số khay",
+        "value": "10 khay chuẩn 40 × 60 cm"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "380V (3 Pha)"
+      },
+      {
+        "label": "Công suất",
+        "value": "16000W (16.0 kW)"
+      },
+      {
+        "label": "Hệ thống phun sương",
+        "value": "Có tích hợp"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "900 × 1250 × 1500 mm"
+      }
+    ]
+  },
+  {
+    "id": "may-danh-kem-joly-7l-ql-7500",
+    "sku": "QL-7500",
+    "name": "Máy Đánh Kem Joly 7 Lít QL-7500 (500W)",
+    "categoryId": "may-danh-kem",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-danh-kem-joly-7l-ql-7500.webp",
+    "voltage": "220V",
+    "powerKw": 0.5,
+    "powerLabel": "500W",
+    "dimensions": "485 × 315 × 530 mm",
+    "capacityLabel": "Cối 7 Lít",
+    "useCases": [
+      "tiem-banh-ngot",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "Đánh kem tươi topping, kem bơ trang trí bánh sinh nhật cực mịn",
+      "Đi kèm 3 càng Inox: lồng cầu, chân vịt, móc xoắn",
+      "Vận hành êm, điều tốc vô cấp mượt mà"
+    ],
+    "specs": [
+      {
+        "label": "Dung tích cối",
+        "value": "7 Lít (Inox 304)"
+      },
+      {
+        "label": "Công suất",
+        "value": "500W"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V / 50Hz"
+      },
+      {
+        "label": "Trọng lượng máy",
+        "value": "17 kg"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "485 × 315 × 530 mm"
+      }
+    ],
+    "colorSwatches": [
+      "#F5F5F3",
+      "#D7DCE2"
+    ]
+  },
+  {
+    "id": "may-danh-kem-joly-7l-ql-7600",
+    "sku": "QL-7600",
+    "name": "Máy Đánh Kem Joly 7 Lít QL-7600 (600W)",
+    "categoryId": "may-danh-kem",
+    "price": null,
+    "status": "active",
+    "featured": true,
+    "image": "/images/products/may-danh-kem-joly-7l-ql-7600.webp",
+    "voltage": "220V",
+    "powerKw": 0.6,
+    "powerLabel": "600W",
+    "dimensions": "485 × 315 × 530 mm",
+    "capacityLabel": "Cối 7 Lít",
+    "useCases": [
+      "tiem-banh-ngot",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "Nâng cấp động cơ 600W khỏe hơn, thân máy đầm chắc 20kg",
+      "Đánh trứng, đánh kem cheese trà sữa & trộn bột bánh ngọt liên tục",
+      "Cơ cấu nâng hạ đầu máy linh hoạt dễ tháo rửa cối"
+    ],
+    "specs": [
+      {
+        "label": "Dung tích cối",
+        "value": "7 Lít (Inox 304)"
+      },
+      {
+        "label": "Công suất",
+        "value": "600W"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V / 50Hz"
+      },
+      {
+        "label": "Trọng lượng máy",
+        "value": "20 kg"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "485 × 315 × 530 mm"
+      }
+    ],
+    "colorSwatches": [
+      "#F5F5F3",
+      "#C8CFD8"
+    ]
+  },
+  {
+    "id": "may-danh-kem-7l-b7a",
+    "sku": "B7A",
+    "name": "Máy Đánh Kem Chuyên Nghiệp 7 Lít B7A (650W)",
+    "categoryId": "may-danh-kem",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-danh-kem-7l-b7a.webp",
+    "voltage": "220V",
+    "powerKw": 0.65,
+    "powerLabel": "650W",
+    "dimensions": "500 × 390 × 590 mm",
+    "capacityLabel": "Cối 7 Lít",
+    "useCases": [
+      "tiem-banh-ngot",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "Công suất mạnh nhất phân khúc 7L (650W) — khung đúc nặng 23kg không rung lắc",
+      "Truyền động bền bỉ cho tiệm bánh hoạt động cường độ cao cả ngày",
+      "Đủ 3 đầu đánh chuyên dụng bằng thép không gỉ"
+    ],
+    "specs": [
+      {
+        "label": "Dung tích cối",
+        "value": "7 Lít"
+      },
+      {
+        "label": "Công suất",
+        "value": "650W"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V / 50Hz"
+      },
+      {
+        "label": "Trọng lượng máy",
+        "value": "23 kg"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "500 × 390 × 590 mm"
+      }
+    ],
+    "colorSwatches": [
+      "#F4F4F2",
+      "#1F242D"
+    ]
+  },
+  {
+    "id": "may-danh-kem-7l-b7p",
+    "sku": "B7P",
+    "name": "Máy Đánh Kem Để Bàn Nhỏ Gọn 7 Lít B7P",
+    "categoryId": "may-danh-kem",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-danh-kem-7l-b7p.webp",
+    "voltage": "220V",
+    "powerKw": 0.5,
+    "powerLabel": "500W",
+    "dimensions": "370 × 220 × 410 mm",
+    "capacityLabel": "Cối 7 Lít",
+    "useCases": [
+      "tiem-banh-ngot",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "Thiết kế siêu gọn bề ngang chỉ 22cm tiết kiệm quầy pha chế",
+      "Đánh bông kem tươi, milkfoam, trứng & sốt mayonnaise nhanh chóng",
+      "Tháo lắp phụ kiện 1 thao tác"
+    ],
+    "specs": [
+      {
+        "label": "Dung tích cối",
+        "value": "7 Lít"
+      },
+      {
+        "label": "Công suất",
+        "value": "500W"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V / 50Hz"
+      },
+      {
+        "label": "Trọng lượng máy",
+        "value": "18 kg"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "370 × 220 × 410 mm"
+      }
+    ],
+    "colorSwatches": [
+      "#FFFFFF",
+      "#E2D8C8"
+    ]
+  },
+  {
+    "id": "may-danh-trung-10l-b10g",
+    "sku": "B10G",
+    "name": "Máy Đánh Trứng Công Nghiệp 10 Lít B10G",
+    "categoryId": "may-danh-trung",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-danh-trung-10l-b10g.webp",
+    "voltage": "220V",
+    "powerKw": 0.5,
+    "powerLabel": "500W",
+    "dimensions": "465 × 375 × 373 mm",
+    "capacityLabel": "Cối 10 Lít",
+    "useCases": [
+      "tiem-banh-ngot",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "Khung gang đúc cứng cáp đặt bàn hoặc đặt sàn",
+      "3 cấp tốc độ bánh răng chuyên đánh cốt bánh bông lan, trộn nhân & kem",
+      "Sử dụng điện 220V phổ thông"
+    ],
+    "specs": [
+      {
+        "label": "Dung tích cối",
+        "value": "10 Lít"
+      },
+      {
+        "label": "Công suất",
+        "value": "500W"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V / 50Hz"
+      },
+      {
+        "label": "Phụ kiện đi kèm",
+        "value": "3 càng (Lồng cầu, Chân vịt, Càng xoắn)"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "465 × 375 × 373 mm"
+      }
+    ],
+    "colorSwatches": [
+      "#C9CDD2"
+    ]
+  },
+  {
+    "id": "may-danh-trung-15l-b15g",
+    "sku": "B15G",
+    "name": "Máy Đánh Trứng Công Nghiệp 15 Lít B15G",
+    "categoryId": "may-danh-trung",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-danh-trung-15l-b15g.webp",
+    "voltage": "220V",
+    "powerKw": 0.6,
+    "powerLabel": "600W",
+    "dimensions": "550 × 420 × 690 mm",
+    "capacityLabel": "Cối 15 Lít",
+    "useCases": [
+      "tiem-banh-ngot",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "Cỡ dung tích tầm trung lý tưởng cho tiệm bánh ngọt vừa",
+      "Tay quay nâng hạ cối nhẹ nhàng kèm khóa chốt an toàn",
+      "Hộp số bánh răng thép tôi chịu tải tốt"
+    ],
+    "specs": [
+      {
+        "label": "Dung tích cối",
+        "value": "15 Lít"
+      },
+      {
+        "label": "Công suất",
+        "value": "600W"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V / 50Hz"
+      },
+      {
+        "label": "Phụ kiện đi kèm",
+        "value": "Bộ 3 càng Inox đa năng"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "550 × 420 × 690 mm"
+      }
+    ],
+    "colorSwatches": [
+      "#C9CDD2"
+    ]
+  },
+  {
+    "id": "may-danh-trung-20l-b20g",
+    "sku": "B20G",
+    "name": "Máy Đánh Trứng Công Nghiệp 20 Lít B20G (1100W)",
+    "categoryId": "may-danh-trung",
+    "price": null,
+    "status": "active",
+    "featured": true,
+    "image": "/images/products/may-danh-trung-20l-b20g.webp",
+    "voltage": "220V",
+    "powerKw": 1.1,
+    "powerLabel": "1.1 kW (1100W)",
+    "dimensions": "600 × 470 × 900 mm",
+    "capacityLabel": "Cối 20 Lít",
+    "useCases": [
+      "tiem-banh-ngot",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "Động cơ 1100W mạnh mẽ đáp ứng mẻ bánh bông lan số lượng lớn",
+      "Chân đế chữ H đầm chắc chống rung ở tốc độ cao",
+      "Vẫn dùng điện gia đình 220V thuận tiện"
+    ],
+    "specs": [
+      {
+        "label": "Dung tích cối",
+        "value": "20 Lít"
+      },
+      {
+        "label": "Công suất",
+        "value": "1100W (1.1 kW)"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V / 50Hz"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "600 × 470 × 900 mm"
+      }
+    ],
+    "colorSwatches": [
+      "#C9CDD2"
+    ]
+  },
+  {
+    "id": "may-danh-trung-20l-b20f",
+    "sku": "B20F",
+    "name": "Máy Đánh Trứng Công Nghiệp 20 Lít B20F",
+    "categoryId": "may-danh-trung",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-danh-trung-20l-b20f.webp",
+    "voltage": "220V",
+    "powerKw": 1.1,
+    "powerLabel": "1.1 kW (1100W)",
+    "dimensions": "430 × 530 × 830 mm",
+    "capacityLabel": "Cối 20 Lít",
+    "useCases": [
+      "tiem-banh-ngot",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "Thiết kế bề ngang thu gọn chỉ 430mm cho gian bếp hẹp",
+      "Công suất 1100W giữ tốc độ quay ổn định khi trộn hỗn hợp đặc",
+      "Cối Inox dày dễ vệ sinh"
+    ],
+    "specs": [
+      {
+        "label": "Dung tích cối",
+        "value": "20 Lít"
+      },
+      {
+        "label": "Công suất",
+        "value": "1100W (1.1 kW)"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V / 50Hz"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "430 × 530 × 830 mm"
+      }
+    ],
+    "colorSwatches": [
+      "#C9CDD2"
+    ]
+  },
+  {
+    "id": "may-danh-trung-20l-sm-p20l",
+    "sku": "SM-P20L",
+    "name": "Máy Đánh Trứng Tiết Kiệm Điện 20 Lít SM-P20L",
+    "categoryId": "may-danh-trung",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-danh-trung-20l-sm-p20l.webp",
+    "voltage": "220V",
+    "powerKw": 0.375,
+    "powerLabel": "375W",
+    "dimensions": "530 × 510 × 830 mm",
+    "capacityLabel": "Cối 20 Lít",
+    "useCases": [
+      "tiem-banh-ngot"
+    ],
+    "highlights": [
+      "Tối ưu mô-men xoắn chuyên đánh trứng & kem nhẹ cực tiết kiệm điện",
+      "Truyền động êm ái, độ ồn thấp",
+      "Thân sơn tĩnh điện chống bám bẩn"
+    ],
+    "specs": [
+      {
+        "label": "Dung tích cối",
+        "value": "20 Lít"
+      },
+      {
+        "label": "Công suất",
+        "value": "375W"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V / 50Hz"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "530 × 510 × 830 mm"
+      }
+    ],
+    "colorSwatches": [
+      "#D2D5DA"
+    ]
+  },
+  {
+    "id": "may-danh-trung-30l-b30g",
+    "sku": "B30G",
+    "name": "Máy Đánh Trứng Công Nghiệp 30 Lít B30G",
+    "categoryId": "may-danh-trung",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-danh-trung-30l-b30g.webp",
+    "voltage": "220V",
+    "powerKw": 1.5,
+    "powerLabel": "1.5 kW (1500W)",
+    "dimensions": "580 × 450 × 880 mm",
+    "capacityLabel": "Cối 30 Lít",
+    "useCases": [
+      "tiem-banh-ngot",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "Cối lớn 30L kết hợp mô-tơ 1500W cho xưởng cốt bánh sinh nhật",
+      "Đánh hàng chục quả trứng hoặc trộn nhân thịt/nhân bánh trung thu mỗi mẻ",
+      "Sử dụng nguồn 220V tiện lắp đặt"
+    ],
+    "specs": [
+      {
+        "label": "Dung tích cối",
+        "value": "30 Lít"
+      },
+      {
+        "label": "Công suất",
+        "value": "1500W (1.5 kW)"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V / 50Hz"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "580 × 450 × 880 mm"
+      }
+    ],
+    "colorSwatches": [
+      "#C9CDD2"
+    ]
+  },
+  {
+    "id": "may-danh-trung-30l-b30b",
+    "sku": "B30B",
+    "name": "Máy Đánh Trứng Công Nghiệp 30 Lít B30B (Có Lồng Bảo Vệ)",
+    "categoryId": "may-danh-trung",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-danh-trung-30l-b30b.webp",
+    "voltage": "220V",
+    "powerKw": 1.5,
+    "powerLabel": "1.5 kW (1500W)",
+    "dimensions": "600 × 700 × 1280 mm",
+    "capacityLabel": "Cối 30 Lít",
+    "useCases": [
+      "tiem-banh-ngot",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "Khung cao 1.28m kèm lồng chắn Inox an toàn chuẩn bếp khách sạn",
+      "Động cơ 1.5kW tải khỏe, vận hành liên tục",
+      "3 tốc độ trộn có khóa hành trình an toàn"
+    ],
+    "specs": [
+      {
+        "label": "Dung tích cối",
+        "value": "30 Lít"
+      },
+      {
+        "label": "Công suất",
+        "value": "1500W (1.5 kW)"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V / 50Hz"
+      },
+      {
+        "label": "Lồng chắn an toàn",
+        "value": "Có tích hợp"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "600 × 700 × 1280 mm"
+      }
+    ],
+    "colorSwatches": [
+      "#2A3B6E",
+      "#C9CDD2"
+    ]
+  },
+  {
+    "id": "may-danh-trung-40l-b40b",
+    "sku": "B40B",
+    "name": "Máy Đánh Trứng Công Nghiệp Cỡ Lớn 40 Lít B40B",
+    "categoryId": "may-danh-trung",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-danh-trung-40l-b40b.webp",
+    "voltage": "220V",
+    "powerKw": 1.5,
+    "powerLabel": "1.5 kW (1500W)",
+    "dimensions": "630 × 562 × 1011 mm",
+    "capacityLabel": "Cối 40 Lít",
+    "useCases": [
+      "tiem-banh-ngot",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "Dung tích cối cực đại 40 Lít cho xưởng bánh công nghiệp",
+      "Trộn kem, đánh trứng, đánh sốt thực phẩm mẻ lớn đồng nhất",
+      "Vẫn tương thích điện 1 pha 220V"
+    ],
+    "specs": [
+      {
+        "label": "Dung tích cối",
+        "value": "40 Lít"
+      },
+      {
+        "label": "Công suất",
+        "value": "1500W (1.5 kW)"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V / 50Hz"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "630 × 562 × 1011 mm"
+      }
+    ],
+    "colorSwatches": [
+      "#F5F5F3",
+      "#C9CDD2"
+    ]
+  },
+  {
+    "id": "tu-trung-bay-banh-kem-3-tang-say-2-mat",
+    "sku": "TTB-3T-2M",
+    "name": "Tủ Trưng Bày Bánh Kem 3 Tầng Kính Vuông (Sấy Nhiệt + Sấy Gió)",
+    "categoryId": "tu-trung-bay-banh-kem",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/tu-trung-bay-banh-kem-3-tang-say-2-mat.webp",
+    "voltage": "220V",
+    "powerKw": 0.72,
+    "powerLabel": "720W · SECOP Đức",
+    "dimensions": "1200 / 1500 / 1800 × 700 × 1200 mm",
+    "capacityLabel": "3 tầng trưng bày",
+    "useCases": [
+      "tiem-banh-ngot",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "Máy nén khí SECOP nhập khẩu Đức + dàn đồng 100% tiết kiệm 30% điện",
+      "Sấy nhiệt 2 mặt (trước & trên) kết hợp sấy gió 3 mặt chống mờ kính",
+      "Tùy chọn chiều dài 1.2m / 1.5m / 1.8m và màu chân đá"
+    ],
+    "specs": [
+      {
+        "label": "Số tầng",
+        "value": "3 tầng kính cường lực + đèn LED tôn màu bánh"
+      },
+      {
+        "label": "Kích thước ngang tùy chọn",
+        "value": "1200 / 1500 / 1800 × 700 × 1200 mm"
+      },
+      {
+        "label": "Máy nén lạnh (Block)",
+        "value": "SECOP (Nhập khẩu Đức) — Ống đồng 100%"
+      },
+      {
+        "label": "Dải nhiệt bảo quản",
+        "value": "2 ~ 10 °C"
+      },
+      {
+        "label": "Hệ thống sấy kính",
+        "value": "Sấy nhiệt 2 mặt (trên, trước) + Sấy gió 3 mặt"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 720W"
+      }
+    ],
+    "origin": "Block SECOP Đức",
+    "colorSwatches": [
+      "#F7F5F0",
+      "#1C1C1E",
+      "#D4AF37"
+    ],
+    "variants": [
+      {
+        "id": "1200mm",
+        "label": "Ngang 1.2m",
+        "sku": "TTB-3T-2M-12",
+        "dimensions": "1200 × 700 × 1200 mm"
+      },
+      {
+        "id": "1500mm",
+        "label": "Ngang 1.5m",
+        "sku": "TTB-3T-2M-15",
+        "dimensions": "1500 × 700 × 1200 mm"
+      },
+      {
+        "id": "1800mm",
+        "label": "Ngang 1.8m",
+        "sku": "TTB-3T-2M-18",
+        "dimensions": "1800 × 700 × 1200 mm"
+      }
+    ]
+  },
+  {
+    "id": "tu-trung-bay-banh-kem-3-tang-say-5-mat",
+    "sku": "TTB-3T-5M",
+    "name": "Tủ Trưng Bày Bánh Kem 3 Tầng Cao Cấp (Sấy Nhiệt Toàn Phần 5 Mặt)",
+    "categoryId": "tu-trung-bay-banh-kem",
+    "price": null,
+    "status": "active",
+    "featured": true,
+    "image": "/images/products/tu-trung-bay-banh-kem-3-tang-say-5-mat.webp",
+    "voltage": "220V",
+    "powerKw": 0.72,
+    "powerLabel": "720W · SECOP Đức",
+    "dimensions": "1200 / 1500 / 1800 × 700 × 1200 mm",
+    "capacityLabel": "3 tầng trưng bày",
+    "useCases": [
+      "tiem-banh-ngot",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "Sấy nhiệt toàn bộ 5 mặt kính — trong vắt 100% kể cả mùa nồm ẩm miền Bắc",
+      "Lốc lạnh SECOP Đức vận hành êm tuyệt đối cho không gian cafe yên tĩnh",
+      "Giữ ẩm chuẩn giúp kem tươi không bị khô nứt mặt"
+    ],
+    "specs": [
+      {
+        "label": "Số tầng",
+        "value": "3 tầng kính vuông sang trọng"
+      },
+      {
+        "label": "Kích thước ngang tùy chọn",
+        "value": "1200 / 1500 / 1800 × 700 × 1200 mm"
+      },
+      {
+        "label": "Máy nén lạnh (Block)",
+        "value": "SECOP (Đức) — Tiết kiệm 30% điện"
+      },
+      {
+        "label": "Dải nhiệt bảo quản",
+        "value": "2 ~ 10 °C"
+      },
+      {
+        "label": "Hệ thống sấy kính",
+        "value": "Sấy nhiệt toàn diện 5 mặt kính"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 720W"
+      }
+    ],
+    "heroOrder": 2,
+    "origin": "Block SECOP Đức",
+    "colorSwatches": [
+      "#F7F5F0",
+      "#1C1C1E",
+      "#D4AF37"
+    ],
+    "variants": [
+      {
+        "id": "1200mm",
+        "label": "Ngang 1.2m",
+        "sku": "TTB-3T-5M-12",
+        "dimensions": "1200 × 700 × 1200 mm"
+      },
+      {
+        "id": "1500mm",
+        "label": "Ngang 1.5m",
+        "sku": "TTB-3T-5M-15",
+        "dimensions": "1500 × 700 × 1200 mm"
+      },
+      {
+        "id": "1800mm",
+        "label": "Ngang 1.8m",
+        "sku": "TTB-3T-5M-18",
+        "dimensions": "1800 × 700 × 1200 mm"
+      }
+    ]
+  },
+  {
+    "id": "tu-trung-bay-banh-kem-4-tang-say-2-mat",
+    "sku": "TTB-4T-2M",
+    "name": "Tủ Trưng Bày Bánh Kem 4 Tầng (Sấy Nhiệt + Sấy Gió)",
+    "categoryId": "tu-trung-bay-banh-kem",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/tu-trung-bay-banh-kem-4-tang-say-2-mat.webp",
+    "voltage": "220V",
+    "powerKw": 0.71,
+    "powerLabel": "710W · SECOP Đức",
+    "dimensions": "1200 / 1500 / 1800 × 740 × 1520 mm",
+    "capacityLabel": "4 tầng trưng bày",
+    "useCases": [
+      "tiem-banh-ngot",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "Chiều cao 1.52m gồm 4 tầng trưng bày tối ưu không gian mặt tiền tiệm bánh",
+      "Lốc lạnh SECOP Đức bền bỉ, làm lạnh sâu ổn định 2~10°C",
+      "Sấy nhiệt mặt trước & trên kết hợp sấy gió hông"
+    ],
+    "specs": [
+      {
+        "label": "Số tầng",
+        "value": "4 tầng"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "1200 / 1500 / 1800 × 740 × 1520 mm"
+      },
+      {
+        "label": "Máy nén lạnh",
+        "value": "SECOP (Đức)"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "2 ~ 10 °C"
+      },
+      {
+        "label": "Hệ thống sấy kính",
+        "value": "Sấy nhiệt 2 mặt + Sấy gió 3 mặt"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V · 710W"
+      }
+    ],
+    "origin": "Block SECOP Đức",
+    "colorSwatches": [
+      "#F7F5F0",
+      "#1C1C1E",
+      "#C89D54"
+    ],
+    "variants": [
+      {
+        "id": "1200mm",
+        "label": "Ngang 1.2m",
+        "sku": "TTB-4T-2M-12",
+        "dimensions": "1200 × 740 × 1520 mm"
+      },
+      {
+        "id": "1500mm",
+        "label": "Ngang 1.5m",
+        "sku": "TTB-4T-2M-15",
+        "dimensions": "1500 × 740 × 1520 mm"
+      },
+      {
+        "id": "1800mm",
+        "label": "Ngang 1.8m",
+        "sku": "TTB-4T-2M-18",
+        "dimensions": "1800 × 740 × 1520 mm"
+      }
+    ]
+  },
+  {
+    "id": "tu-trung-bay-banh-kem-4-tang-say-5-mat",
+    "sku": "TTB-4T-5M",
+    "name": "Tủ Trưng Bày Bánh Kem 4 Tầng Cao Cấp (Sấy Nhiệt 5 Mặt)",
+    "categoryId": "tu-trung-bay-banh-kem",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/tu-trung-bay-banh-kem-4-tang-say-5-mat.webp",
+    "voltage": "220V",
+    "powerKw": 0.71,
+    "powerLabel": "710W · SECOP Đức",
+    "dimensions": "1200 / 1500 / 1800 × 740 × 1520 mm",
+    "capacityLabel": "4 tầng trưng bày",
+    "useCases": [
+      "tiem-banh-ngot",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "Trưng bày lượng lớn bánh sinh nhật, nước trái cây & mousse",
+      "Sấy nhiệt toàn diện 5 mặt chống đọng sương tuyệt đối",
+      "Viền kim loại mạ cao cấp & ánh sáng LED vàng ấm/trắng"
+    ],
+    "specs": [
+      {
+        "label": "Số tầng",
+        "value": "4 tầng"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "1200 / 1500 / 1800 × 740 × 1520 mm"
+      },
+      {
+        "label": "Máy nén lạnh",
+        "value": "SECOP (Đức) — Ống đồng 100%"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "2 ~ 10 °C"
+      },
+      {
+        "label": "Hệ thống sấy kính",
+        "value": "Sấy nhiệt 5 mặt"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V · 710W"
+      }
+    ],
+    "origin": "Block SECOP Đức",
+    "colorSwatches": [
+      "#1C1C1E",
+      "#F7F5F0",
+      "#D4AF37"
+    ],
+    "variants": [
+      {
+        "id": "1200mm",
+        "label": "Ngang 1.2m",
+        "sku": "TTB-4T-5M-12",
+        "dimensions": "1200 × 740 × 1520 mm"
+      },
+      {
+        "id": "1500mm",
+        "label": "Ngang 1.5m",
+        "sku": "TTB-4T-5M-15",
+        "dimensions": "1500 × 740 × 1520 mm"
+      },
+      {
+        "id": "1800mm",
+        "label": "Ngang 1.8m",
+        "sku": "TTB-4T-5M-18",
+        "dimensions": "1800 × 740 × 1520 mm"
+      }
+    ]
+  },
+  {
+    "id": "tu-trung-bay-banh-kem-5-tang-say-2-mat",
+    "sku": "TTB-5T-2M",
+    "name": "Tủ Trưng Bày Bánh Kem Đại Sảnh 5 Tầng (Sấy Nhiệt + Sấy Gió)",
+    "categoryId": "tu-trung-bay-banh-kem",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/tu-trung-bay-banh-kem-5-tang-say-2-mat.webp",
+    "voltage": "220V",
+    "powerKw": 0.88,
+    "powerLabel": "880W · SECOP Đức",
+    "dimensions": "1200 / 1500 / 1800 × 700 × 1800 mm",
+    "capacityLabel": "5 tầng trưng bày",
+    "useCases": [
+      "tiem-banh-ngot",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "Chiều cao 1.8m bề thế với 5 tầng trưng bày sức chứa cực lớn",
+      "Lốc máy SECOP Đức công suất 880W làm lạnh đều từ tầng 1 đến tầng 5",
+      "Phù hợp tiệm bánh lớn, sảnh buffet khách sạn & siêu thị"
+    ],
+    "specs": [
+      {
+        "label": "Số tầng",
+        "value": "5 tầng"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "1200 / 1500 / 1800 × 700 × 1800 mm"
+      },
+      {
+        "label": "Máy nén lạnh",
+        "value": "SECOP (Đức)"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "2 ~ 10 °C"
+      },
+      {
+        "label": "Hệ thống sấy kính",
+        "value": "Sấy nhiệt 2 mặt + Sấy gió 3 mặt"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 880W"
+      }
+    ],
+    "origin": "Block SECOP Đức",
+    "colorSwatches": [
+      "#F7F5F0",
+      "#1C1C1E"
+    ],
+    "variants": [
+      {
+        "id": "1200mm",
+        "label": "Ngang 1.2m",
+        "sku": "TTB-5T-2M-12",
+        "dimensions": "1200 × 700 × 1800 mm"
+      },
+      {
+        "id": "1500mm",
+        "label": "Ngang 1.5m",
+        "sku": "TTB-5T-2M-15",
+        "dimensions": "1500 × 700 × 1800 mm"
+      },
+      {
+        "id": "1800mm",
+        "label": "Ngang 1.8m",
+        "sku": "TTB-5T-2M-18",
+        "dimensions": "1800 × 700 × 1800 mm"
+      }
+    ]
+  },
+  {
+    "id": "tu-trung-bay-banh-kem-5-tang-say-5-mat",
+    "sku": "TTB-5T-5M",
+    "name": "Tủ Trưng Bày Bánh Kem Đại Sảnh 5 Tầng (Sấy Nhiệt 5 Mặt)",
+    "categoryId": "tu-trung-bay-banh-kem",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/tu-trung-bay-banh-kem-5-tang-say-5-mat.webp",
+    "voltage": "220V",
+    "powerKw": 0.88,
+    "powerLabel": "880W · SECOP Đức",
+    "dimensions": "1200 / 1500 / 1800 × 700 × 1820 mm",
+    "capacityLabel": "5 tầng trưng bày",
+    "useCases": [
+      "tiem-banh-ngot",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "Phiên bản flagship 5 tầng trang bị sấy kính nhiệt toàn diện 5 mặt",
+      "Dàn lạnh đồng nguyên chất 100% truyền nhiệt siêu tốc",
+      "Cửa lùa sau êm kín hạn chế thất thoát hơi lạnh"
+    ],
+    "specs": [
+      {
+        "label": "Số tầng",
+        "value": "5 tầng"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "1200 / 1500 / 1800 × 700 × 1820 mm"
+      },
+      {
+        "label": "Máy nén lạnh",
+        "value": "SECOP (Đức)"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "2 ~ 10 °C"
+      },
+      {
+        "label": "Hệ thống sấy kính",
+        "value": "Sấy nhiệt 5 mặt"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 880W"
+      }
+    ],
+    "origin": "Block SECOP Đức",
+    "colorSwatches": [
+      "#1C1C1E",
+      "#D4AF37",
+      "#F7F5F0"
+    ],
+    "variants": [
+      {
+        "id": "1200mm",
+        "label": "Ngang 1.2m",
+        "sku": "TTB-5T-5M-12",
+        "dimensions": "1200 × 700 × 1820 mm"
+      },
+      {
+        "id": "1500mm",
+        "label": "Ngang 1.5m",
+        "sku": "TTB-5T-5M-15",
+        "dimensions": "1500 × 700 × 1820 mm"
+      },
+      {
+        "id": "1800mm",
+        "label": "Ngang 1.8m",
+        "sku": "TTB-5T-5M-18",
+        "dimensions": "1800 × 700 × 1820 mm"
+      }
+    ]
+  },
+  {
+    "id": "tu-trung-bay-banh-kem-2-tang-mini-kinh-vuong",
+    "sku": "TTB-2T-KV90",
+    "name": "Tủ Trưng Bày Bánh Mini Để Bàn 2 Tầng Kính Vuông (90cm)",
+    "categoryId": "tu-trung-bay-banh-kem",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/tu-trung-bay-banh-kem-2-tang-mini-kinh-vuong.webp",
+    "voltage": "220V",
+    "powerKw": 0.5,
+    "powerLabel": "500W · SECOP Đức",
+    "dimensions": "900 × 500 × 750 mm",
+    "capacityLabel": "2 tầng đặt quầy bar",
+    "useCases": [
+      "cafe-tra-sua",
+      "tiem-banh-ngot"
+    ],
+    "highlights": [
+      "Thiết kế đặt ngay trên quầy thu ngân quán cafe, trà sữa",
+      "Kính vuông hiện đại, vẫn trang bị lốc SECOP Đức & sấy kính chống mờ",
+      "Trưng bày bánh ngọt cắt lát, tiramisu, macaron cực bắt mắt"
+    ],
+    "specs": [
+      {
+        "label": "Kiểu dáng",
+        "value": "Mini để bàn 2 tầng — Kính vuông"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "900 × 500 × 750 mm"
+      },
+      {
+        "label": "Máy nén lạnh",
+        "value": "SECOP (Đức)"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "2 ~ 10 °C"
+      },
+      {
+        "label": "Hệ thống sấy kính",
+        "value": "Sấy nhiệt 2 mặt + Sấy gió 2 hông"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V · 500W"
+      }
+    ],
+    "origin": "Block SECOP Đức",
+    "colorSwatches": [
+      "#F7F5F0",
+      "#1C1C1E"
+    ]
+  },
+  {
+    "id": "tu-trung-bay-banh-kem-2-tang-mini-kinh-cong",
+    "sku": "TTB-2T-KC90",
+    "name": "Tủ Trưng Bày Bánh Mini Để Bàn 2 Tầng Kính Cong (90cm)",
+    "categoryId": "tu-trung-bay-banh-kem",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/tu-trung-bay-banh-kem-2-tang-mini-kinh-cong.webp",
+    "voltage": "220V",
+    "powerKw": 0.5,
+    "powerLabel": "500W · SECOP Đức",
+    "dimensions": "900 × 500 × 750 mm",
+    "capacityLabel": "2 tầng đặt quầy bar",
+    "useCases": [
+      "cafe-tra-sua",
+      "tiem-banh-ngot"
+    ],
+    "highlights": [
+      "Mặt kính cong mềm mại mở rộng góc nhìn sản phẩm trên quầy bar",
+      "Lốc máy SECOP Đức tiết kiệm điện, chạy êm không ồn tại quầy order",
+      "Sấy nhiệt mặt trước/trên + sấy gió 2 bên hông"
+    ],
+    "specs": [
+      {
+        "label": "Kiểu dáng",
+        "value": "Mini để bàn 2 tầng — Kính cong"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "900 × 500 × 750 mm"
+      },
+      {
+        "label": "Máy nén lạnh",
+        "value": "SECOP (Đức)"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "2 ~ 10 °C"
+      },
+      {
+        "label": "Hệ thống sấy kính",
+        "value": "Sấy nhiệt 2 mặt + Sấy gió 2 hông"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V · 500W"
+      }
+    ],
+    "origin": "Block SECOP Đức",
+    "colorSwatches": [
+      "#F7F5F0",
+      "#1C1C1E"
+    ]
+  },
+  {
+    "id": "tu-mat-bao-quan-2-canh-aroc",
+    "sku": "AROC-2C",
+    "name": "Tủ Mát Bảo Quản Bánh 2 Cánh Kính AROC",
+    "categoryId": "tu-mat-bao-quan",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/tu-mat-bao-quan-2-canh-aroc.webp",
+    "voltage": "220V",
+    "powerKw": 0.6,
+    "powerLabel": "600W · SECOP Đức",
+    "dimensions": "1265 × 805 × 2056 mm",
+    "capacityLabel": "2 cánh kính cao cấp",
+    "useCases": [
+      "tiem-banh-ngot",
+      "cafe-tra-sua",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "Lòng tủ sâu 805mm đặt vừa khay bánh chuẩn công nghiệp 40×60 cm",
+      "Lốc lạnh SECOP Đức giữ độ ẩm lý tưởng bảo quản kem tươi & cốt bánh",
+      "Sấy nhiệt cả mặt kính lẫn viền khung cửa chống đọng giọt"
+    ],
+    "specs": [
+      {
+        "label": "Số cánh",
+        "value": "2 cánh kính mở"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "1265 × 805 × 2056 mm"
+      },
+      {
+        "label": "Máy nén lạnh",
+        "value": "SECOP (Nhập khẩu Đức)"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "2 ~ 10 °C"
+      },
+      {
+        "label": "Hệ thống sấy",
+        "value": "Sấy nhiệt mặt kính & viền cửa"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 600W"
+      }
+    ],
+    "origin": "Block SECOP Đức",
+    "colorSwatches": [
+      "#F5F5F3",
+      "#D8C3A5"
+    ]
+  },
+  {
+    "id": "tu-mat-bao-quan-3-canh-aroc",
+    "sku": "AROC-3C",
+    "name": "Tủ Mát Bảo Quản Bánh 3 Cánh Kính AROC",
+    "categoryId": "tu-mat-bao-quan",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/tu-mat-bao-quan-3-canh-aroc.webp",
+    "voltage": "220V",
+    "powerKw": 0.8,
+    "powerLabel": "800W · SECOP Đức",
+    "dimensions": "1885 × 805 × 2056 mm",
+    "capacityLabel": "3 cánh kính cỡ lớn",
+    "useCases": [
+      "tiem-banh-ngot",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "Khoang trữ lạnh cực rộng ngang gần 1.9m cho tiệm bánh & nhà hàng lớn",
+      "Máy nén khí SECOP Đức vận hành bền bỉ 24/7 tiết kiệm điện",
+      "Sấy kính & viền cửa giữ mặt trưng bày luôn khô ráo trong suốt"
+    ],
+    "specs": [
+      {
+        "label": "Số cánh",
+        "value": "3 cánh kính mở"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "1885 × 805 × 2056 mm"
+      },
+      {
+        "label": "Máy nén lạnh",
+        "value": "SECOP (Nhập khẩu Đức)"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "2 ~ 10 °C"
+      },
+      {
+        "label": "Hệ thống sấy",
+        "value": "Sấy nhiệt mặt kính & viền cửa"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 800W"
+      }
+    ],
+    "origin": "Block SECOP Đức",
+    "colorSwatches": [
+      "#F5F5F3",
+      "#D8C3A5"
+    ]
+  },
+  {
+    "id": "tu-mat-bao-quan-2-canh-tieu-chuan",
+    "sku": "TM-2C-1100",
+    "name": "Tủ Mát Bảo Quản Thực Phẩm & Bánh 2 Cánh Kính",
+    "categoryId": "tu-mat-bao-quan",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/tu-mat-bao-quan-2-canh-tieu-chuan.webp",
+    "voltage": "220V",
+    "powerKw": 0.6,
+    "powerLabel": "600W · SECOP Đức",
+    "dimensions": "1100 × 600 × 2000 mm",
+    "capacityLabel": "2 cánh kính gọn gàng",
+    "useCases": [
+      "cafe-tra-sua",
+      "tiem-banh-ngot",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "Kích thước gọn 1100×600mm vừa vặn mọi gian bếp & quầy pha chế",
+      "Vẫn trang bị lốc SECOP Đức cao cấp và kính sấy nhiệt",
+      "Trữ sữa tươi, trái cây, nước giải khát & nguyên liệu làm bánh"
+    ],
+    "specs": [
+      {
+        "label": "Số cánh",
+        "value": "2 cánh kính"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "1100 × 600 × 2000 mm"
+      },
+      {
+        "label": "Máy nén lạnh",
+        "value": "SECOP (Đức)"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "2 ~ 10 °C"
+      },
+      {
+        "label": "Hệ thống sấy",
+        "value": "Kính sấy nhiệt"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 600W"
+      }
+    ],
+    "origin": "Block SECOP Đức"
+  },
+  {
+    "id": "tu-mat-bao-quan-3-canh-tieu-chuan",
+    "sku": "TM-3C-TC",
+    "name": "Tủ Mát Bảo Quản Thực Phẩm & Bánh 3 Cánh Tiêu Chuẩn",
+    "categoryId": "tu-mat-bao-quan",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/tu-mat-bao-quan-3-canh-tieu-chuan.webp",
+    "voltage": "220V",
+    "powerKw": 0.6,
+    "powerLabel": "600W · SECOP Đức",
+    "dimensions": "1600 × 600 × 2000 mm",
+    "capacityLabel": "3 cánh kính phân khoang",
+    "useCases": [
+      "tiem-banh-ngot",
+      "cafe-tra-sua",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "3 cánh chia kệ khoa học hạn chế thoát nhiệt khi mở từng khoang",
+      "Lốc SECOP Đức tiết kiệm điện năng, kính sấy nhiệt sáng rõ",
+      "Kệ giá chịu lực điều chỉnh độ cao linh hoạt"
+    ],
+    "specs": [
+      {
+        "label": "Số cánh",
+        "value": "3 cánh kính"
+      },
+      {
+        "label": "Máy nén lạnh",
+        "value": "SECOP (Đức)"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "2 ~ 10 °C"
+      },
+      {
+        "label": "Hệ thống sấy",
+        "value": "Kính sấy nhiệt"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 600W"
+      }
+    ],
+    "origin": "Block SECOP Đức"
+  },
+  {
+    "id": "lo-xoay-5-khay-nhap-khau",
+    "sku": "LX-5K-NK",
+    "name": "Lò Xoay Nướng Bánh Mì 5 Khay Nhập Khẩu",
+    "categoryId": "lo-xoay-cong-nghiep",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/lo-xoay-5-khay-nhap-khau.webp",
+    "voltage": "220V/380V",
+    "powerKw": 11.0,
+    "powerLabel": "9.0 – 11.0 kW",
+    "dimensions": "1230 × 900 × 1780 mm",
+    "capacityLabel": "5 khay (40×60 / 46×72 cm)",
+    "useCases": [
+      "xuong-banh-mi",
+      "tiem-banh-ngot"
+    ],
+    "highlights": [
+      "Cơ cấu lồng xoay 360° cho chất lượng bánh chín đều tuyệt đối vượt xa lò tĩnh",
+      "Dòng lò xoay duy nhất hỗ trợ lắp trên điện 220V hoặc 380V",
+      "Tích hợp phun sương tạo độ nở và lớp vỏ bánh mì bóng giòn"
+    ],
+    "specs": [
+      {
+        "label": "Số khay",
+        "value": "5 khay (tùy chọn khay 40×60 hoặc 46×72 cm)"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V hoặc 380V"
+      },
+      {
+        "label": "Công suất",
+        "value": "9 kW (khay 40×60) / 11 kW (khay 46×72)"
+      },
+      {
+        "label": "Hệ thống phun sương",
+        "value": "Tự động"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "1230 × 900 × 1780 mm"
+      }
+    ],
+    "origin": "Nhập khẩu",
+    "variants": [
+      {
+        "id": "40x60",
+        "label": "Khay 40×60 cm (9kW)",
+        "powerKw": 9.0
+      },
+      {
+        "id": "46x72",
+        "label": "Khay 46×72 cm (11kW)",
+        "powerKw": 11.0
+      }
+    ]
+  },
+  {
+    "id": "lo-xoay-cong-nghiep-nhap-khau",
+    "sku": "LX-NK-1264",
+    "name": "Lò Xoay Công Nghiệp Xe Đẩy Nhập Khẩu (12 / 16 / 32 / 64 Khay)",
+    "categoryId": "lo-xoay-cong-nghiep",
+    "price": null,
+    "status": "active",
+    "featured": true,
+    "image": "/images/products/lo-xoay-cong-nghiep-nhap-khau.webp",
+    "voltage": "380V",
+    "powerKw": 32.0,
+    "powerLabel": "Công suất theo cỡ lò",
+    "dimensions": "2550 × 1560 × 2740 mm",
+    "capacityLabel": "12 – 64 khay (46×72 cm)",
+    "useCases": [
+      "xuong-banh-mi"
+    ],
+    "highlights": [
+      "Đẩy nguyên xe khay vào buồng nướng xoay — thao tác ra/vào lò chỉ 10 giây",
+      "Độ đồng đều màu vỏ bánh 100% ở mọi tầng khay cho nhà máy & siêu thị",
+      "Vật liệu Inox dày cách nhiệt đa lớp tiết kiệm năng lượng"
+    ],
+    "specs": [
+      {
+        "label": "Tùy chọn quy mô",
+        "value": "12 khay / 16 khay / 32 khay / 64 khay"
+      },
+      {
+        "label": "Cỡ khay chuẩn",
+        "value": "46 × 72 cm"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "380V Công nghiệp"
+      },
+      {
+        "label": "Hệ thống phun sương",
+        "value": "Tự động áp suất cao"
+      },
+      {
+        "label": "Kích thước tham chiếu",
+        "value": "2550 × 1560 × 2740 mm"
+      }
+    ],
+    "origin": "Nhập khẩu nguyên chiếc",
+    "variants": [
+      {
+        "id": "12k",
+        "label": "12 Khay",
+        "sku": "LX-NK-12"
+      },
+      {
+        "id": "16k",
+        "label": "16 Khay",
+        "sku": "LX-NK-16"
+      },
+      {
+        "id": "32k",
+        "label": "32 Khay",
+        "sku": "LX-NK-32"
+      },
+      {
+        "id": "64k",
+        "label": "64 Khay",
+        "sku": "LX-NK-64"
+      }
+    ]
+  },
+  {
+    "id": "lo-xoay-cong-nghiep-viet-nam",
+    "sku": "LX-VN-0816",
+    "name": "Lò Xoay Nướng Bánh Mì Sản Xuất Việt Nam (8 / 10 / 12 / 16 Khay)",
+    "categoryId": "lo-xoay-cong-nghiep",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/lo-xoay-cong-nghiep-viet-nam.webp",
+    "voltage": "380V",
+    "powerKw": 24.0,
+    "powerLabel": "Công suất theo cỡ lò",
+    "dimensions": "1200 × 1700 × 1800 mm",
+    "capacityLabel": "8 – 16 khay (46×72 cm)",
+    "useCases": [
+      "xuong-banh-mi"
+    ],
+    "highlights": [
+      "Tối ưu chuyên biệt cho bánh mì vỏ giòn truyền thống Việt Nam",
+      "Linh kiện sẵn có, dễ bảo trì và chi phí đầu tư cực kỳ hiệu quả",
+      "Xe đẩy khay xoay đồng tốc kết hợp phun sương tự động"
+    ],
+    "specs": [
+      {
+        "label": "Tùy chọn quy mô",
+        "value": "8 khay / 10 khay / 12 khay / 16 khay"
+      },
+      {
+        "label": "Cỡ khay chuẩn",
+        "value": "46 × 72 cm"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "0 – 300 °C"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "380V (hỗ trợ tư vấn hạ tầng điện)"
+      },
+      {
+        "label": "Hệ thống phun sương",
+        "value": "Có tích hợp"
+      },
+      {
+        "label": "Kích thước tham chiếu",
+        "value": "1200 × 1700 × 1800 mm"
+      }
+    ],
+    "origin": "Việt Nam",
+    "variants": [
+      {
+        "id": "8k",
+        "label": "8 Khay",
+        "sku": "LX-VN-08"
+      },
+      {
+        "id": "10k",
+        "label": "10 Khay",
+        "sku": "LX-VN-10"
+      },
+      {
+        "id": "12k",
+        "label": "12 Khay",
+        "sku": "LX-VN-12"
+      },
+      {
+        "id": "16k",
+        "label": "16 Khay",
+        "sku": "LX-VN-16"
+      }
+    ]
+  },
+  {
+    "id": "may-tron-bot-10-15l-ssd10d-ssd15d",
+    "sku": "SSD10D/SSD15D",
+    "name": "Máy Trộn Bột Xoắn Ốc 10 – 15 Lít (1–5 kg Bột)",
+    "categoryId": "may-tron-bot",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-tron-bot-10-15l-ssd10d-ssd15d.webp",
+    "voltage": "220V",
+    "powerKw": 0.75,
+    "powerLabel": "0.75 kW (750W)",
+    "dimensions": "580 × 330 × 560 mm",
+    "capacityLabel": "1 ~ 5 kg bột/mẻ",
+    "useCases": [
+      "tiem-banh-ngot",
+      "cafe-tra-sua",
+      "xuong-banh-mi"
+    ],
+    "highlights": [
+      "Càng xoắn & cối xoay đồng thời kéo giãn mạng gluten dai mịn nhanh chóng",
+      "Điều chỉnh tốc độ đánh linh hoạt, dùng điện gia đình 220V",
+      "Kích thước gọn đặt bàn cho tiệm bánh artisan, pizza & bánh bao nhỏ"
+    ],
+    "specs": [
+      {
+        "label": "Lượng bột nhào",
+        "value": "1 ~ 5 kg bột/mẻ"
+      },
+      {
+        "label": "Dung tích cối",
+        "value": "Tùy chọn 10 Lít (SSD10D) / 15 Lít (SSD15D)"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 0.75 kW"
+      },
+      {
+        "label": "Tốc độ đánh",
+        "value": "Tùy chỉnh vô cấp"
+      },
+      {
+        "label": "Trọng lượng máy",
+        "value": "50 kg"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "580 × 330 × 560 mm"
+      }
+    ],
+    "variants": [
+      {
+        "id": "ssd10d",
+        "label": "Bản 10 Lít (SSD10D)",
+        "sku": "SSD10D"
+      },
+      {
+        "id": "ssd15d",
+        "label": "Bản 15 Lít (SSD15D)",
+        "sku": "SSD15D"
+      }
+    ]
+  },
+  {
+    "id": "may-tron-bot-20l-hs-20",
+    "sku": "HS-20",
+    "name": "Máy Trộn Bột Xoắn Ốc 2 Tốc Độ 20 Lít HS-20 (1–8 kg Bột)",
+    "categoryId": "may-tron-bot",
+    "price": null,
+    "status": "active",
+    "featured": true,
+    "image": "/images/products/may-tron-bot-20l-hs-20.webp",
+    "voltage": "220V/380V",
+    "powerKw": 1.5,
+    "powerLabel": "1.5 kW (1500W)",
+    "dimensions": "630 × 410 × 740 mm",
+    "capacityLabel": "1 ~ 8 kg bột/mẻ",
+    "useCases": [
+      "xuong-banh-mi",
+      "tiem-banh-ngot",
+      "banh-bao-thuc-pham"
+    ],
+    "highlights": [
+      "2 tốc độ Nhanh/Chậm tự động kết hợp hẹn giờ thông minh",
+      "Có chế độ đảo chiều cối giúp lấy khối bột ra cực nhẹ nhàng",
+      "Trộn khỏe tối đa 8kg bột mỗi mẻ trên cả điện 220V hoặc 380V"
+    ],
+    "specs": [
+      {
+        "label": "Lượng bột nhào",
+        "value": "1 ~ 8 kg bột/mẻ"
+      },
+      {
+        "label": "Dung tích cối",
+        "value": "20 Lít"
+      },
+      {
+        "label": "Điện áp",
+        "value": "220V hoặc 380V"
+      },
+      {
+        "label": "Công suất",
+        "value": "1.5 kW"
+      },
+      {
+        "label": "Chế độ vận hành",
+        "value": "2 tốc độ (Nhanh/Chậm) + Hẹn giờ + Đảo chiều"
+      },
+      {
+        "label": "Trọng lượng / Kích thước",
+        "value": "85 kg · 630 × 410 × 740 mm"
+      }
+    ],
+    "heroOrder": 3,
+    "variants": [
+      {
+        "id": "220v",
+        "label": "Điện 220V",
+        "sku": "HS-20-220",
+        "voltage": "220V"
+      },
+      {
+        "id": "380v",
+        "label": "Điện 380V",
+        "sku": "HS-20-380",
+        "voltage": "380V"
+      }
+    ]
+  },
+  {
+    "id": "may-tron-bot-30l-hs-30",
+    "sku": "HS-30",
+    "name": "Máy Trộn Bột Xoắn Ốc 2 Tốc Độ 30 Lít HS-30 (2–12 kg Bột)",
+    "categoryId": "may-tron-bot",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-tron-bot-30l-hs-30.webp",
+    "voltage": "220V/380V",
+    "powerKw": 2.2,
+    "powerLabel": "2.2 kW (2200W)",
+    "dimensions": "760 × 520 × 920 mm",
+    "capacityLabel": "2 ~ 12 kg bột/mẻ",
+    "useCases": [
+      "xuong-banh-mi",
+      "banh-bao-thuc-pham"
+    ],
+    "highlights": [
+      "Nhào 12kg bột mịn dẻo không sinh nhiệt nhờ cơ cấu xoắn kép chuẩn Âu",
+      "Tích hợp hẹn giờ tự tắt và đảo chiều lấy bột tiện lợi",
+      "Thân máy đúc nặng 110kg vận hành cực đầm"
+    ],
+    "specs": [
+      {
+        "label": "Lượng bột nhào",
+        "value": "2 ~ 12 kg bột/mẻ"
+      },
+      {
+        "label": "Dung tích cối",
+        "value": "30 Lít"
+      },
+      {
+        "label": "Điện áp",
+        "value": "220V hoặc 380V"
+      },
+      {
+        "label": "Công suất",
+        "value": "2.2 kW"
+      },
+      {
+        "label": "Tính năng",
+        "value": "2 tốc độ + Hẹn giờ + Đảo chiều cối"
+      },
+      {
+        "label": "Trọng lượng / Kích thước",
+        "value": "110 kg · 760 × 520 × 920 mm"
+      }
+    ],
+    "variants": [
+      {
+        "id": "220v",
+        "label": "Điện 220V",
+        "sku": "HS-30-220",
+        "voltage": "220V"
+      },
+      {
+        "id": "380v",
+        "label": "Điện 380V",
+        "sku": "HS-30-380",
+        "voltage": "380V"
+      }
+    ]
+  },
+  {
+    "id": "may-tron-bot-cong-nghiep-sm25-jch",
+    "sku": "SM-25/JCH-25",
+    "name": "Máy Trộn Bột Công Nghiệp Hạng Nặng (SM-25 / JCH-15 / JCH-25)",
+    "categoryId": "may-tron-bot",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-tron-bot-cong-nghiep-sm25-jch.webp",
+    "voltage": "380V",
+    "powerKw": 3.4,
+    "powerLabel": "2.2 – 3.4 kW",
+    "dimensions": "560 × 850 × 1120 mm",
+    "capacityLabel": "4 ~ 25 kg bột/mẻ",
+    "useCases": [
+      "xuong-banh-mi",
+      "banh-bao-thuc-pham"
+    ],
+    "highlights": [
+      "Dòng máy công nghiệp tải nặng 140kg nhào tới 25kg bột mỗi mẻ",
+      "Mô-tơ 3 pha 380V sức kéo lớn cho xưởng bánh mì & bánh bao sản lượng cao",
+      "2 tốc độ tự động chuyển cấp kèm đảo chiều lấy bột"
+    ],
+    "specs": [
+      {
+        "label": "Lượng bột nhào",
+        "value": "4 ~ 12.5 kg (JCH-15) hoặc tới 25 kg (SM-25 / JCH-25)"
+      },
+      {
+        "label": "Điện áp",
+        "value": "380V (3 Pha)"
+      },
+      {
+        "label": "Công suất",
+        "value": "2.2 kW / 3.4 kW"
+      },
+      {
+        "label": "Tính năng",
+        "value": "2 tốc độ + Hẹn giờ + Đảo chiều"
+      },
+      {
+        "label": "Trọng lượng / Kích thước",
+        "value": "140 kg · 560 × 850 × 1120 mm"
+      }
+    ],
+    "variants": [
+      {
+        "id": "jch15",
+        "label": "JCH-15 (12.5kg bột · 2.2kW)",
+        "sku": "JCH-15",
+        "powerKw": 2.2
+      },
+      {
+        "id": "jch25",
+        "label": "JCH-25 (25kg bột · 3.4kW)",
+        "sku": "JCH-25",
+        "powerKw": 3.4
+      },
+      {
+        "id": "sm25",
+        "label": "SM-25 Cao Cấp (25kg bột · 3.4kW)",
+        "sku": "SM-25",
+        "powerKw": 3.4
+      }
+    ]
+  },
+  {
+    "id": "may-tron-bot-viet-nam-m7s-m10s",
+    "sku": "M7S/M10S",
+    "name": "Máy Trộn Bột Mì Việt Nam Khung Thép Sơn (7kg / 10kg Bột Khô)",
+    "categoryId": "may-tron-bot",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-tron-bot-viet-nam-m7s-m10s.webp",
+    "voltage": "220V/380V",
+    "powerKw": 2.0,
+    "powerLabel": "2.0 kW (2 Mô-tơ riêng)",
+    "dimensions": "880 × 520 × 1000 mm",
+    "capacityLabel": "7 kg hoặc 10 kg bột khô",
+    "useCases": [
+      "xuong-banh-mi"
+    ],
+    "highlights": [
+      "Thiết kế 2 động cơ độc lập cho lồng quay (0.5kW) và càng đánh (1.5kW)",
+      "Đánh tơi mịn 7–10kg bột khô bánh mì Việt Nam chỉ trong 4–6 phút",
+      "Có đồng hồ hẹn giờ tự ngắt chính xác"
+    ],
+    "specs": [
+      {
+        "label": "Khả năng nhào bột khô",
+        "value": "2~7 kg (M7S) hoặc 3~10 kg (M10S)"
+      },
+      {
+        "label": "Hệ động cơ kép",
+        "value": "Lồng quay 0.5 kW + Càng đánh 1.5 kW"
+      },
+      {
+        "label": "Điện áp",
+        "value": "220V hoặc 380V"
+      },
+      {
+        "label": "Hẹn giờ tự động",
+        "value": "Có tích hợp"
+      },
+      {
+        "label": "Trọng lượng / Kích thước",
+        "value": "110 kg · 880 × 520 × 1000 mm"
+      }
+    ],
+    "origin": "Việt Nam",
+    "variants": [
+      {
+        "id": "m7s",
+        "label": "Cối 7kg Bột Khô (M7S)",
+        "sku": "M7S"
+      },
+      {
+        "id": "m10s",
+        "label": "Cối 10kg Bột Khô (M10S)",
+        "sku": "M10S"
+      }
+    ]
+  },
+  {
+    "id": "may-tron-bot-viet-nam-inox-m7i-m10i",
+    "sku": "M7I/M10I",
+    "name": "Máy Trộn Bột Mì Việt Nam Full Inox (7kg / 10kg Bột Khô)",
+    "categoryId": "may-tron-bot",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-tron-bot-viet-nam-inox-m7i-m10i.webp",
+    "voltage": "220V/380V",
+    "powerKw": 2.0,
+    "powerLabel": "2.0 kW (2 Mô-tơ riêng)",
+    "dimensions": "880 × 520 × 1000 mm",
+    "capacityLabel": "7 kg hoặc 10 kg bột khô",
+    "useCases": [
+      "xuong-banh-mi",
+      "banh-bao-thuc-pham"
+    ],
+    "highlights": [
+      "Toàn bộ khung thân và cối bằng Inox sáng bóng chuẩn vệ sinh ATTP",
+      "2 mô-tơ dây đồng riêng biệt vận hành bền bỉ, ít bảo dưỡng",
+      "Lựa chọn số 1 cho dây chuyền lò bánh mì Việt Nam hiện đại"
+    ],
+    "specs": [
+      {
+        "label": "Khả năng nhào bột khô",
+        "value": "2~7 kg (M7I) hoặc 3~10 kg (M10I)"
+      },
+      {
+        "label": "Chất liệu khung & cối",
+        "value": "Full Inox chống gỉ"
+      },
+      {
+        "label": "Hệ động cơ kép",
+        "value": "Lồng quay 0.5 kW + Càng đánh 1.5 kW"
+      },
+      {
+        "label": "Điện áp",
+        "value": "220V hoặc 380V"
+      },
+      {
+        "label": "Trọng lượng / Kích thước",
+        "value": "110 kg · 880 × 520 × 1000 mm"
+      }
+    ],
+    "origin": "Việt Nam",
+    "variants": [
+      {
+        "id": "m7i",
+        "label": "Full Inox 7kg (M7I)",
+        "sku": "M7I"
+      },
+      {
+        "id": "m10i",
+        "label": "Full Inox 10kg (M10I)",
+        "sku": "M10I"
+      }
+    ]
+  },
+  {
+    "id": "may-chia-bot-tay-36-phan",
+    "sku": "MCB-T36",
+    "name": "Máy Chia Bột Cơ Bằng Tay 36 Phần Đều Nhau",
+    "categoryId": "may-chia-bot",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-chia-bot-tay-36-phan.webp",
+    "voltage": "Cơ (Thủ công)",
+    "powerKw": 0.0,
+    "powerLabel": "Cơ học (Không dùng điện)",
+    "dimensions": "510 × 560 × 1580 mm",
+    "capacityLabel": "36 phần (30–180g/phần)",
+    "useCases": [
+      "xuong-banh-mi",
+      "banh-bao-thuc-pham"
+    ],
+    "highlights": [
+      "Chia khối bột lớn thành 36 phần đều tăm tắp chỉ trong 3 giây gạt cần",
+      "Không dùng điện — bền bỉ tuyệt đối, không lo hỏng vặt",
+      "Đi kèm sẵn 3 khay chia bột bằng Inox sạch sẽ"
+    ],
+    "specs": [
+      {
+        "label": "Năng suất chia",
+        "value": "36 phần / lần nhấn"
+      },
+      {
+        "label": "Định lượng mỗi phần",
+        "value": "30 – 180 gram"
+      },
+      {
+        "label": "Cơ chế vận hành",
+        "value": "Đòn bẩy cơ học trợ lực nhẹ"
+      },
+      {
+        "label": "Chất liệu & Phụ kiện",
+        "value": "Khung thép, dao & 3 khay chia Inox"
+      },
+      {
+        "label": "Trọng lượng / Kích thước",
+        "value": "72 kg · 510 × 560 × 1580 mm"
+      }
+    ]
+  },
+  {
+    "id": "may-chia-bot-dien-36-phan",
+    "sku": "MCB-D36",
+    "name": "Máy Chia Bột Tự Động Bằng Điện 36 Phần",
+    "categoryId": "may-chia-bot",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-chia-bot-dien-36-phan.webp",
+    "voltage": "220V",
+    "powerKw": 0.75,
+    "powerLabel": "0.75 kW (750W)",
+    "dimensions": "500 × 400 × 1300 mm",
+    "capacityLabel": "36 phần (30–180g/phần)",
+    "useCases": [
+      "xuong-banh-mi",
+      "banh-bao-thuc-pham"
+    ],
+    "highlights": [
+      "Ép và cắt tự động 36 viên bột bằng mô-tơ 750W giải phóng hoàn toàn sức người",
+      "Chuẩn định lượng 30–180g cho cả vỏ bánh bao, bánh mì & bánh trung thu",
+      "Đi kèm 2 khay chia Inox thực phẩm"
+    ],
+    "specs": [
+      {
+        "label": "Năng suất chia",
+        "value": "36 phần / mẻ tự động"
+      },
+      {
+        "label": "Định lượng mỗi phần",
+        "value": "30 – 180 gram"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 0.75 kW"
+      },
+      {
+        "label": "Phụ kiện đi kèm",
+        "value": "2 khay chia bột Inox"
+      },
+      {
+        "label": "Trọng lượng / Kích thước",
+        "value": "100 kg · 500 × 400 × 1300 mm"
+      }
+    ]
+  },
+  {
+    "id": "may-chia-bot-vo-tron-30-phan",
+    "sku": "MCB-VT30",
+    "name": "Máy Chia Kết Hợp Vo Tròn Bột Tự Động 30 Phần",
+    "categoryId": "may-chia-bot",
+    "price": null,
+    "status": "active",
+    "featured": true,
+    "image": "/images/products/may-chia-bot-vo-tron-30-phan.webp",
+    "voltage": "220V",
+    "powerKw": 0.75,
+    "powerLabel": "0.75 kW (750W)",
+    "dimensions": "550 × 650 × 1300 mm",
+    "capacityLabel": "30 phần (30–100g) · Chia + Vo tròn",
+    "useCases": [
+      "xuong-banh-mi",
+      "banh-bao-thuc-pham",
+      "tiem-banh-ngot"
+    ],
+    "highlights": [
+      "2 công đoạn trong 1: vừa chia 30 phần bằng nhau vừa tự động vê tròn mịn mặt bột",
+      "Tiết kiệm tối đa nhân công làm bánh bao, burger, bánh mì hoa cúc & bánh ngọt",
+      "Đi kèm 2 khay chia vê chuyên dụng cao cấp"
+    ],
+    "specs": [
+      {
+        "label": "Năng suất",
+        "value": "30 phần (Chia + Vo tròn đồng thời)"
+      },
+      {
+        "label": "Định lượng mỗi phần",
+        "value": "30 – 100 gram"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 0.75 kW"
+      },
+      {
+        "label": "Phụ kiện đi kèm",
+        "value": "2 khay chia vê nhựa thực phẩm cao cấp"
+      },
+      {
+        "label": "Trọng lượng / Kích thước",
+        "value": "100 kg · 550 × 650 × 1300 mm"
+      }
+    ]
+  },
+  {
+    "id": "may-ve-bot-mot-nguoi-lam",
+    "sku": "MVB-1NL",
+    "name": "Máy Vê Bột Bánh Mì Gọn Gàng (1 Người Vận Hành)",
+    "categoryId": "may-ve-bot",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-ve-bot-mot-nguoi-lam.webp",
+    "voltage": "220V",
+    "powerKw": 1.1,
+    "powerLabel": "1.1 kW (1100W)",
+    "dimensions": "700 × 500 × 1000 mm",
+    "capacityLabel": "Con lăn 400 mm · 1 người đứng máy",
+    "useCases": [
+      "xuong-banh-mi"
+    ],
+    "highlights": [
+      "Thiết kế hồi bánh về phía trước để 1 thợ vừa thả bột vừa nhặt bánh lên khay",
+      "Năng suất tương đương 4–5 thợ vê tay lành nghề",
+      "Chiều dài chỉ 0.7m phù hợp mọi không gian lò bánh mì"
+    ],
+    "specs": [
+      {
+        "label": "Chiều dài con lăn",
+        "value": "400 mm"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 1100W (1.1 kW)"
+      },
+      {
+        "label": "Trọng lượng máy",
+        "value": "70 kg"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "700 × 500 × 1000 mm"
+      }
+    ]
+  },
+  {
+    "id": "may-ve-bot-mot-bang-tai",
+    "sku": "MVB-1BT",
+    "name": "Máy Vê Bột Bánh Mì 1 Băng Tải Dài Công Nghiệp",
+    "categoryId": "may-ve-bot",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-ve-bot-mot-bang-tai.webp",
+    "voltage": "220V",
+    "powerKw": 2.0,
+    "powerLabel": "2.0 kW (2000W)",
+    "dimensions": "700 × 2200 × 1000 mm",
+    "capacityLabel": "Con lăn 400 / 500 / 600 mm",
+    "useCases": [
+      "xuong-banh-mi"
+    ],
+    "highlights": [
+      "Băng tải dài 2.2m vê ổ bánh mì dài, baguette chặt ruột và đồng đều tuyệt đối",
+      "Tùy chọn khổ con lăn 400 / 500 / 600 mm theo cỡ bánh",
+      "Kết nối mượt mà ngay sau máy chia bột thành dây chuyền liên hoàn"
+    ],
+    "specs": [
+      {
+        "label": "Tùy chọn khổ con lăn",
+        "value": "400 mm / 500 mm / 600 mm"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 2.0 kW"
+      },
+      {
+        "label": "Trọng lượng máy",
+        "value": "130 kg"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "700 × 2200 × 1000 mm"
+      }
+    ],
+    "variants": [
+      {
+        "id": "400mm",
+        "label": "Con lăn 400mm",
+        "sku": "MVB-1BT-400"
+      },
+      {
+        "id": "500mm",
+        "label": "Con lăn 500mm",
+        "sku": "MVB-1BT-500"
+      },
+      {
+        "id": "600mm",
+        "label": "Con lăn 600mm",
+        "sku": "MVB-1BT-600"
+      }
+    ]
+  },
+  {
+    "id": "may-ve-bot-nhap-khau",
+    "sku": "MVB-NK40",
+    "name": "Máy Vê Bột Tạo Hình Bánh Mì Nhập Khẩu Nguyên Chiếc",
+    "categoryId": "may-ve-bot",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-ve-bot-nhap-khau.webp",
+    "voltage": "220V",
+    "powerKw": 0.75,
+    "powerLabel": "0.75 kW (750W)",
+    "dimensions": "660 × 1390 × 1060 mm",
+    "capacityLabel": "Con lăn 400 mm · Thân đúc 240kg",
+    "useCases": [
+      "xuong-banh-mi",
+      "tiem-banh-ngot"
+    ],
+    "highlights": [
+      "Khung thân đúc nặng 240kg cực kỳ đầm tĩnh, độ chính xác khe cán cao",
+      "Chỉnh độ chặt và chiều dài ổ bánh linh hoạt cho baguette, toast, bánh mì Âu",
+      "Tiết kiệm điện chỉ 0.75kW trên nguồn 220V"
+    ],
+    "specs": [
+      {
+        "label": "Chiều dài con lăn",
+        "value": "40 cm (400 mm)"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 0.75 kW"
+      },
+      {
+        "label": "Trọng lượng máy",
+        "value": "240 kg"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "660 × 1390 × 1060 mm"
+      }
+    ],
+    "origin": "Nhập khẩu"
+  },
+  {
+    "id": "may-can-bot-de-ban-mini-fkm220",
+    "sku": "FKM220",
+    "name": "Máy Cán Bột Để Bàn Mini FKM220 (Lu 22cm)",
+    "categoryId": "may-can-bot",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-can-bot-de-ban-mini-fkm220.webp",
+    "voltage": "220V",
+    "powerKw": 0.75,
+    "powerLabel": "0.75 kW (750W)",
+    "dimensions": "350 × 250 × 450 mm",
+    "capacityLabel": "Khổ lu cán 220 mm",
+    "useCases": [
+      "banh-bao-thuc-pham",
+      "tiem-banh-ngot",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "Nhỏ gọn nặng chỉ 20kg — chuyên cán vỏ há cảo, sủi cảo, mì tươi & vỏ bánh bao nhỏ",
+      "Con lăn thép không gỉ điều chỉnh độ dày mỏng nhanh chóng",
+      "Dùng điện 220V cắm chạy ngay"
+    ],
+    "specs": [
+      {
+        "label": "Khổ lu máy cán",
+        "value": "220 mm"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 0.75 kW"
+      },
+      {
+        "label": "Trọng lượng máy",
+        "value": "20 kg"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "350 × 250 × 450 mm"
+      }
+    ]
+  },
+  {
+    "id": "may-can-bot-viet-nam-vn-c1",
+    "sku": "VN-C1",
+    "name": "Máy Cán Bột Công Nghiệp Việt Nam VN-C1",
+    "categoryId": "may-can-bot",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-can-bot-viet-nam-vn-c1.webp",
+    "voltage": "220V",
+    "powerKw": 1.1,
+    "powerLabel": "1.1 kW (1100W)",
+    "dimensions": "700 × 500 × 1100 mm",
+    "capacityLabel": "Lu cán 400 / 500 / 600 mm",
+    "useCases": [
+      "banh-bao-thuc-pham",
+      "xuong-banh-mi"
+    ],
+    "highlights": [
+      "Chuyên trị cán bột bánh bao ngàn lớp mịn trắng bóng đặc trưng",
+      "Mô-tơ 1.1kW khỏe khoắn với 3 tùy chọn khổ lu 40cm / 50cm / 60cm",
+      "Dễ vận hành, linh kiện bền dễ thay thế"
+    ],
+    "specs": [
+      {
+        "label": "Tùy chọn khổ lu cán",
+        "value": "400 mm / 500 mm / 600 mm"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 1.1 kW"
+      },
+      {
+        "label": "Trọng lượng máy",
+        "value": "85 kg"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "700 × 500 × 1100 mm"
+      }
+    ],
+    "origin": "Việt Nam",
+    "variants": [
+      {
+        "id": "lu400",
+        "label": "Khổ lu 400mm",
+        "sku": "VN-C1-400"
+      },
+      {
+        "id": "lu500",
+        "label": "Khổ lu 500mm",
+        "sku": "VN-C1-500"
+      },
+      {
+        "id": "lu600",
+        "label": "Khổ lu 600mm",
+        "sku": "VN-C1-600"
+      }
+    ]
+  },
+  {
+    "id": "may-can-bot-de-ban-fdd-t450a-t520a",
+    "sku": "FDD-T450A/T520A",
+    "name": "Máy Cán Bột Ngàn Lớp Đảo Chiều Để Bàn (FDD-T450A / FDD-T520A)",
+    "categoryId": "may-can-bot",
+    "price": null,
+    "status": "active",
+    "featured": true,
+    "image": "/images/products/may-can-bot-de-ban-fdd-t450a-t520a.webp",
+    "voltage": "220V",
+    "powerKw": 0.55,
+    "powerLabel": "0.55 kW (550W)",
+    "dimensions": "1700–2080 × 620 × 820 mm",
+    "capacityLabel": "Băng tải đảo chiều · Lu 450 / 520 mm",
+    "useCases": [
+      "tiem-banh-ngot",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "Cán bột bơ ngàn lớp làm Croissant, Puff Pastry, Đế Tart & Bánh Pía cực chuẩn",
+      "2 cánh băng tải gập gọn khi không sử dụng giúp tiết kiệm diện tích bếp",
+      "Đảo chiều băng tải mượt không làm rách lớp bơ lạnh"
+    ],
+    "specs": [
+      {
+        "label": "Model & Khổ lu",
+        "value": "FDD-T450A (Lu 450mm) / FDD-T520A (Lu 520mm)"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 0.55 kW"
+      },
+      {
+        "label": "Trọng lượng máy",
+        "value": "117 kg"
+      },
+      {
+        "label": "Kích thước mở băng tải",
+        "value": "1700 / 2080 × 620 × 820–880 mm"
+      }
+    ],
+    "variants": [
+      {
+        "id": "t450a",
+        "label": "FDD-T450A (Lu 450mm)",
+        "sku": "FDD-T450A",
+        "dimensions": "1700 × 620 × 820 mm"
+      },
+      {
+        "id": "t520a",
+        "label": "FDD-T520A (Lu 520mm)",
+        "sku": "FDD-T520A",
+        "dimensions": "2080 × 620 × 880 mm"
+      }
+    ]
+  },
+  {
+    "id": "may-can-bot-dung-fdd-f520-f650",
+    "sku": "FDD-F520/F650",
+    "name": "Máy Cán Bột Ngàn Lớp Dáng Đứng Công Nghiệp (FDD-F520 / FDD-F650)",
+    "categoryId": "may-can-bot",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-can-bot-dung-fdd-f520-f650.webp",
+    "voltage": "220V",
+    "powerKw": 0.55,
+    "powerLabel": "0.55 kW (550W)",
+    "dimensions": "2250–2950 × 880–1100 × 1180 mm",
+    "capacityLabel": "Dáng đứng · Lu 520 / 650 mm",
+    "useCases": [
+      "tiem-banh-ngot",
+      "xuong-banh-mi"
+    ],
+    "highlights": [
+      "Chân đứng độc lập kèm bàn đạp đảo chiều rảnh tay cho thợ bánh chuyên nghiệp",
+      "Băng tải dài tới gần 3m cán những tấm bột croissant & danish khổ lớn",
+      "Gập gọn hai cánh băng tải thẳng đứng sau ca làm việc"
+    ],
+    "specs": [
+      {
+        "label": "Model & Khổ lu",
+        "value": "FDD-F520 (Lu 520mm) / FDD-F650 (Lu 650mm)"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 0.55 kW"
+      },
+      {
+        "label": "Trọng lượng máy",
+        "value": "190 kg"
+      },
+      {
+        "label": "Kích thước mở băng tải",
+        "value": "2250 / 2950 × 880 / 1100 × 1180 mm"
+      }
+    ],
+    "variants": [
+      {
+        "id": "f520",
+        "label": "FDD-F520 (Lu 520mm)",
+        "sku": "FDD-F520",
+        "dimensions": "2250 × 880 × 1180 mm"
+      },
+      {
+        "id": "f650",
+        "label": "FDD-F650 (Lu 650mm)",
+        "sku": "FDD-F650",
+        "dimensions": "2950 × 1100 × 1180 mm"
+      }
+    ]
+  },
+  {
+    "id": "tu-hap-banh-bao-chin-viet-nam-5-khay",
+    "sku": "THC-VN5",
+    "name": "Tủ Hấp & Giữ Nóng Bánh Bao Trưng Bày 5 Khay (Việt Nam)",
+    "categoryId": "tu-hap-banh-bao",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/tu-hap-banh-bao-chin-viet-nam-5-khay.webp",
+    "voltage": "220V",
+    "powerKw": 1.5,
+    "powerLabel": "1.5 kW (1500W)",
+    "dimensions": "450 × 400 × 750 mm",
+    "capacityLabel": "5 khay trưng bày",
+    "useCases": [
+      "banh-bao-thuc-pham",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "4 mặt kính trưng bày giữ nóng bánh bao hấp dẫn tại quầy bán sáng",
+      "Tích hợp rơ-le tự động ngắt nhiệt bảo vệ thanh đốt khi cạn nước",
+      "Điều chỉnh nhiệt linh hoạt 30–100°C"
+    ],
+    "specs": [
+      {
+        "label": "Số tầng khay",
+        "value": "5 khay Inox trưng bày"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "30 – 100 °C"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V · 1.5 kW"
+      },
+      {
+        "label": "An toàn",
+        "value": "Tự ngắt nhiệt khi hết nước"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "450 × 400 × 750 mm"
+      }
+    ],
+    "origin": "Việt Nam"
+  },
+  {
+    "id": "tu-hap-banh-bao-chin-nhap-khau-5-khay",
+    "sku": "THC-NK5",
+    "name": "Tủ Hấp & Giữ Nóng Bánh Bao Trưng Bày 5 Khay (Nhập Khẩu)",
+    "categoryId": "tu-hap-banh-bao",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/tu-hap-banh-bao-chin-nhap-khau-5-khay.webp",
+    "voltage": "220V",
+    "powerKw": 1.5,
+    "powerLabel": "1.5 kW (1500W)",
+    "dimensions": "450 × 400 × 750 mm",
+    "capacityLabel": "5 khay trưng bày cao cấp",
+    "useCases": [
+      "banh-bao-thuc-pham",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "Độ hoàn thiện khung kính & đèn chiếu sáng cao cấp chuẩn chuỗi cửa hàng tiện lợi",
+      "Hơi nước tỏa đều giữ vỏ bánh bao mềm ẩm suốt cả ngày không bị nhão",
+      "Cảm biến tự ngắt nhiệt khi cạn nước"
+    ],
+    "specs": [
+      {
+        "label": "Số tầng khay",
+        "value": "5 khay trưng bày"
+      },
+      {
+        "label": "Dải nhiệt độ",
+        "value": "30 – 100 °C"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V · 1.5 kW"
+      },
+      {
+        "label": "An toàn",
+        "value": "Tự ngắt nhiệt khi hết nước"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "450 × 400 × 750 mm"
+      }
+    ],
+    "origin": "Nhập khẩu"
+  },
+  {
+    "id": "tu-hap-banh-bao-song-nhap-khau",
+    "sku": "THS-NK-612",
+    "name": "Tủ Hấp Sống Công Nghiệp Inox 304 (6 / 8 / 10 / 12 Khay)",
+    "categoryId": "tu-hap-banh-bao",
+    "price": null,
+    "status": "active",
+    "featured": true,
+    "image": "/images/products/tu-hap-banh-bao-song-nhap-khau.webp",
+    "voltage": "220V/380V",
+    "powerKw": 9.0,
+    "powerLabel": "9.0 kW (Inox 304)",
+    "dimensions": "700 × 620 × 1150 mm",
+    "capacityLabel": "6 / 8 / 10 / 12 khay · 20–30 phút/mẻ",
+    "useCases": [
+      "banh-bao-thuc-pham",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "Hấp chín từ bánh bao sống, giò chả, cơm công nghiệp, xôi, gà & hải sản chỉ 20–30 phút/mẻ",
+      "Chất liệu Inox 304 cao cấp kèm phao cấp nước tự động & hộp điều khiển nhiệt tách rời",
+      "Khoảng cách khay rộng 8.5cm cho bánh bao nở cao không chạm khay trên"
+    ],
+    "specs": [
+      {
+        "label": "Tùy chọn số khay",
+        "value": "6 khay / 8 khay / 10 khay / 12 khay"
+      },
+      {
+        "label": "Khoảng cách khay",
+        "value": "8.5 cm (tối ưu cho bánh bao nở lớn)"
+      },
+      {
+        "label": "Thời gian hấp chín",
+        "value": "20 – 30 phút / mẻ"
+      },
+      {
+        "label": "Chất liệu",
+        "value": "Inox 304 + Bánh xe đẩy chịu lực"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V hoặc 380V · 9.0 kW"
+      },
+      {
+        "label": "Kích thước tham chiếu",
+        "value": "700 × 620 × 1150 mm"
+      }
+    ],
+    "origin": "Nhập khẩu",
+    "variants": [
+      {
+        "id": "6k",
+        "label": "6 Khay",
+        "sku": "THS-NK-06"
+      },
+      {
+        "id": "8k",
+        "label": "8 Khay",
+        "sku": "THS-NK-08"
+      },
+      {
+        "id": "10k",
+        "label": "10 Khay",
+        "sku": "THS-NK-10"
+      },
+      {
+        "id": "12k",
+        "label": "12 Khay",
+        "sku": "THS-NK-12"
+      }
+    ]
+  },
+  {
+    "id": "bep-chien-don-6l-sn01",
+    "sku": "SN01",
+    "name": "Bếp Chiên Nhúng Điện Đơn Inox 6 Lít SN01",
+    "categoryId": "thiet-bi-phu-kien-che-bien",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/bep-chien-don-6l-sn01.webp",
+    "voltage": "220V",
+    "powerKw": 2.5,
+    "powerLabel": "2.5 kW (2500W)",
+    "dimensions": "435 × 280 × 280 mm",
+    "capacityLabel": "1 hộc 6 Lít",
+    "useCases": [
+      "bep-nha-hang",
+      "cafe-tra-sua",
+      "tiem-banh-ngot"
+    ],
+    "highlights": [
+      "Chiên donut, bánh tiêu, khoai tây, gà rán vàng giòn không cháy dầu",
+      "Rơ-le tự ngắt khi đạt nhiệt độ cài đặt giúp tiết kiệm điện",
+      "Thùng dầu & rổ chiên Inox tháo rời rửa sạch trong 1 phút"
+    ],
+    "specs": [
+      {
+        "label": "Dung tích dầu",
+        "value": "6 Lít (1 ngăn đơn)"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 2.5 kW"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "435 × 280 × 280 mm"
+      }
+    ]
+  },
+  {
+    "id": "bep-chien-doi-12l-sn01s",
+    "sku": "SN01S",
+    "name": "Bếp Chiên Nhúng Điện Đôi Inox 12 Lít SN01S (2.5 kW)",
+    "categoryId": "thiet-bi-phu-kien-che-bien",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/bep-chien-doi-12l-sn01s.webp",
+    "voltage": "220V",
+    "powerKw": 2.5,
+    "powerLabel": "2.5 kW",
+    "dimensions": "550 × 435 × 280 mm",
+    "capacityLabel": "2 hộc (Tổng 12 Lít)",
+    "useCases": [
+      "bep-nha-hang",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "2 ngăn dầu riêng biệt — chiên đồ ngọt (donut) và đồ mặn không lẫn mùi",
+      "Mỗi bên có núm chỉnh nhiệt độc lập tiện tắt bớt 1 ngăn khi vắng khách",
+      "Thân Inox dày sáng bóng"
+    ],
+    "specs": [
+      {
+        "label": "Dung tích dầu",
+        "value": "12 Lít (2 ngăn × 6 Lít)"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 2.5 kW"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "550 × 435 × 280 mm"
+      }
+    ]
+  },
+  {
+    "id": "bep-chien-doi-12l-3kw-sn02",
+    "sku": "SN02",
+    "name": "Bếp Chiên Nhúng Điện Đôi Công Suất Cao 12 Lít SN02 (3.0 kW)",
+    "categoryId": "thiet-bi-phu-kien-che-bien",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/bep-chien-doi-12l-3kw-sn02.webp",
+    "voltage": "220V",
+    "powerKw": 3.0,
+    "powerLabel": "3.0 kW",
+    "dimensions": "640 × 340 × 290 mm",
+    "capacityLabel": "2 hộc (Tổng 12 Lít · 3kW)",
+    "useCases": [
+      "bep-nha-hang",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "Nâng cấp công suất 3.0kW hồi nhiệt dầu cực nhanh khi thả đồ đông lạnh liên tục",
+      "Bề ngang rộng 640mm thao tác 2 rổ chiên thoải mái",
+      "Đầu đốt tháo rời an toàn"
+    ],
+    "specs": [
+      {
+        "label": "Dung tích dầu",
+        "value": "12 Lít (2 ngăn độc lập)"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V / 50Hz · 3.0 kW"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "640 × 340 × 290 mm"
+      }
+    ]
+  },
+  {
+    "id": "may-cha-lang-banh-kem-xm36",
+    "sku": "XM36",
+    "name": "Máy Chà Láng Mặt Bánh Sinh Nhật Tự Động XM36",
+    "categoryId": "thiet-bi-phu-kien-che-bien",
+    "price": null,
+    "status": "active",
+    "featured": true,
+    "image": "/images/products/may-cha-lang-banh-kem-xm36.webp",
+    "voltage": "220V",
+    "powerKw": 0.2,
+    "powerLabel": "220V · Bàn xoay 36cm",
+    "dimensions": "360 × 520 × 570 mm",
+    "capacityLabel": "Đường kính bàn xoay 36 cm",
+    "useCases": [
+      "tiem-banh-ngot"
+    ],
+    "highlights": [
+      "Chà phẳng mịn mặt trên và thành bánh kem sinh nhật vuông góc chỉ trong 30 giây",
+      "Dao gạt đứng & ngang bằng Inox 304 có thước chia vạch chính xác",
+      "Giúp thợ mới làm ra cốt kem phẳng mịn như thợ 5 năm kinh nghiệm"
+    ],
+    "specs": [
+      {
+        "label": "Đường kính bàn xoay",
+        "value": "36 cm (phù hợp bánh từ 4 – 12 inch)"
+      },
+      {
+        "label": "Chất liệu dao & bàn",
+        "value": "Khung thép sơn + Dao gạt Inox 304"
+      },
+      {
+        "label": "Nguồn điện",
+        "value": "220V"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "360 × 520 × 570 mm"
+      }
+    ]
+  },
+  {
+    "id": "may-cat-sandwich-s25-s27-s31",
+    "sku": "S25/S27/S31",
+    "name": "Máy Cắt Lát Bánh Mì Sandwich & Toast Tự Động",
+    "categoryId": "thiet-bi-phu-kien-che-bien",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-cat-sandwich-s25-s27-s31.webp",
+    "voltage": "220V",
+    "powerKw": 0.37,
+    "powerLabel": "0.37 kW (370W)",
+    "dimensions": "780 × 600 × 800 mm",
+    "capacityLabel": "25 / 27 / 31 lưỡi (12–15 mm)",
+    "useCases": [
+      "tiem-banh-ngot",
+      "xuong-banh-mi",
+      "cafe-tra-sua"
+    ],
+    "highlights": [
+      "Cắt nguyên ổ bánh mì gối / toast thành 25–31 lát đều tăm tắp không nát vụn bánh",
+      "Lưỡi cưa thép nhập khẩu sắc bén, vận hành êm nhẹ 370W",
+      "3 tùy chọn độ dày lát cắt: 12mm, 13mm hoặc 15mm"
+    ],
+    "specs": [
+      {
+        "label": "Tùy chọn số lưỡi & độ dày",
+        "value": "31 lưỡi (12mm) / 27 lưỡi (13mm) / 25 lưỡi (15mm)"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V · 0.37 kW"
+      },
+      {
+        "label": "Trọng lượng máy",
+        "value": "65 kg"
+      },
+      {
+        "label": "Kích thước (N×S×C)",
+        "value": "780 × 600 × 800 mm"
+      }
+    ],
+    "variants": [
+      {
+        "id": "s31",
+        "label": "31 Lưỡi (Lát 12mm)",
+        "sku": "S31"
+      },
+      {
+        "id": "s27",
+        "label": "27 Lưỡi (Lát 13mm)",
+        "sku": "S27"
+      },
+      {
+        "id": "s25",
+        "label": "25 Lưỡi (Lát 15mm)",
+        "sku": "S25"
+      }
+    ]
+  },
+  {
+    "id": "may-cat-thit-ks-100e",
+    "sku": "KS-100E",
+    "name": "Máy Cắt Thịt Nướng Kebab & Nhân Bánh Cầm Tay KS-100E",
+    "categoryId": "thiet-bi-phu-kien-che-bien",
+    "price": null,
+    "status": "active",
+    "featured": false,
+    "image": "/images/products/may-cat-thit-ks-100e.webp",
+    "voltage": "220V",
+    "powerKw": 0.08,
+    "powerLabel": "80W Cầm tay",
+    "dimensions": "200 × 200 × 150 mm",
+    "capacityLabel": "Siêu nhẹ 1.5 kg",
+    "useCases": [
+      "xuong-banh-mi",
+      "bep-nha-hang"
+    ],
+    "highlights": [
+      "Thái lát thịt nướng Doner Kebab cho quầy bánh mì Thổ Nhĩ Kỳ siêu tốc",
+      "Trọng lượng nhẹ chỉ 1.5kg kèm vòng chỉnh độ dày lát cắt linh hoạt",
+      "Lưỡi dao tròn thép không gỉ có nắp chắn bảo vệ an toàn"
+    ],
+    "specs": [
+      {
+        "label": "Trọng lượng",
+        "value": "1.5 kg (Cầm tay linh hoạt)"
+      },
+      {
+        "label": "Điện áp / Công suất",
+        "value": "220V · 0.08 kW (80W)"
+      },
+      {
+        "label": "Kích thước",
+        "value": "200 × 200 × 150 mm"
+      }
+    ]
+  }
+]

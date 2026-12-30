@@ -1,0 +1,12 @@
+﻿key,value,note
+companyName,CÔNG TY TNHH TH VINA FOODS,Tên pháp lý công ty
+internationalName,"TH VINA FOODS LTD., CO",Tên giao dịch quốc tế
+taxCode,0317851345,Mã số thuế doanh nghiệp
+hotline,0917133702,Số điện thoại gọi nhanh (viết liền không cách)
+hotlineDisplay,0917 133 702,Số điện thoại hiển thị trên nút bấm
+zaloPhone,0917133702,Số Zalo nhận danh sách yêu cầu báo giá
+email,contact@thvinafoods.vn,Email liên hệ báo giá B2B
+workingHours,08:00 – 18:00 (Thứ 2 – Thứ 7),Khung giờ làm việc
+priceDefaultLabel,Liên hệ nhận báo giá,Nhãn hiển thị khi sản phẩm để trống giá
+addressHcm,"145/10/17 TL13, Phường An Phú Đông, Quận 12, TP. Hồ Chí Minh",Địa chỉ Trụ sở chính TP.HCM
+addressHn,"Số 4, hẻm 475/20/77 đường Nguyễn Trãi, Tổ 16, Phường Hạ Đình, Quận Thanh Xuân, TP. Hà Nội",Địa chỉ Văn phòng đại diện Hà Nội

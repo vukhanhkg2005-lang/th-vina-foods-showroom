@@ -1,0 +1,49 @@
+# IMPLEMENTATION PLAN — Lộ Trình 5 Bước Triển Khai
+
+Dự án được triển khai tuần tự theo từng bước (Phase-by-Phase) để kiểm soát chất lượng thiết kế, độ mượt motion và tính chính xác của dữ liệu.
+
+---
+
+## Bước 1: Khởi Tạo Dự Án Doanh Nghiệp & Pipeline Dữ Liệu / Hình Ảnh (`HOÀN THÀNH`)
+- [x] Khởi tạo GitHub Repository (`th-vina-foods-showroom`) và clone về máy trạm.
+- [x] Thiết lập cấu trúc thư mục chuẩn doanh nghiệp (`AGENTS.md`, `docs/BRIEF.md`, `docs/PLAN.md`, `docs/ARCHITECTURE.md`, `docs/DESIGN_SYSTEM.md`, `docs/GOOGLE_SHEETS_GUIDE.md`).
+- [x] Viết & chạy script `scripts/extract_catalog_assets.py` trích xuất toàn bộ 70 ảnh thiết bị gốc độ phân giải cao và 12 ảnh đại diện danh mục từ `d:\CATALOG_XUAN_THUC[1]_1.pdf`, xử lý sạch tem/thương hiệu cũ và nén chuẩn `WebP`.
+- [x] Chuẩn hóa 100% dữ liệu 12 danh mục & 70 thiết bị vào `src/data/categories.json`, `src/data/products.json`, `src/data/company.json` (mặc định giá: *"Liên hệ nhận báo giá"*).
+- [x] Sinh file mẫu `exports/TH_VINA_FOODS_Catalog_Master.xlsx` (2 Tab: `San_Pham` & `Cau_Hinh_Cong_Ty`) cùng bản `.csv` để sẵn sàng liên kết Google Sheets.
+- [x] Commit & Push hoàn chỉnh Bước 1 lên GitHub.
+
+---
+
+## Bước 2: Khởi Tạo Core Frontend, Design System & Tầng Đồng Bộ Hybrid (Local JSON + Google Sheets)
+- [ ] Khởi tạo Vite + React + TypeScript + Tailwind CSS + Motion (Framer Motion) + Lenis Smooth Scroll.
+- [ ] Cài đặt Design Tokens của phong cách **Warm Industrial Craft** (bảng màu Flour Cream `#F6F2EA`, Warm Plinth `#EAE4D9`, Charcoal Forge `#151517`, Oven Amber `#D95D24`; bộ font `Be Vietnam Pro` / `Plus Jakarta Sans` + `JetBrains Mono`).
+- [ ] Xây dựng tầng dịch vụ `src/services/sheetSync.ts` & hook `useCatalog`:
+  - Đọc tức thì từ `src/data/*.json` (`0ms` chờ).
+  - Tự động đồng bộ ngầm từ Google Sheets (hỗ trợ Thêm / Sửa / Xóa / Ẩn-Hiện sản phẩm, đổi giá, đổi Hotline/Zalo và tự động chuyển đổi link ảnh Google Drive sang link ảnh trực tiếp).
+- [ ] Xây dựng **Navbar kính mờ (kiểu Cordex)**, **Hero Flagship Switcher (kiểu Aperture)** và **Dải chỉ số kỹ thuật Oversized Telemetry (kiểu Paris Bakery)**.
+
+---
+
+## Bước 3: Khu Vực Showroom 12 Danh Mục, Bộ Lọc Thực Tế & Ngăn Kéo Chi Tiết Thiết Bị
+- [ ] Xây dựng **Bento Category Navigator (kiểu Sonu Studio)** cho 12 nhóm thiết bị làm bánh & chế biến thực phẩm.
+- [ ] Xây dựng thanh tìm kiếm tiếng Việt không dấu & bộ lọc thông minh sát thực tế:
+  - Lọc theo nguồn điện (`Điện gia đình 220V` vs `Điện công nghiệp 380V`).
+  - Lọc theo mô hình đầu tư (*Tiệm bánh ngọt & Cafe*, *Lò bánh mì chuyên nghiệp*, *Bếp bánh bao & Thực phẩm*).
+- [ ] Xây dựng công tắc chuyển đổi 2 chế độ xem: **Showroom Card View** và **Bảng Tra Cứu Kỹ Thuật Nhanh (Quick Spec Index)** cho khách sỉ B2B.
+- [ ] Xây dựng **Slide-Over Spec Drawer (kiểu Aperture + Autoforge)** với các nút chọn biến thể quy cách (tactile pills kiểu *Work Louder*) mà không làm mất vị trí cuộn trang.
+
+---
+
+## Bước 4: Khay Lập Danh Sách Báo Giá (Quote Builder), Gợi Ý Combo Mở Tiệm & Liên Hệ 1 Chạm
+- [ ] Xây dựng khu vực **Gợi ý bộ dây chuyền mẫu theo mô hình tiệm** (chọn 1 chạm để nạp các máy thiết yếu vào danh sách cần báo giá).
+- [ ] Xây dựng **Khay Danh Sách Báo Giá (Floating Quote Tray & Drawer)**:
+  - Tự động cộng **Tổng công suất điện tiêu thụ (`kW`)** và phân loại yêu cầu điện `220V` / `380V`.
+  - Tự động cộng tổng ngân sách (nếu các máy có điền giá trên Sheets) hoặc tổng hợp danh sách mã SKU cần nhận báo giá ưu đãi.
+- [ ] Kết nối luồng liên hệ thông minh 1 chạm: **Gửi danh sách mã máy qua Zalo**, **Sao chép phiếu yêu cầu báo giá**, **Gọi nhanh Hotline** và khu vực Footer thông tin 2 văn phòng TP.HCM & Hà Nội của **TH VINA FOODS**.
+
+---
+
+## Bước 5: Chế Độ Local Studio (Quản Lý Trực Quan Trên Máy), Kiểm Định Hiệu Năng & Bàn Giao
+- [ ] Hoàn thiện **Local Catalog Studio** (chỉ mở trên `localhost` không cần đăng nhập): thêm/sửa/xóa nhanh sản phẩm trên giao diện kéo-thả và xuất ngược ra file `products.json` hoặc `TH_VINA_FOODS_Catalog_Master.xlsx` mới.
+- [ ] Kiểm định chuẩn Web Interface Guidelines: độ mượt Motion 60fps, hỗ trợ `prefers-reduced-motion`, trải nghiệm Mobile cho mọi độ tuổi, chuẩn SEO & OpenGraph.
+- [ ] Hoàn thiện tài liệu bàn giao vận hành và đồng bộ toàn bộ mã nguồn lên GitHub.
