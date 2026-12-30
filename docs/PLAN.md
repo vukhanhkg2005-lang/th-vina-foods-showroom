@@ -14,13 +14,13 @@ Dự án được triển khai tuần tự theo từng bước (Phase-by-Phase) 
 
 ---
 
-## Bước 2: Khởi Tạo Core Frontend, Design System & Tầng Đồng Bộ Hybrid (Local JSON + Google Sheets)
-- [ ] Khởi tạo Vite + React + TypeScript + Tailwind CSS + Motion (Framer Motion) + Lenis Smooth Scroll.
-- [ ] Cài đặt Design Tokens của phong cách **Warm Industrial Craft** (bảng màu Flour Cream `#F6F2EA`, Warm Plinth `#EAE4D9`, Charcoal Forge `#151517`, Oven Amber `#D95D24`; bộ font `Be Vietnam Pro` / `Plus Jakarta Sans` + `JetBrains Mono`).
-- [ ] Xây dựng tầng dịch vụ `src/services/sheetSync.ts` & hook `useCatalog`:
+## Bước 2: Khởi Tạo Core Frontend, Design System & Tầng Đồng Bộ Hybrid (Local JSON + Google Sheets) (`HOÀN THÀNH`)
+- [x] Khởi tạo Vite + React + TypeScript + Tailwind CSS + Motion (Framer Motion) + Lenis Smooth Scroll.
+- [x] Cài đặt Design Tokens của phong cách **Warm Industrial Craft** (bảng màu Flour Cream `#F6F2EA`, Warm Plinth `#EAE4D9`, Charcoal Forge `#141416`, Oven Amber `#D95D24`; bộ font `Be Vietnam Pro` / `Plus Jakarta Sans` + `JetBrains Mono`).
+- [x] Xây dựng tầng dịch vụ `src/services/sheetSync.ts` & hook `useCatalog`:
   - Đọc tức thì từ `src/data/*.json` (`0ms` chờ).
   - Tự động đồng bộ ngầm từ Google Sheets (hỗ trợ Thêm / Sửa / Xóa / Ẩn-Hiện sản phẩm, đổi giá, đổi Hotline/Zalo và tự động chuyển đổi link ảnh Google Drive sang link ảnh trực tiếp).
-- [ ] Xây dựng **Navbar kính mờ (kiểu Cordex)**, **Hero Flagship Switcher (kiểu Aperture)** và **Dải chỉ số kỹ thuật Oversized Telemetry (kiểu Paris Bakery)**.
+- [x] Xây dựng **Navbar kính mờ (kiểu Cordex)**, **Hero Flagship Switcher (kiểu Aperture)** và **Dải chỉ số kỹ thuật Oversized Telemetry (kiểu Paris Bakery)**.
 
 ---
 
