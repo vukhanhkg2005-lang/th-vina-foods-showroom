@@ -1,20 +1,18 @@
 @import "tailwindcss";
 
 @theme {
-  --color-canvas: #F6F2EA;
-  --color-plinth: #EAE4D9;
-  --color-plinth-deep: #DFD7C8;
-  --color-surface: #FFFFFF;
-  --color-forge: #141416;
-  --color-forge-card: #1C1D21;
-  --color-forge-border: #2B2D33;
-  --color-ink: #171719;
-  --color-muted: #57544E;
+  --color-canvas: #EFEAE1;
+  --color-canvas-deep: #E5DFD3;
+  --color-forge: #0D0E10;
+  --color-forge-elevated: #15171B;
+  --color-forge-line: #24272E;
+  --color-ink: #141416;
+  --color-muted: #5A564F;
   --color-amber: #D95D24;
-  --color-amber-hover: #BF4D19;
-  --color-steel: #2E343B;
-  --color-hairline: #DDD6C8;
+  --color-amber-hover: #C04D18;
+  --color-hairline: #D4CDC0;
 
+  --font-condensed: "Barlow Condensed", "Plus Jakarta Sans", sans-serif;
   --font-display: "Plus Jakarta Sans", "Be Vietnam Pro", system-ui, sans-serif;
   --font-sans: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
@@ -41,10 +39,37 @@
     overflow: hidden;
   }
 
-  /* Tabular numerals for technical specs, prices, dimensions & power ratings */
   .tabular-specs {
     font-family: var(--font-mono);
     font-variant-numeric: tabular-nums;
+  }
+
+  .font-industrial {
+    font-family: var(--font-condensed);
+    letter-spacing: -0.01em;
+  }
+
+  /* Subtle tactile industrial grain overlay (0.03 opacity, zero interaction block) */
+  .grain-overlay {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  }
+
+  /* Realistic grounded contact shadow under frameless transparent machinery */
+  .machine-drop-dark {
+    filter: drop-shadow(0 26px 34px rgba(0, 0, 0, 0.62)) drop-shadow(0 6px 12px rgba(0, 0, 0, 0.45));
+  }
+
+  .machine-drop-light {
+    filter: drop-shadow(0 20px 24px rgba(24, 22, 18, 0.16)) drop-shadow(0 4px 8px rgba(24, 22, 18, 0.08));
+  }
+
+  /* Hide native scrollbar on horizontal drag showroom rail */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
   }
 
   :focus-visible {

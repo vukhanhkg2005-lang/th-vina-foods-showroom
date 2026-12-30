@@ -21,10 +21,10 @@ export function App() {
   } = useCatalog();
 
   return (
-    <div className="min-h-screen overflow-x-clip bg-[#F6F2EA] text-[#171719]">
+    <div className="grain-overlay min-h-screen overflow-x-clip bg-[#EFEAE1] text-[#141416]">
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-xl focus:bg-[#D95D24] focus:px-4 focus:py-2 focus:text-xs focus:font-semibold focus:text-white"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-[#D95D24] focus:px-4 focus:py-2 focus:text-xs focus:font-semibold focus:text-white"
       >
         Bỏ qua đến nội dung chính
       </a>

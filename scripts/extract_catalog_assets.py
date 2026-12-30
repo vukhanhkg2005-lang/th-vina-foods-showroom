@@ -2,18 +2,25 @@
 extract_catalog_assets.py
 -------------------------
 Trích xuất toàn bộ 70 ảnh thiết bị gốc độ phân giải cao và 12 ảnh đại diện danh mục
-từ file PDF Catalog 31 trang, khớp tọa độ (x, y) chính xác 1-1 với từng mã sản phẩm,
-xử lý sạch nhãn thương hiệu cũ và xuất chuẩn WebP tối ưu cho web.
+trực tiếp từ raw XObject trong file PDF Catalog 31 trang:
+1. Khớp tọa độ (x, y) chính xác 1-1 với từng mã sản phẩm.
+2. Xử lý xóa sạch nhãn dán thương hiệu cũ.
+3. Tách nền trong suốt 100% (Frameless RGBA Cutout) bằng thuật toán Hybrid:
+   IS-Net 1024px Neural Matting + Khử nhiễu viền màu nền (Color Decontamination) + Bảo toàn bề mặt thép Inox.
+4. Cắt sát khung bao thực tế của máy (Tight Silhouette Auto-Crop) TRƯỚC khi scale về 960px
+   để phóng to kích thước hiển thị của thiết bị lên gấp 2–2.5 lần và đồng nhất màu nền tuyệt đối.
 """
 
 import logging
-import os
+import urllib.request
 import warnings
 from pathlib import Path
+import numpy as np
+import onnxruntime as ort
 from PIL import Image, ImageDraw, ImageFilter
 import pypdf
-import pypdf.filters
 from pypdf.generic._image_xobject import _xobj_to_image
+from scipy import ndimage
 
 logging.getLogger("pypdf").setLevel(logging.ERROR)
 warnings.filterwarnings("ignore")
@@ -30,11 +37,12 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 OUT_PRODUCTS = REPO_ROOT / "public" / "images" / "products"
 OUT_CATEGORIES = REPO_ROOT / "public" / "images" / "categories"
 AUDIT_DIR = Path(r"C:\Users\loc\.gemini\antigravity\brain\a841535a-3179-4126-ab1e-bcac42963f7c\scratch")
+MODEL_CACHE = AUDIT_DIR / "models" / "isnet-general-use.onnx"
 
 OUT_PRODUCTS.mkdir(parents=True, exist_ok=True)
 OUT_CATEGORIES.mkdir(parents=True, exist_ok=True)
+MODEL_CACHE.parent.mkdir(parents=True, exist_ok=True)
 
-# 12 Category Hero Images: (category_slug, page_1_based, xobject_key)
 CATEGORY_IMAGE_MAP = [
     ("lo-nuong-banh", 5, "Im0"),
     ("may-danh-kem", 8, "Im0"),
@@ -50,8 +58,6 @@ CATEGORY_IMAGE_MAP = [
     ("thiet-bi-phu-kien-che-bien", 30, "Im0"),
 ]
 
-# 70 Product Images verified by exact (x, y) PDF matrix coordinates:
-# (product_slug, page_1_based, xobject_key, clean_top_sticker)
 PRODUCT_IMAGE_MAP = [
     # Page 06 — Lò nướng bánh (9)
     ("lo-southstar-1-tang-1-khay-yxd-10ac", 6, "Im2", False),
@@ -106,7 +112,7 @@ PRODUCT_IMAGE_MAP = [
     # Page 19 — Lò xoay công nghiệp (3)
     ("lo-xoay-5-khay-nhap-khau", 19, "Im0", False),
     ("lo-xoay-cong-nghiep-nhap-khau", 19, "Im1", False),
-    ("lo-xoay-cong-nghiep-viet-nam", 19, "Im2", True),  # Clean old blue sticker on hood
+    ("lo-xoay-cong-nghiep-viet-nam", 19, "Im2", True),
     # Page 21 — Máy trộn bột (6)
     ("may-tron-bot-10-15l-ssd10d-ssd15d", 21, "Im4", False),
     ("may-tron-bot-20l-hs-20", 21, "Im3", False),
@@ -141,14 +147,26 @@ PRODUCT_IMAGE_MAP = [
 ]
 
 
+def get_onnx_session() -> tuple[ort.InferenceSession, str]:
+    if not MODEL_CACHE.exists():
+        url = "https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx"
+        urllib.request.urlretrieve(url, MODEL_CACHE)
+    sess = ort.InferenceSession(str(MODEL_CACHE), providers=["CPUExecutionProvider"])
+    return sess, sess.get_inputs()[0].name
+
+
 def extract_single_xobj(page, key: str) -> Image.Image:
-    xobjs = page['/Resources']['/XObject'].get_object()
-    xobj = xobjs[f'/{key}'].get_object()
+    xobjs = page["/Resources"]["/XObject"].get_object()
+    xobj = xobjs[f"/{key}"].get_object()
     _, _, pil_img = _xobj_to_image(xobj)
     return pil_img
 
 
-def clean_blue_sticker_region(work: Image.Image, x_range: tuple[float, float], y_range: tuple[float, float]) -> None:
+def clean_blue_sticker_region(
+    work: Image.Image,
+    x_range: tuple[float, float],
+    y_range: tuple[float, float],
+) -> None:
     px = work.load()
     w, h = work.size
     min_x, min_y, max_x, max_y = w, h, 0, 0
@@ -182,98 +200,215 @@ def clean_blue_sticker_region(work: Image.Image, x_range: tuple[float, float], y
         work.paste(patch, (x0, y0))
 
 
-def normalize_image(img: Image.Image, max_dim: int = 960, clean_sticker: bool = False, clean_category_reflection: bool = False) -> Image.Image:
-    # Convert CMYK / Palette properly; preserve RGBA transparency if present!
+def hybrid_frameless_cutout(
+    img: Image.Image,
+    sess: ort.InferenceSession,
+    in_name: str,
+    max_dim: int = 960,
+    clean_sticker: bool = False,
+    is_category_collage: bool = False,
+) -> Image.Image:
+    # 1. Pre-downscale giant 4000px+ print files to 1600px working resolution before matting for speed + razor sharpness
     if img.mode == "CMYK":
         img = img.convert("RGB")
     elif img.mode == "P":
         img = img.convert("RGBA")
-    elif img.mode not in ("RGB", "RGBA"):
-        img = img.convert("RGBA" if "A" in img.mode else "RGB")
 
-    # Remove old blue branding sticker on Lò xoay Việt Nam & its category hero reflection
-    if clean_sticker or clean_category_reflection:
-        work = img.convert("RGB")
-        if clean_sticker:
-            clean_blue_sticker_region(work, (0.45, 0.85), (0.04, 0.30))
-        if clean_category_reflection:
-            clean_blue_sticker_region(work, (0.14, 0.32), (0.18, 0.29))
-            clean_blue_sticker_region(work, (0.14, 0.32), (0.70, 0.82))
-        if img.mode == "RGBA":
-            r_ch, g_ch, b_ch = work.split()
-            a_ch = img.split()[3]
-            img = Image.merge("RGBA", (r_ch, g_ch, b_ch, a_ch))
-        else:
-            img = work
+    w0, h0 = img.size
+    if max(w0, h0) > 1600:
+        s0 = 1600.0 / float(max(w0, h0))
+        img = img.resize((max(1, int(w0 * s0)), max(1, int(h0 * s0))), Image.Resampling.LANCZOS)
 
-    # Auto-trim excessive transparent padding if RGBA, then add uniform breathing room
+    # For category hero collages, crop off the bottom faded mirror reflection (~bottom 42%) BEFORE matting so only crisp real machines remain!
+    if is_category_collage:
+        cw, ch = img.size
+        img = img.crop((0, 0, cw, int(ch * 0.56)))
+
+    # If image ALREADY has native PDF alpha channel (e.g., Page 30 SMask), respect it!
     if img.mode == "RGBA":
-        alpha = img.split()[3]
-        bbox = alpha.getbbox()
-        if bbox:
-            img = img.crop(bbox)
+        a_ext = np.array(img.split()[3])
+        if a_ext.min() < 10:
+            bbox = img.split()[3].getbbox()
+            if bbox:
+                img = img.crop(bbox)
+            wf, hf = img.size
+            if max(wf, hf) > max_dim:
+                sf = max_dim / float(max(wf, hf))
+                img = img.resize((max(1, int(wf * sf)), max(1, int(hf * sf))), Image.Resampling.LANCZOS)
+            return img
 
-    # Resize down if larger than max_dim while keeping crisp Lanczos sharpness
-    w, h = img.size
-    if max(w, h) > max_dim:
-        scale = max_dim / float(max(w, h))
-        img = img.resize((max(1, int(w * scale)), max(1, int(h * scale))), Image.Resampling.LANCZOS)
+    rgb = img.convert("RGB")
+    if clean_sticker:
+        clean_blue_sticker_region(rgb, (0.45, 0.85), (0.04, 0.30))
+    if is_category_collage:
+        # Clean top hood sticker on left machine of lo-xoay-cong-nghiep if present
+        clean_blue_sticker_region(rgb, (0.14, 0.32), (0.30, 0.52))
 
-    return img
+    orig_w, orig_h = rgb.size
+    rgb_np = np.array(rgb, dtype=np.float32)
+
+    # 2. Estimate synthetic background row profile from outer left/right strips
+    strip_w = max(3, orig_w // 80)
+    bg_left = np.median(rgb_np[:, :strip_w, :], axis=1)
+    bg_right = np.median(rgb_np[:, -strip_w:, :], axis=1)
+    bg_row = 0.5 * (bg_left + bg_right)
+    bg_row = ndimage.gaussian_filter1d(bg_row, sigma=max(4, orig_h // 40), axis=0)[:, None, :]
+
+    diff_max = np.max(np.abs(rgb_np - bg_row), axis=2)
+    bg_rb = bg_row[:, :, 0] - bg_row[:, :, 2]
+    im_rb = rgb_np[:, :, 0] - rgb_np[:, :, 2]
+    chroma_diff = np.abs(im_rb - bg_rb)
+    color_evidence = np.maximum(diff_max, chroma_diff * 1.35)
+
+    # 3. IS-Net 1024x1024 salient hardware matting
+    resized = rgb.resize((1024, 1024), Image.Resampling.BILINEAR)
+    arr = np.array(resized, dtype=np.float32) / 255.0 - 0.5
+    chw = np.transpose(arr, (2, 0, 1))[None, ...]
+    pred = sess.run(None, {in_name: chw})[0][0, 0]
+    ma, mi = float(pred.max()), float(pred.min())
+    isnet_alpha = (pred - mi) / max(1e-6, (ma - mi))
+    isnet_full = (
+        np.array(
+            Image.fromarray((np.clip(isnet_alpha, 0, 1) * 255).astype(np.uint8), mode="L").resize(
+                (orig_w, orig_h), Image.Resampling.LANCZOS
+            ),
+            dtype=np.float32,
+        )
+        / 255.0
+    )
+
+    # 4. Hybrid Union: Background can ONLY propagate from outer frame borders through pixels that match synthetic BG AND IS-Net considers non-foreground
+    can_be_bg = (color_evidence < 21.0) & (isnet_full < 0.55)
+    seeds = np.zeros((orig_h, orig_w), dtype=bool)
+    seeds[0, :] = color_evidence[0, :] < 28.0
+    seeds[-1, :] = color_evidence[-1, :] < 28.0
+    seeds[:, 0] = color_evidence[:, 0] < 28.0
+    seeds[:, -1] = color_evidence[:, -1] < 28.0
+
+    bg_connected = ndimage.binary_propagation(seeds, mask=can_be_bg)
+    interior_holes = (isnet_full < 0.12) & (color_evidence < 14.0)
+    true_bg = bg_connected | interior_holes
+
+    hard_fg = ~true_bg
+    labeled, ncomp = ndimage.label(hard_fg)
+    if ncomp > 1:
+        sizes = ndimage.sum(hard_fg, labeled, range(1, ncomp + 1))
+        max_sz = max(sizes)
+        min_keep = max(60, max_sz * (0.015 if not is_category_collage else 0.008))
+        for idx_c, sz in enumerate(sizes, start=1):
+            if sz < min_keep:
+                hard_fg[labeled == idx_c] = False
+
+    core_fg = ndimage.binary_erosion(hard_fg, iterations=2)
+    dilated_fg = ndimage.binary_dilation(hard_fg, iterations=2)
+    boundary_band = dilated_fg & (~core_fg)
+
+    soft_ramp = np.clip((color_evidence - 8.0) / 16.0, 0.0, 1.0)
+    blended_edge = np.maximum(isnet_full, soft_ramp) * hard_fg.astype(np.float32)
+    smooth_hard = ndimage.gaussian_filter(hard_fg.astype(np.float32), sigma=0.85)
+    alpha_final = np.where(
+        core_fg,
+        1.0,
+        np.where(boundary_band, np.maximum(blended_edge, smooth_hard), 0.0),
+    )
+    alpha_final = np.where(alpha_final < 0.05, 0.0, np.clip(alpha_final, 0.0, 1.0))
+
+    # 5. Color decontamination along anti-aliased edge pixels so zero grey halo appears on dark or cream stages
+    edge_mask = (alpha_final > 0.05) & (alpha_final < 0.96)
+    a_exp = np.maximum(alpha_final[..., None], 0.18)
+    unmixed = np.clip((rgb_np - (1.0 - alpha_final[..., None]) * bg_row) / a_exp, 0, 255)
+    fg = np.where(edge_mask[..., None], unmixed, rgb_np)
+
+    rgba = np.dstack([fg.astype(np.uint8), (alpha_final * 255).astype(np.uint8)])
+    out = Image.fromarray(rgba, mode="RGBA")
+
+    # 6. Tight crop around actual machine silhouette FIRST (maximizing product zoom!)
+    nz = np.argwhere(alpha_final > 0.08)
+    if len(nz) > 0:
+        y0, x0 = nz.min(axis=0)
+        y1, x1 = nz.max(axis=0)
+        pad_x = max(4, int((x1 - x0) * 0.018))
+        pad_y = max(4, int((y1 - y0) * 0.018))
+        out = out.crop(
+            (
+                max(0, int(x0 - pad_x)),
+                max(0, int(y0 - pad_y)),
+                min(orig_w, int(x1 + pad_x + 1)),
+                min(orig_h, int(y1 + pad_y + 1)),
+            )
+        )
+
+    # 7. Scale cropped machine cleanly to target max_dim
+    cw, ch = out.size
+    if max(cw, ch) > max_dim:
+        scale = max_dim / float(max(cw, ch))
+        out = out.resize((max(1, int(cw * scale)), max(1, int(ch * scale))), Image.Resampling.LANCZOS)
+
+    return out
 
 
 def main():
+    sess, in_name = get_onnx_session()
     reader = pypdf.PdfReader(str(PDF_PATH))
+
     def get_img(pno: int, key: str) -> Image.Image:
         return extract_single_xobj(reader.pages[pno - 1], key)
 
-    print(f"Extracting {len(CATEGORY_IMAGE_MAP)} category images...")
+    print(f"Processing {len(CATEGORY_IMAGE_MAP)} frameless category cutouts...")
     for slug, pno, key in CATEGORY_IMAGE_MAP:
         raw = get_img(pno, key)
-        norm = normalize_image(
+        cut = hybrid_frameless_cutout(
             raw,
-            max_dim=1200,
+            sess,
+            in_name,
+            max_dim=1080,
             clean_sticker=False,
-            clean_category_reflection=(slug == "lo-xoay-cong-nghiep"),
+            is_category_collage=True,
         )
-        out_path = OUT_CATEGORIES / f"{slug}.webp"
-        norm.save(out_path, "WEBP", quality=86, method=4)
+        cut.save(OUT_CATEGORIES / f"{slug}.webp", "WEBP", quality=90, method=4)
 
-    print(f"Extracting {len(PRODUCT_IMAGE_MAP)} product images...")
+    print(f"Processing {len(PRODUCT_IMAGE_MAP)} frameless high-zoom product cutouts...")
     thumbs = []
     for idx, (slug, pno, key, clean_flag) in enumerate(PRODUCT_IMAGE_MAP):
         raw = get_img(pno, key)
-        norm = normalize_image(raw, max_dim=920, clean_sticker=clean_flag)
-        out_path = OUT_PRODUCTS / f"{slug}.webp"
-        norm.save(out_path, "WEBP", quality=88, method=4)
-        thumbs.append((idx + 1, slug, norm))
+        cut = hybrid_frameless_cutout(
+            raw,
+            sess,
+            in_name,
+            max_dim=960,
+            clean_sticker=clean_flag,
+            is_category_collage=False,
+        )
+        cut.save(OUT_PRODUCTS / f"{slug}.webp", "WEBP", quality=90, method=4)
+        thumbs.append((idx + 1, slug, cut))
+        if (idx + 1) % 10 == 0:
+            print(f"  Completed {idx + 1}/70 products...")
 
-    # Build visual audit contact sheet (10 cols x 7 rows)
+    # Generate dual-tone seamless audit sheet (odd rows on dark #111214, even rows on warm stone #F2EFE8, ZERO inner boxes!)
     cols, rows = 10, 7
-    cell_w, cell_h = 180, 190
-    sheet = Image.new("RGB", (cols * cell_w, rows * cell_h), (246, 242, 234))
+    cell_w, cell_h = 190, 195
+    sheet = Image.new("RGB", (cols * cell_w, rows * cell_h), (242, 239, 232))
     draw = ImageDraw.Draw(sheet)
-    for i, (num, slug, im) in enumerate(thumbs):
-        cx = (i % cols) * cell_w
-        cy = (i // cols) * cell_h
-        draw.rectangle([cx + 4, cy + 4, cx + cell_w - 4, cy + cell_h - 4], fill=(234, 228, 217), outline=(210, 202, 188))
-        preview = im.copy()
-        preview.thumbnail((cell_w - 20, cell_h - 40), Image.Resampling.LANCZOS)
-        px_off = cx + (cell_w - preview.width) // 2
-        py_off = cy + 8 + (cell_h - 40 - preview.height) // 2
-        if preview.mode == "RGBA":
-            sheet.paste(preview, (px_off, py_off), preview)
-        else:
-            sheet.paste(preview, (px_off, py_off))
-        label = f"#{num:02d} {slug[:18]}"
-        draw.text((cx + 8, cy + cell_h - 22), label, fill=(24, 24, 26))
+    for r in range(rows):
+        if r % 2 == 0:
+            draw.rectangle([0, r * cell_h, cols * cell_w, (r + 1) * cell_h], fill=(17, 18, 20))
 
-    audit_path = AUDIT_DIR / "audit_products_70.png"
+    for i, (num, slug, im) in enumerate(thumbs):
+        r = i // cols
+        cx = (i % cols) * cell_w
+        cy = r * cell_h
+        preview = im.copy()
+        preview.thumbnail((cell_w - 22, cell_h - 36), Image.Resampling.LANCZOS)
+        px_off = cx + (cell_w - preview.width) // 2
+        py_off = cy + 8 + (cell_h - 36 - preview.height) // 2
+        sheet.paste(preview, (px_off, py_off), preview)
+        txt_color = (232, 228, 220) if r % 2 == 0 else (28, 27, 25)
+        draw.text((cx + 8, cy + cell_h - 20), f"#{num:02d} {slug[:17]}", fill=txt_color)
+
+    audit_path = AUDIT_DIR / "audit_frameless_70.png"
     sheet.save(audit_path, "PNG")
     total_kb = sum(p.stat().st_size for p in OUT_PRODUCTS.glob("*.webp")) / 1024
-    cat_kb = sum(p.stat().st_size for p in OUT_CATEGORIES.glob("*.webp")) / 1024
-    print(f"DONE! 70 products ({total_kb:.1f} KB total, avg {total_kb/70:.1f} KB/img) + 12 categories ({cat_kb:.1f} KB total).")
-    print(f"Audit sheet saved to: {audit_path}")
+    print(f"ALL DONE! 70 frameless RGBA WebP products ({total_kb:.1f} KB total). Audit: {audit_path}")
 
 
 if __name__ == "__main__":
