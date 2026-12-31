@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { motion, useScroll, useSpring } from 'motion/react';
-import { Check, ClipboardList, Database, Menu, Phone, RefreshCw, Unplug, X } from 'lucide-react';
+import { Check, ClipboardList, Database, Menu, Phone, RefreshCw, Sliders, Unplug, X } from 'lucide-react';
 import { BrandLogo } from '@/components/common/BrandLogo';
 import type { CompanyConfig } from '@/types/catalog';
 import type { SyncState } from '@/services/sheetSync';
@@ -16,6 +16,7 @@ interface NavbarProps {
   onDisconnectSheet: () => void;
   onRefreshSheet: () => Promise<void>;
   onOpenQuoteDrawer: () => void;
+  onOpenStudio?: () => void;
 }
 
 export function Navbar({
@@ -29,6 +30,7 @@ export function Navbar({
   onDisconnectSheet,
   onRefreshSheet,
   onOpenQuoteDrawer,
+  onOpenStudio,
 }: NavbarProps) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -110,7 +112,19 @@ export function Navbar({
         </nav>
 
         {/* Right Controls */}
-        <div className="flex items-center gap-2.5">
+        <div className="flex items-center gap-2">
+          {isLocalDev && onOpenStudio && (
+            <button
+              type="button"
+              onClick={onOpenStudio}
+              className="hidden items-center gap-1.5 border border-[#D95D24]/55 bg-[#D95D24]/15 px-3 py-1.5 text-xs font-semibold text-[#F7A884] transition-colors hover:bg-[#D95D24] hover:text-white xl:inline-flex"
+              title="Thêm / Sửa / Xóa sản phẩm trực quan không cần đăng nhập (Chỉ mở trên máy cá nhân)"
+            >
+              <Sliders aria-hidden="true" className="h-3.5 w-3.5" />
+              <span>Quản lý SP</span>
+            </button>
+          )}
+
           {isLocalDev && (
             <button
               type="button"
@@ -277,17 +291,32 @@ export function Navbar({
             ))}
           </div>
           {isLocalDev && (
-            <button
-              type="button"
-              onClick={() => {
-                setMobileOpen(false);
-                setSheetPanelOpen(true);
-              }}
-              className="mt-3 flex w-full items-center justify-between border border-white/14 bg-white/5 px-3.5 py-2.5 text-xs text-[#CFCAC0]"
-            >
-              <span>Đồng bộ Google Sheets</span>
-              <span className="tabular-specs">{syncBadgeLabel}</span>
-            </button>
+            <div className="mt-3 flex flex-col gap-2">
+              {onOpenStudio && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMobileOpen(false);
+                    onOpenStudio();
+                  }}
+                  className="flex w-full items-center justify-between border border-[#D95D24]/50 bg-[#D95D24]/15 px-3.5 py-2.5 text-xs font-semibold text-[#F7A884]"
+                >
+                  <span>Mở trình Quản lý Sản phẩm (Local Studio)</span>
+                  <Sliders aria-hidden="true" className="h-3.5 w-3.5" />
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileOpen(false);
+                  setSheetPanelOpen(true);
+                }}
+                className="flex w-full items-center justify-between border border-white/14 bg-white/5 px-3.5 py-2.5 text-xs text-[#CFCAC0]"
+              >
+                <span>Đồng bộ Google Sheets</span>
+                <span className="tabular-specs">{syncBadgeLabel}</span>
+              </button>
+            </div>
           )}
         </div>
       )}

@@ -43,7 +43,7 @@ Dự án được triển khai tuần tự theo từng bước (Phase-by-Phase) 
 
 ---
 
-## Bước 5: Chế Độ Local Studio (Quản Lý Trực Quan Trên Máy), Kiểm Định Hiệu Năng & Bàn Giao
-- [ ] Hoàn thiện **Local Catalog Studio** (chỉ mở trên `localhost` không cần đăng nhập): thêm/sửa/xóa nhanh sản phẩm trên giao diện kéo-thả và xuất ngược ra file `products.json` hoặc `TH_VINA_FOODS_Catalog_Master.xlsx` mới.
-- [ ] Kiểm định chuẩn Web Interface Guidelines: độ mượt Motion 60fps, hỗ trợ `prefers-reduced-motion`, trải nghiệm Mobile cho mọi độ tuổi, chuẩn SEO & OpenGraph.
-- [ ] Hoàn thiện tài liệu bàn giao vận hành và đồng bộ toàn bộ mã nguồn lên GitHub.
+## Bước 5: Chế Độ Local Studio (Quản Lý Trực Quan Trên Máy), Kiểm Định Hiệu Năng & Bàn Giao (`HOÀN THÀNH`)
+- [x] Hoàn thiện **Local Catalog Studio (`LocalCatalogStudio.tsx` & Vite Dev Middleware)** (chỉ mở trên `localhost` không cần đăng nhập, tự động gỡ hoàn toàn khi build production): thêm/sửa/ẩn/xóa sản phẩm, tải ảnh từ máy tính hoặc link Google Drive, lưu thẳng vào `src/data/*.json` và xuất CSV chuẩn Google Sheets 1 chạm.
+- [x] Tối ưu toàn diện SEO tiếng Việt, OpenGraph / Social Share preview, Schema.org JSON-LD cho **CÔNG TY TNHH TH VINA FOODS (MST `0317851345`)** và tuân thủ chuẩn Web Interface Guidelines (accessibility, keyboard navigation, native wheel scroll trong mọi Drawer/Modal, `prefers-reduced-motion`).
+- [x] Hoàn thiện bộ tài liệu bàn giao vận hành song song (`README.md`, `docs/GOOGLE_SHEETS_GUIDE.md`, `docs/PLAN.md`) và đồng bộ toàn bộ mã nguồn lên GitHub.

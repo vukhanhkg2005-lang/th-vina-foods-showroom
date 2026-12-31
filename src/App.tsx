@@ -8,22 +8,28 @@ import { ProductDetailDrawer } from '@/components/product/ProductDetailDrawer';
 import { ComboPresetsSection } from '@/components/quote/ComboPresetsSection';
 import { QuoteBuilderDrawer } from '@/components/quote/QuoteBuilderDrawer';
 import { QuoteFloatingBar } from '@/components/quote/QuoteFloatingBar';
+import { LocalCatalogStudio } from '@/components/studio/LocalCatalogStudio';
 import { useCatalog } from '@/hooks/useCatalog';
 import { useQuoteTray } from '@/hooks/useQuoteTray';
 import { useSmoothScroll } from '@/hooks/useSmoothScroll';
 import type { Product } from '@/types/catalog';
+
+const IS_STUDIO_ENABLED =
+  import.meta.env.DEV && import.meta.env.VITE_ENABLE_LOCAL_STUDIO !== 'false';
 
 export function App() {
   const {
     company,
     categories,
     products,
+    allProducts,
     syncState,
     activeSheetId,
     errorMessage,
     connectSheet,
     disconnectSheet,
     refreshFromSheet,
+    applyStudioChanges,
   } = useCatalog();
 
   const {
@@ -42,9 +48,10 @@ export function App() {
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
   const [drawerContextList, setDrawerContextList] = useState<Product[]>([]);
   const [quoteDrawerOpen, setQuoteDrawerOpen] = useState(false);
+  const [studioOpen, setStudioOpen] = useState(false);
 
-  // Tạm khóa cuộn trang nền khi đang mở bất kỳ ngăn kéo chi tiết hoặc phiếu báo giá nào
-  useSmoothScroll(Boolean(selectedProduct) || quoteDrawerOpen);
+  // Tạm khóa cuộn trang nền khi đang mở bất kỳ ngăn kéo chi tiết, phiếu báo giá hoặc Local Studio nào
+  useSmoothScroll(Boolean(selectedProduct) || quoteDrawerOpen || studioOpen);
 
   const handleOpenProduct = (product: Product, contextList?: Product[]) => {
     setDrawerContextList(contextList && contextList.length > 0 ? contextList : products);
@@ -71,6 +78,7 @@ export function App() {
         onDisconnectSheet={disconnectSheet}
         onRefreshSheet={refreshFromSheet}
         onOpenQuoteDrawer={() => setQuoteDrawerOpen(true)}
+        onOpenStudio={IS_STUDIO_ENABLED ? () => setStudioOpen(true) : undefined}
       />
 
       <main id="main-content">
@@ -109,7 +117,7 @@ export function App() {
       <QuoteFloatingBar
         items={quoteItems}
         stats={quoteStats}
-        hidden={Boolean(selectedProduct) || quoteDrawerOpen}
+        hidden={Boolean(selectedProduct) || quoteDrawerOpen || studioOpen}
         onOpenDrawer={() => setQuoteDrawerOpen(true)}
       />
 
@@ -137,6 +145,17 @@ export function App() {
         onRemoveItem={removeItem}
         onClearAll={clearTray}
       />
+
+      {IS_STUDIO_ENABLED && (
+        <LocalCatalogStudio
+          open={studioOpen}
+          allProducts={allProducts}
+          categories={categories}
+          company={company}
+          onClose={() => setStudioOpen(false)}
+          onApplyChanges={applyStudioChanges}
+        />
+      )}
     </div>
   );
 }
