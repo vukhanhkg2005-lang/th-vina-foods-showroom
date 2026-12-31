@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { motion, useScroll, useSpring } from 'motion/react';
-import { Check, Database, Menu, Phone, RefreshCw, Unplug, X } from 'lucide-react';
+import { Check, ClipboardList, Database, Menu, Phone, RefreshCw, Unplug, X } from 'lucide-react';
 import { BrandLogo } from '@/components/common/BrandLogo';
 import type { CompanyConfig } from '@/types/catalog';
 import type { SyncState } from '@/services/sheetSync';
@@ -8,23 +8,27 @@ import type { SyncState } from '@/services/sheetSync';
 interface NavbarProps {
   company: CompanyConfig;
   productCount: number;
+  quoteCount: number;
   syncState: SyncState;
   activeSheetId: string;
   syncError?: string;
   onConnectSheet: (input: string) => Promise<boolean>;
   onDisconnectSheet: () => void;
   onRefreshSheet: () => Promise<void>;
+  onOpenQuoteDrawer: () => void;
 }
 
 export function Navbar({
   company,
   productCount,
+  quoteCount,
   syncState,
   activeSheetId,
   syncError,
   onConnectSheet,
   onDisconnectSheet,
   onRefreshSheet,
+  onOpenQuoteDrawer,
 }: NavbarProps) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -60,8 +64,8 @@ export function Navbar({
 
   const navItems = [
     { label: 'Sân khấu chủ lực', href: '#may-chu-luc' },
-    { label: 'Chuẩn kỹ thuật', href: '#thong-so-chuan' },
-    { label: `Danh sách ${productCount} thiết bị`, href: '#danh-muc' },
+    { label: 'Combo mở tiệm', href: '#combo-mo-tiem' },
+    { label: `Danh sách ${productCount} máy`, href: '#danh-muc' },
     { label: 'Hệ thống 2 miền', href: '#lien-he' },
   ];
 
@@ -128,6 +132,25 @@ export function Navbar({
               <span className="tabular-specs">{syncBadgeLabel}</span>
             </button>
           )}
+
+          <button
+            type="button"
+            onClick={onOpenQuoteDrawer}
+            className="relative inline-flex items-center gap-1.5 border border-white/18 bg-white/[0.06] px-3 py-2 text-xs font-semibold text-[#F4F0E8] transition-colors hover:border-[#D95D24] hover:bg-white/[0.12]"
+            aria-label={`Mở danh sách báo giá (${quoteCount} thiết bị)`}
+          >
+            <ClipboardList aria-hidden="true" className="h-3.5 w-3.5 text-[#F49365]" />
+            <span className="hidden sm:inline">Phiếu báo giá</span>
+            <span
+              className={`tabular-specs px-1.5 py-0.5 text-[11px] font-bold ${
+                quoteCount > 0
+                  ? 'bg-[#D95D24] text-white'
+                  : 'bg-white/12 text-[#CFCAC0]'
+              }`}
+            >
+              {quoteCount}
+            </span>
+          </button>
 
           <a
             href={`tel:${company.hotline}`}

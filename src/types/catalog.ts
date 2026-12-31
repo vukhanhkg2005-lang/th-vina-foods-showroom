@@ -69,6 +69,34 @@ export interface OfficeLocation {
   mapQuery: string;
 }
 
+export interface QuoteTrayEntry {
+  key: string;
+  productId: string;
+  variantId?: string;
+  variantLabel?: string;
+  quantity: number;
+}
+
+export interface ResolvedQuoteItem extends QuoteTrayEntry {
+  sku: string;
+  name: string;
+  image: string;
+  categoryId: string;
+  voltage: VoltageType;
+  powerKw: number;
+  powerLabel: string;
+  dimensions: string;
+  capacityLabel: string;
+  price: number | string | null;
+}
+
+export interface QuoteCustomerMeta {
+  customerName: string;
+  customerPhone: string;
+  installLocation: string;
+  note: string;
+}
+
 export interface CompanyConfig {
   companyName: string;
   internationalName: string;

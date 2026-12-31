@@ -2,9 +2,11 @@ import { useMemo, useState } from 'react';
 import { motion } from 'motion/react';
 import {
   ArrowUpRight,
+  Check,
   LayoutGrid,
   List,
   MessageCircle,
+  Plus,
   RotateCcw,
   Search,
   SlidersHorizontal,
@@ -25,6 +27,8 @@ interface CatalogListDirectoryProps {
   products: Product[];
   company: CompanyConfig;
   onSelectProduct: (product: Product, currentFiltered: Product[]) => void;
+  onAddToQuote: (product: Product) => void;
+  getQuoteQuantity: (productId: string) => number;
 }
 
 type VoltageFilter = 'all' | '220V' | '380V' | 'Gas';
@@ -42,6 +46,8 @@ export function CatalogListDirectory({
   products,
   company,
   onSelectProduct,
+  onAddToQuote,
+  getQuoteQuantity,
 }: CatalogListDirectoryProps) {
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
   const [voltageFilter, setVoltageFilter] = useState<VoltageFilter>('all');
@@ -356,6 +362,7 @@ export function CatalogListDirectory({
                         item.price,
                         company.priceDefaultLabel,
                       );
+                      const qtyInQuote = getQuoteQuantity(item.id);
 
                       return (
                         <motion.article
@@ -469,11 +476,37 @@ export function CatalogListDirectory({
                               </span>
                             </div>
 
-                            <div className="flex items-center gap-2">
+                            <div className="flex flex-wrap items-center justify-end gap-2">
+                              <button
+                                type="button"
+                                onClick={(e) => {
+                                  e.stopPropagation();
+                                  onAddToQuote(item);
+                                }}
+                                className={`inline-flex items-center gap-1 border px-3 py-2 text-xs font-semibold transition-colors ${
+                                  qtyInQuote > 0
+                                    ? 'border-[#D95D24] bg-[#D95D24] text-white hover:bg-[#C04D18]'
+                                    : 'border-[#C6BEB0] bg-[#F7F4ED] text-[#141416] hover:border-[#141416]'
+                                }`}
+                                title="Thêm thiết bị này vào Danh sách yêu cầu báo giá"
+                              >
+                                {qtyInQuote > 0 ? (
+                                  <>
+                                    <Check aria-hidden="true" className="h-3.5 w-3.5" />
+                                    <span className="tabular-specs">Đã chọn ({qtyInQuote})</span>
+                                  </>
+                                ) : (
+                                  <>
+                                    <Plus aria-hidden="true" className="h-3.5 w-3.5 text-[#D95D24]" />
+                                    <span>Báo giá</span>
+                                  </>
+                                )}
+                              </button>
+
                               <button
                                 type="button"
                                 onClick={(e) => void handleQuickZalo(e, item)}
-                                className="inline-flex items-center gap-1.5 border border-[#C6BEB0] bg-[#F7F4ED] px-3 py-2 text-xs font-semibold text-[#141416] transition-colors hover:border-[#141416]"
+                                className="inline-flex items-center gap-1 border border-[#C6BEB0] bg-[#F7F4ED] px-2.5 py-2 text-xs font-semibold text-[#141416] transition-colors hover:border-[#141416]"
                                 title="Nhắn Zalo hỏi giá nhanh mẫu này"
                               >
                                 <MessageCircle
@@ -483,7 +516,7 @@ export function CatalogListDirectory({
                                 <span>Zalo</span>
                               </button>
 
-                              <span className="inline-flex items-center gap-1 bg-[#141416] px-3.5 py-2 text-xs font-semibold text-white transition-colors group-hover:bg-[#D95D24]">
+                              <span className="inline-flex items-center gap-1 bg-[#141416] px-3 py-2 text-xs font-semibold text-white transition-colors group-hover:bg-[#D95D24]">
                                 <span>Chi tiết</span>
                                 <ArrowUpRight aria-hidden="true" className="h-3.5 w-3.5" />
                               </span>
@@ -501,6 +534,7 @@ export function CatalogListDirectory({
                         item.price,
                         company.priceDefaultLabel,
                       );
+                      const qtyInQuote = getQuoteQuantity(item.id);
                       return (
                         <motion.article
                           key={item.id}
@@ -553,14 +587,41 @@ export function CatalogListDirectory({
                             <p className="mt-1 text-xs text-[#5A564F]">
                               {item.capacityLabel} · {item.dimensions}
                             </p>
-                            <div className="mt-4 flex items-center justify-between border-t border-[#D4CDC0] pt-3">
+                            <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[#D4CDC0] pt-3">
                               <span className="text-xs font-extrabold text-[#B84814]">
                                 {priceInfo.text}
                               </span>
-                              <span className="inline-flex items-center gap-1 text-xs font-bold text-[#141416] group-hover:text-[#D95D24]">
-                                <span>Xem thông số &amp; Báo giá</span>
-                                <ArrowUpRight aria-hidden="true" className="h-3.5 w-3.5" />
-                              </span>
+                              <div className="flex items-center gap-2">
+                                <button
+                                  type="button"
+                                  onClick={(e) => {
+                                    e.stopPropagation();
+                                    onAddToQuote(item);
+                                  }}
+                                  className={`inline-flex items-center gap-1 border px-2.5 py-1.5 text-xs font-semibold transition-colors ${
+                                    qtyInQuote > 0
+                                      ? 'border-[#D95D24] bg-[#D95D24] text-white'
+                                      : 'border-[#C6BEB0] bg-[#F7F4ED] text-[#141416] hover:border-[#141416]'
+                                  }`}
+                                >
+                                  {qtyInQuote > 0 ? (
+                                    <>
+                                      <Check aria-hidden="true" className="h-3 w-3" />
+                                      <span className="tabular-specs">Đã chọn ({qtyInQuote})</span>
+                                    </>
+                                  ) : (
+                                    <>
+                                      <Plus aria-hidden="true" className="h-3 w-3 text-[#D95D24]" />
+                                      <span>Báo giá</span>
+                                    </>
+                                  )}
+                                </button>
+
+                                <span className="inline-flex items-center gap-1 text-xs font-bold text-[#141416] group-hover:text-[#D95D24]">
+                                  <span>Chi tiết</span>
+                                  <ArrowUpRight aria-hidden="true" className="h-3.5 w-3.5" />
+                                </span>
+                              </div>
                             </div>
                           </div>
                         </motion.article>

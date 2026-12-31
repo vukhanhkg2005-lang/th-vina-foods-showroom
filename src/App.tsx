@@ -5,7 +5,11 @@ import { TelemetryStrip } from '@/components/hero/TelemetryStrip';
 import { Footer } from '@/components/layout/Footer';
 import { Navbar } from '@/components/layout/Navbar';
 import { ProductDetailDrawer } from '@/components/product/ProductDetailDrawer';
+import { ComboPresetsSection } from '@/components/quote/ComboPresetsSection';
+import { QuoteBuilderDrawer } from '@/components/quote/QuoteBuilderDrawer';
+import { QuoteFloatingBar } from '@/components/quote/QuoteFloatingBar';
 import { useCatalog } from '@/hooks/useCatalog';
+import { useQuoteTray } from '@/hooks/useQuoteTray';
 import { useSmoothScroll } from '@/hooks/useSmoothScroll';
 import type { Product } from '@/types/catalog';
 
@@ -22,11 +26,25 @@ export function App() {
     refreshFromSheet,
   } = useCatalog();
 
+  const {
+    items: quoteItems,
+    stats: quoteStats,
+    customerMeta,
+    setCustomerMeta,
+    addItem: addToQuote,
+    loadComboPreset,
+    updateQuantity,
+    removeItem,
+    clearTray,
+    getProductQuantity,
+  } = useQuoteTray(products);
+
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
   const [drawerContextList, setDrawerContextList] = useState<Product[]>([]);
+  const [quoteDrawerOpen, setQuoteDrawerOpen] = useState(false);
 
-  // Tạm dừng cuộn trang nền khi đang mở ngăn kéo thông số thiết bị
-  useSmoothScroll(Boolean(selectedProduct));
+  // Tạm khóa cuộn trang nền khi đang mở bất kỳ ngăn kéo chi tiết hoặc phiếu báo giá nào
+  useSmoothScroll(Boolean(selectedProduct) || quoteDrawerOpen);
 
   const handleOpenProduct = (product: Product, contextList?: Product[]) => {
     setDrawerContextList(contextList && contextList.length > 0 ? contextList : products);
@@ -45,12 +63,14 @@ export function App() {
       <Navbar
         company={company}
         productCount={products.length}
+        quoteCount={quoteStats.totalUnits}
         syncState={syncState}
         activeSheetId={activeSheetId}
         syncError={errorMessage}
         onConnectSheet={connectSheet}
         onDisconnectSheet={disconnectSheet}
         onRefreshSheet={refreshFromSheet}
+        onOpenQuoteDrawer={() => setQuoteDrawerOpen(true)}
       />
 
       <main id="main-content">
@@ -59,6 +79,7 @@ export function App() {
           company={company}
           totalCategories={categories.length}
           onInspectProduct={(p) => handleOpenProduct(p, products)}
+          onAddToQuote={(p, variant) => addToQuote(p, variant)}
         />
 
         <TelemetryStrip
@@ -67,23 +88,54 @@ export function App() {
           categoryCount={categories.length}
         />
 
+        <ComboPresetsSection
+          products={products}
+          onApplyCombo={loadComboPreset}
+          onOpenQuoteDrawer={() => setQuoteDrawerOpen(true)}
+        />
+
         <CatalogListDirectory
           categories={categories}
           products={products}
           company={company}
           onSelectProduct={handleOpenProduct}
+          onAddToQuote={(p) => addToQuote(p)}
+          getQuoteQuantity={getProductQuantity}
         />
 
         <Footer company={company} />
       </main>
+
+      <QuoteFloatingBar
+        items={quoteItems}
+        stats={quoteStats}
+        hidden={Boolean(selectedProduct) || quoteDrawerOpen}
+        onOpenDrawer={() => setQuoteDrawerOpen(true)}
+      />
 
       <ProductDetailDrawer
         product={selectedProduct}
         categories={categories}
         filteredList={drawerContextList.length > 0 ? drawerContextList : products}
         company={company}
+        inQuoteCount={selectedProduct ? getProductQuantity(selectedProduct.id) : 0}
         onClose={() => setSelectedProduct(null)}
         onSelectProduct={(next) => setSelectedProduct(next)}
+        onAddToQuote={(p, variant) => addToQuote(p, variant)}
+        onOpenQuoteDrawer={() => setQuoteDrawerOpen(true)}
+      />
+
+      <QuoteBuilderDrawer
+        open={quoteDrawerOpen}
+        items={quoteItems}
+        stats={quoteStats}
+        customerMeta={customerMeta}
+        company={company}
+        onClose={() => setQuoteDrawerOpen(false)}
+        onChangeMeta={setCustomerMeta}
+        onUpdateQuantity={updateQuantity}
+        onRemoveItem={removeItem}
+        onClearAll={clearTray}
       />
     </div>
   );

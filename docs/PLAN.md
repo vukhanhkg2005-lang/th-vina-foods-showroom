@@ -33,12 +33,13 @@ Dự án được triển khai tuần tự theo từng bước (Phase-by-Phase) 
 
 ---
 
-## Bước 4: Khay Lập Danh Sách Báo Giá (Quote Builder), Gợi Ý Combo Mở Tiệm & Liên Hệ 1 Chạm
-- [ ] Xây dựng khu vực **Gợi ý bộ dây chuyền mẫu theo mô hình tiệm** (chọn 1 chạm để nạp các máy thiết yếu vào danh sách cần báo giá).
-- [ ] Xây dựng **Khay Danh Sách Báo Giá (Floating Quote Tray & Drawer)**:
-  - Tự động cộng **Tổng công suất điện tiêu thụ (`kW`)** và phân loại yêu cầu điện `220V` / `380V`.
-  - Tự động cộng tổng ngân sách (nếu các máy có điền giá trên Sheets) hoặc tổng hợp danh sách mã SKU cần nhận báo giá ưu đãi.
-- [ ] Kết nối luồng liên hệ thông minh 1 chạm: **Gửi danh sách mã máy qua Zalo**, **Sao chép phiếu yêu cầu báo giá**, **Gọi nhanh Hotline** và khu vực Footer thông tin 2 văn phòng TP.HCM & Hà Nội của **TH VINA FOODS**.
+## Bước 4: Khay Lập Danh Sách Báo Giá (Quote Builder), Gợi Ý Combo Mở Tiệm & Liên Hệ 1 Chạm (`HOÀN THÀNH`)
+- [x] Xây dựng khu vực **Gợi ý 3 Combo Thiết Bị Mở Tiệm Tiêu Chuẩn (`ComboPresetsSection.tsx`)** (Tiệm bánh ngọt & Cafe 220V / Dây chuyền lò bánh mì 380V / Xưởng bánh bao & thực phẩm hấp — chọn 1 chạm nạp sẵn bộ máy vào danh sách báo giá).
+- [x] Xây dựng **Khay Danh Sách Báo Giá (`useQuoteTray.ts`, `QuoteFloatingBar.tsx`, `QuoteBuilderDrawer.tsx`)**:
+  - Cho phép bấm `+ Báo giá` ngay trên từng dòng của 70 sản phẩm, trên sân khấu Hero và trong Ngăn kéo Chi tiết máy.
+  - Tự động cộng **Tổng công suất điện tiêu thụ (`kW`)** và chẩn đoán rõ hạ tầng điện mặt bằng (`100% Điện 220V`, cảnh báo tải cao `>= 12kW`, hoặc `Bắt buộc điện 3 pha 380V`).
+  - Tự động cộng tổng dự toán (nếu sản phẩm có điền giá trên Google Sheets) hoặc tổng hợp danh sách mã SKU cần nhận báo giá chiết khấu.
+- [x] Kết nối luồng xuất phiếu & liên hệ 1 chạm: **Gửi trọn bộ danh sách qua Zalo** (tự động chép phiếu chuẩn vào clipboard), **Xuất bản in A4 / Lưu PDF (`openPrintableQuoteSheet`)**, **Gửi Email (`mailto:`)** và sao chép phiếu nhanh.
 
 ---
 

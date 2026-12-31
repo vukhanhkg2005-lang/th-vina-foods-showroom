@@ -4,14 +4,16 @@ import {
   Check,
   ChevronLeft,
   ChevronRight,
+  ClipboardList,
   Copy,
   MessageCircle,
   Phone,
+  Plus,
   X,
   Zap,
 } from 'lucide-react';
 import { ProductImage } from '@/components/common/ProductImage';
-import type { Category, CompanyConfig, Product } from '@/types/catalog';
+import type { Category, CompanyConfig, Product, ProductVariant } from '@/types/catalog';
 import {
   buildProductInquiryText,
   buildZaloUrl,
@@ -23,8 +25,11 @@ interface ProductDetailDrawerProps {
   categories: Category[];
   filteredList: Product[];
   company: CompanyConfig;
+  inQuoteCount: number;
   onClose: () => void;
   onSelectProduct: (product: Product) => void;
+  onAddToQuote: (product: Product, variant?: ProductVariant | null) => void;
+  onOpenQuoteDrawer: () => void;
 }
 
 export function ProductDetailDrawer({
@@ -32,17 +37,22 @@ export function ProductDetailDrawer({
   categories,
   filteredList,
   company,
+  inQuoteCount,
   onClose,
   onSelectProduct,
+  onAddToQuote,
+  onOpenQuoteDrawer,
 }: ProductDetailDrawerProps) {
   const [selectedVariantId, setSelectedVariantId] = useState<string>('');
   const [selectedSwatchIdx, setSelectedSwatchIdx] = useState<number>(0);
   const [copied, setCopied] = useState(false);
+  const [justAdded, setJustAdded] = useState(false);
 
   useEffect(() => {
     setSelectedVariantId(product?.variants?.[0]?.id ?? '');
     setSelectedSwatchIdx(0);
     setCopied(false);
+    setJustAdded(false);
   }, [product?.id]);
 
   // Hỗ trợ phím Esc để đóng và phím Mũi tên Trái/Phải để lướt nhanh qua 70 sản phẩm
@@ -378,6 +388,47 @@ export function ProductDetailDrawer({
 
             {/* Sticky Bottom Contact & Quote Bar */}
             <div className="border-t border-[#D4CDC0] bg-[#E5DFD3] px-5 py-4 sm:px-8">
+              <div className="mb-2.5 flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => {
+                    onAddToQuote(product, activeVariant);
+                    setJustAdded(true);
+                    window.setTimeout(() => setJustAdded(false), 1800);
+                  }}
+                  className="inline-flex flex-1 items-center justify-center gap-1.5 border border-[#141416] border-b-[3px] bg-[#141416] px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#272A30] active:translate-y-[1px]"
+                >
+                  {justAdded ? (
+                    <>
+                      <Check aria-hidden="true" className="h-3.5 w-3.5 text-emerald-400" />
+                      <span>Đã thêm mã {displayedSku} vào Phiếu báo giá</span>
+                    </>
+                  ) : (
+                    <>
+                      <Plus aria-hidden="true" className="h-3.5 w-3.5 text-[#F49365]" />
+                      <span>
+                        Thêm vào Danh sách báo giá
+                        {inQuoteCount > 0 ? ` (Đã có ${inQuoteCount})` : ''}
+                      </span>
+                    </>
+                  )}
+                </button>
+
+                {inQuoteCount > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      onClose();
+                      onOpenQuoteDrawer();
+                    }}
+                    className="inline-flex items-center gap-1.5 border border-[#D95D24] bg-[#D95D24]/12 px-3.5 py-2.5 text-xs font-bold text-[#B84814] hover:bg-[#D95D24] hover:text-white"
+                  >
+                    <ClipboardList aria-hidden="true" className="h-3.5 w-3.5" />
+                    <span>Mở phiếu</span>
+                  </button>
+                )}
+              </div>
+
               <div className="flex flex-col gap-2.5 sm:flex-row">
                 <button
                   type="button"

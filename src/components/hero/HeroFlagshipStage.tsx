@@ -14,10 +14,11 @@ import {
   ChevronRight,
   Copy,
   MessageCircle,
+  Plus,
   Zap,
 } from 'lucide-react';
 import { ProductImage } from '@/components/common/ProductImage';
-import type { CompanyConfig, Product } from '@/types/catalog';
+import type { CompanyConfig, Product, ProductVariant } from '@/types/catalog';
 import {
   buildProductInquiryText,
   buildZaloUrl,
@@ -29,6 +30,7 @@ interface HeroFlagshipStageProps {
   company: CompanyConfig;
   totalCategories: number;
   onInspectProduct?: (product: Product) => void;
+  onAddToQuote?: (product: Product, variant?: ProductVariant | null) => void;
 }
 
 const MECHANICAL_EASE: [number, number, number, number] = [0.16, 1, 0.3, 1];
@@ -46,6 +48,7 @@ export function HeroFlagshipStage({
   company,
   totalCategories,
   onInspectProduct,
+  onAddToQuote,
 }: HeroFlagshipStageProps) {
   const sectionRef = useRef<HTMLElement | null>(null);
 
@@ -63,6 +66,7 @@ export function HeroFlagshipStage({
   const [userInteracted, setUserInteracted] = useState(false);
   const [selectedVariantId, setSelectedVariantId] = useState<string>('');
   const [copiedSku, setCopiedSku] = useState(false);
+  const [addedHeroQuote, setAddedHeroQuote] = useState(false);
 
   const activeProduct = flagships[activeIndex] ?? flagships[0];
 
@@ -350,6 +354,30 @@ export function HeroFlagshipStage({
                   </>
                 )}
               </button>
+
+              {onAddToQuote && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    onAddToQuote(activeProduct, activeVariant);
+                    setAddedHeroQuote(true);
+                    window.setTimeout(() => setAddedHeroQuote(false), 1600);
+                  }}
+                  className="inline-flex items-center justify-center gap-1.5 border border-[#D95D24]/60 bg-[#D95D24]/14 px-4 py-3.5 text-xs font-semibold text-[#F7B08E] transition-colors hover:bg-[#D95D24] hover:text-white"
+                >
+                  {addedHeroQuote ? (
+                    <>
+                      <Check aria-hidden="true" className="h-3.5 w-3.5 text-emerald-400" />
+                      <span>Đã thêm vào phiếu</span>
+                    </>
+                  ) : (
+                    <>
+                      <Plus aria-hidden="true" className="h-3.5 w-3.5" />
+                      <span>Thêm vào phiếu báo giá</span>
+                    </>
+                  )}
+                </button>
+              )}
 
               {onInspectProduct && (
                 <button
