@@ -1,6 +1,9 @@
 import { useState } from 'react';
 import { CatalogListDirectory } from '@/components/catalog/CatalogListDirectory';
-import { HeroFlagshipStage } from '@/components/hero/HeroFlagshipStage';
+import {
+  type HeroFilterJumpPayload,
+  HeroProductionPipeline,
+} from '@/components/hero/HeroProductionPipeline';
 import { TelemetryStrip } from '@/components/hero/TelemetryStrip';
 import { Footer } from '@/components/layout/Footer';
 import { Navbar } from '@/components/layout/Navbar';
@@ -49,6 +52,10 @@ export function App() {
   const [drawerContextList, setDrawerContextList] = useState<Product[]>([]);
   const [quoteDrawerOpen, setQuoteDrawerOpen] = useState(false);
   const [studioOpen, setStudioOpen] = useState(false);
+  const [heroFilterJump, setHeroFilterJump] = useState<{
+    payload: HeroFilterJumpPayload;
+    nonce: number;
+  } | null>(null);
 
   // Tạm khóa cuộn trang nền khi đang mở bất kỳ ngăn kéo chi tiết, phiếu báo giá hoặc Local Studio nào
   useSmoothScroll(Boolean(selectedProduct) || quoteDrawerOpen || studioOpen);
@@ -56,6 +63,14 @@ export function App() {
   const handleOpenProduct = (product: Product, contextList?: Product[]) => {
     setDrawerContextList(contextList && contextList.length > 0 ? contextList : products);
     setSelectedProduct(product);
+  };
+
+  const handleHeroJumpAndFilter = (payload: HeroFilterJumpPayload) => {
+    setHeroFilterJump({ payload, nonce: Date.now() });
+    const target = document.getElementById('danh-muc');
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
   };
 
   return (
@@ -82,12 +97,11 @@ export function App() {
       />
 
       <main id="main-content">
-        <HeroFlagshipStage
+        <HeroProductionPipeline
           products={products}
+          categories={categories}
           company={company}
-          totalCategories={categories.length}
-          onInspectProduct={(p) => handleOpenProduct(p, products)}
-          onAddToQuote={(p, variant) => addToQuote(p, variant)}
+          onJumpAndFilter={handleHeroJumpAndFilter}
         />
 
         <TelemetryStrip
@@ -106,6 +120,7 @@ export function App() {
           categories={categories}
           products={products}
           company={company}
+          externalJumpFilter={heroFilterJump}
           onSelectProduct={handleOpenProduct}
           onAddToQuote={(p) => addToQuote(p)}
           getQuoteQuantity={getProductQuantity}

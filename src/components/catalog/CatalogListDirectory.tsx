@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { motion } from 'motion/react';
 import {
   ArrowUpRight,
@@ -14,7 +14,8 @@ import {
   Zap,
 } from 'lucide-react';
 import { ProductImage } from '@/components/common/ProductImage';
-import type { Category, CompanyConfig, Product } from '@/types/catalog';
+import type { HeroFilterJumpPayload } from '@/components/hero/HeroProductionPipeline';
+import type { Category, CompanyConfig, Product, UseCaseTag } from '@/types/catalog';
 import {
   buildProductInquiryText,
   buildZaloUrl,
@@ -26,6 +27,7 @@ interface CatalogListDirectoryProps {
   categories: Category[];
   products: Product[];
   company: CompanyConfig;
+  externalJumpFilter?: { payload: HeroFilterJumpPayload; nonce: number } | null;
   onSelectProduct: (product: Product, currentFiltered: Product[]) => void;
   onAddToQuote: (product: Product) => void;
   getQuoteQuantity: (productId: string) => number;
@@ -45,14 +47,41 @@ export function CatalogListDirectory({
   categories,
   products,
   company,
+  externalJumpFilter,
   onSelectProduct,
   onAddToQuote,
   getQuoteQuantity,
 }: CatalogListDirectoryProps) {
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
+  const [stageFilter, setStageFilter] = useState<{
+    label: string;
+    categoryIds: string[];
+  } | null>(null);
+  const [useCaseFilter, setUseCaseFilter] = useState<{
+    label: string;
+    tag: UseCaseTag;
+  } | null>(null);
   const [voltageFilter, setVoltageFilter] = useState<VoltageFilter>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [viewMode, setViewMode] = useState<ViewMode>('list');
+
+  useEffect(() => {
+    if (!externalJumpFilter) return;
+    const { payload } = externalJumpFilter;
+    if (payload.type === 'category' && payload.categoryId) {
+      setSelectedCategory(payload.categoryId);
+      setStageFilter(null);
+      setUseCaseFilter(null);
+    } else if (payload.type === 'stage' && payload.categoryIds) {
+      setSelectedCategory('all');
+      setStageFilter({ label: payload.label, categoryIds: payload.categoryIds });
+      setUseCaseFilter(null);
+    } else if (payload.type === 'useCase' && payload.useCase) {
+      setSelectedCategory('all');
+      setStageFilter(null);
+      setUseCaseFilter({ label: payload.label, tag: payload.useCase });
+    }
+  }, [externalJumpFilter]);
 
   const categoryCounts = useMemo(() => {
     const counts = new Map<string, number>();
@@ -76,6 +105,14 @@ export function CatalogListDirectory({
         return false;
       }
 
+      if (stageFilter && !stageFilter.categoryIds.includes(item.categoryId)) {
+        return false;
+      }
+
+      if (useCaseFilter && !item.useCases.includes(useCaseFilter.tag)) {
+        return false;
+      }
+
       if (voltageFilter === '220V' && !item.voltage.includes('220V')) {
         return false;
       }
@@ -95,7 +132,7 @@ export function CatalogListDirectory({
 
       return true;
     });
-  }, [products, searchQuery, selectedCategory, voltageFilter]);
+  }, [products, searchQuery, selectedCategory, stageFilter, useCaseFilter, voltageFilter]);
 
   const groupedSections = useMemo(() => {
     if (selectedCategory !== 'all') {
@@ -122,12 +159,18 @@ export function CatalogListDirectory({
 
   const resetFilters = () => {
     setSelectedCategory('all');
+    setStageFilter(null);
+    setUseCaseFilter(null);
     setVoltageFilter('all');
     setSearchQuery('');
   };
 
   const hasActiveFilter =
-    selectedCategory !== 'all' || voltageFilter !== 'all' || searchQuery.trim() !== '';
+    selectedCategory !== 'all' ||
+    stageFilter !== null ||
+    useCaseFilter !== null ||
+    voltageFilter !== 'all' ||
+    searchQuery.trim() !== '';
 
   return (
     <section id="danh-muc" className="scroll-mt-20 bg-[#EFEAE1] py-14 sm:py-20">
@@ -220,8 +263,12 @@ export function CatalogListDirectory({
             <button
               role="tab"
               type="button"
-              aria-selected={selectedCategory === 'all'}
-              onClick={() => setSelectedCategory('all')}
+              aria-selected={selectedCategory === 'all' && !stageFilter && !useCaseFilter}
+              onClick={() => {
+                setSelectedCategory('all');
+                setStageFilter(null);
+                setUseCaseFilter(null);
+              }}
               className={`relative shrink-0 px-3.5 py-2 text-xs font-bold transition-colors ${
                 selectedCategory === 'all'
                   ? 'text-white'
@@ -249,7 +296,11 @@ export function CatalogListDirectory({
                   role="tab"
                   type="button"
                   aria-selected={isSelected}
-                  onClick={() => setSelectedCategory(cat.id)}
+                  onClick={() => {
+                    setSelectedCategory(cat.id);
+                    setStageFilter(null);
+                    setUseCaseFilter(null);
+                  }}
                   className={`relative shrink-0 px-3.5 py-2 text-xs font-semibold transition-colors ${
                     isSelected
                       ? 'text-white'
@@ -298,7 +349,31 @@ export function CatalogListDirectory({
               })}
             </div>
 
-            <div className="flex items-center gap-3 text-xs">
+            <div className="flex flex-wrap items-center gap-3 text-xs">
+              {stageFilter && (
+                <span className="inline-flex items-center gap-1.5 bg-[#D95D24] px-2.5 py-1 text-[11px] font-bold text-white">
+                  <span>Khâu: {stageFilter.label}</span>
+                  <button
+                    type="button"
+                    onClick={() => setStageFilter(null)}
+                    aria-label="Bỏ lọc công đoạn"
+                  >
+                    <X className="h-3 w-3" />
+                  </button>
+                </span>
+              )}
+              {useCaseFilter && (
+                <span className="inline-flex items-center gap-1.5 bg-[#D95D24] px-2.5 py-1 text-[11px] font-bold text-white">
+                  <span>Mô hình: {useCaseFilter.label}</span>
+                  <button
+                    type="button"
+                    onClick={() => setUseCaseFilter(null)}
+                    aria-label="Bỏ lọc mô hình"
+                  >
+                    <X className="h-3 w-3" />
+                  </button>
+                </span>
+              )}
               <span className="tabular-specs font-medium text-[#5A564F]">
                 Hiển thị <strong className="text-[#141416]">{filteredProducts.length}</strong> /{' '}
                 {products.length} sản phẩm

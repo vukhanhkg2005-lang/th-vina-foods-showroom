@@ -65,7 +65,7 @@ export function Navbar({
   };
 
   const navItems = [
-    { label: 'Sân khấu chủ lực', href: '#may-chu-luc' },
+    { label: 'Dây chuyền 4 bước', href: '#may-chu-luc' },
     { label: 'Combo mở tiệm', href: '#combo-mo-tiem' },
     { label: `Danh sách ${productCount} máy`, href: '#danh-muc' },
     { label: 'Hệ thống 2 miền', href: '#lien-he' },
