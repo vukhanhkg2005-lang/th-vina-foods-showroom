@@ -2,12 +2,26 @@ import { useEffect } from 'react';
 import Lenis from 'lenis';
 
 /**
- * Khởi tạo cuộn mượt Lenis với quán tính nhẹ (damping tự nhiên, không gây trượt dài mất kiểm soát)
- * và tự động vô hiệu hóa nếu thiết bị người dùng bật chế độ prefers-reduced-motion.
+ * Khởi tạo cuộn mượt Lenis cho trang chính:
+ * - Bỏ qua hoàn toàn các vùng có gắn [data-lenis-prevent] (như Drawer chi tiết sản phẩm, bảng cuộn nội bộ).
+ * - Khi mở Modal/Drawer (paused = true), tạm ngắt bộ bắt sự kiện wheel của Lenis và khóa cuộn body gốc
+ *   để con lăn chuột (mouse wheel / trackpad) bên trong Drawer hoạt động mượt tự nhiên 100% của trình duyệt.
  */
 export function useSmoothScroll(paused = false): void {
   useEffect(() => {
     if (typeof window === 'undefined') return;
+
+    if (paused) {
+      const prevBodyOverflow = document.body.style.overflow;
+      const prevHtmlOverflow = document.documentElement.style.overflow;
+      document.body.style.overflow = 'hidden';
+      document.documentElement.style.overflow = 'hidden';
+      return () => {
+        document.body.style.overflow = prevBodyOverflow;
+        document.documentElement.style.overflow = prevHtmlOverflow;
+      };
+    }
+
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (prefersReduced) return;
 
@@ -17,13 +31,8 @@ export function useSmoothScroll(paused = false): void {
       smoothWheel: true,
       wheelMultiplier: 0.95,
       touchMultiplier: 1.5,
+      prevent: (node) => Boolean(node?.closest?.('[data-lenis-prevent]')),
     });
-
-    if (paused) {
-      lenis.stop();
-    } else {
-      lenis.start();
-    }
 
     let rafId = 0;
     const raf = (time: number) => {

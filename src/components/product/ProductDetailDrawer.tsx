@@ -135,11 +135,12 @@ export function ProductDetailDrawer({
 
           {/* Slide-Over Panel */}
           <motion.aside
+            data-lenis-prevent
             initial={{ x: '100%' }}
             animate={{ x: 0 }}
             exit={{ x: '100%' }}
             transition={{ type: 'spring', stiffness: 340, damping: 34 }}
-            className="relative z-10 flex h-full w-full max-w-2xl flex-col overflow-hidden bg-[#EFEAE1] text-[#141416] shadow-2xl"
+            className="relative z-10 flex h-dvh max-h-dvh w-full max-w-2xl flex-col overflow-hidden bg-[#EFEAE1] text-[#141416] shadow-2xl"
           >
             {/* Sticky Top Control Bar (Prev / Next across 70 items + Close) */}
             <div className="flex items-center justify-between border-b border-[#D4CDC0] bg-[#EFEAE1] px-5 py-3.5 sm:px-7">
@@ -199,7 +200,11 @@ export function ProductDetailDrawer({
             </div>
 
             {/* Scrollable Body (Uniform Seamless Background — Zero Inner Box!) */}
-            <div className="flex-1 overflow-y-auto overscroll-contain px-5 py-6 sm:px-8">
+            <div
+              data-lenis-prevent
+              onWheel={(e) => e.stopPropagation()}
+              className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 py-6 sm:px-8"
+            >
               {/* Frameless Large Cutout on Uniform #EFEAE1 Canvas */}
               <div className="relative flex h-64 w-full items-center justify-center sm:h-80">
                 <div
