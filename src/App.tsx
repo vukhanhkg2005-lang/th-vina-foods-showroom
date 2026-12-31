@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Sliders } from 'lucide-react';
 import { CatalogListDirectory } from '@/components/catalog/CatalogListDirectory';
 import {
   type HeroFilterJumpPayload,
@@ -84,16 +85,8 @@ export function App() {
 
       <Navbar
         company={company}
-        productCount={products.length}
         quoteCount={quoteStats.totalUnits}
-        syncState={syncState}
-        activeSheetId={activeSheetId}
-        syncError={errorMessage}
-        onConnectSheet={connectSheet}
-        onDisconnectSheet={disconnectSheet}
-        onRefreshSheet={refreshFromSheet}
         onOpenQuoteDrawer={() => setQuoteDrawerOpen(true)}
-        onOpenStudio={IS_STUDIO_ENABLED ? () => setStudioOpen(true) : undefined}
       />
 
       <main id="main-content">
@@ -162,14 +155,34 @@ export function App() {
       />
 
       {IS_STUDIO_ENABLED && (
-        <LocalCatalogStudio
-          open={studioOpen}
-          allProducts={allProducts}
-          categories={categories}
-          company={company}
-          onClose={() => setStudioOpen(false)}
-          onApplyChanges={applyStudioChanges}
-        />
+        <>
+          {!studioOpen && !selectedProduct && !quoteDrawerOpen && (
+            <button
+              type="button"
+              onClick={() => setStudioOpen(true)}
+              className="fixed bottom-4 left-4 z-40 inline-flex items-center gap-1.5 border border-white/15 bg-[#141416]/90 px-3 py-2 text-xs font-semibold text-[#EAE5DC] shadow-lg backdrop-blur-md transition-colors hover:border-[#D95D24] hover:bg-[#D95D24] hover:text-white"
+              title="Quản trị sản phẩm & kết nối Google Sheets (Chỉ hiện trên localhost)"
+            >
+              <Sliders aria-hidden="true" className="h-3.5 w-3.5 text-[#FF7A3D]" />
+              <span>Quản lý SP</span>
+            </button>
+          )}
+
+          <LocalCatalogStudio
+            open={studioOpen}
+            allProducts={allProducts}
+            categories={categories}
+            company={company}
+            syncState={syncState}
+            activeSheetId={activeSheetId}
+            syncError={errorMessage}
+            onConnectSheet={connectSheet}
+            onDisconnectSheet={disconnectSheet}
+            onRefreshSheet={refreshFromSheet}
+            onClose={() => setStudioOpen(false)}
+            onApplyChanges={applyStudioChanges}
+          />
+        </>
       )}
     </div>
   );

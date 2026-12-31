@@ -11,11 +11,14 @@ import {
   ImagePlus,
   Pencil,
   Plus,
+  RefreshCw,
   Search,
   Trash2,
+  Unplug,
   X,
 } from 'lucide-react';
 import { ProductImage } from '@/components/common/ProductImage';
+import type { SyncState } from '@/services/sheetSync';
 import type {
   Category,
   CompanyConfig,
@@ -37,6 +40,12 @@ interface LocalCatalogStudioProps {
   allProducts: Product[];
   categories: Category[];
   company: CompanyConfig;
+  syncState: SyncState;
+  activeSheetId: string;
+  syncError?: string;
+  onConnectSheet: (input: string) => Promise<boolean>;
+  onDisconnectSheet: () => void;
+  onRefreshSheet: () => Promise<void>;
   onClose: () => void;
   onApplyChanges: (nextProducts: Product[], nextCompany: CompanyConfig) => void;
 }
@@ -117,6 +126,12 @@ export function LocalCatalogStudio({
   allProducts,
   categories,
   company,
+  syncState,
+  activeSheetId,
+  syncError,
+  onConnectSheet,
+  onDisconnectSheet,
+  onRefreshSheet,
   onClose,
   onApplyChanges,
 }: LocalCatalogStudioProps) {
@@ -132,6 +147,11 @@ export function LocalCatalogStudio({
   const [statusToast, setStatusToast] = useState<string>('');
   const [savingDisk, setSavingDisk] = useState(false);
   const [uploadingImg, setUploadingImg] = useState(false);
+  const [sheetUrlInput, setSheetUrlInput] = useState(activeSheetId);
+
+  useEffect(() => {
+    setSheetUrlInput(activeSheetId);
+  }, [activeSheetId]);
 
   useEffect(() => {
     setCompanyDraft(company);
@@ -539,6 +559,71 @@ export function LocalCatalogStudio({
                       <Check aria-hidden="true" className="h-4 w-4" />
                       <span>Áp dụng cấu hình công ty</span>
                     </button>
+                  </div>
+
+                  {/* Live Google Sheets Connector integrated cleanly inside Studio */}
+                  <div className="mt-6 border-t border-[#D4CDC0] pt-5">
+                    <div className="text-sm font-bold text-[#141416]">
+                      Kết nối thử &amp; Đồng bộ trực tiếp từ Google Sheets
+                    </div>
+                    <p className="mt-1 text-xs text-[#5A564F]">
+                      Dán link Google Sheets (đã bật quyền &ldquo;Ai có liên kết đều có thể XEM&rdquo;) để kiểm tra đồng bộ tức thì.
+                    </p>
+                    <div className="mt-2.5 flex flex-col gap-2 sm:flex-row">
+                      <input
+                        type="text"
+                        value={sheetUrlInput}
+                        onChange={(e) => setSheetUrlInput(e.target.value)}
+                        placeholder="Dán link Google Sheets hoặc SHEET_ID…"
+                        className="flex-1 border border-[#C6BEB0] bg-white px-3 py-2 font-mono text-xs"
+                      />
+                      <div className="flex items-center gap-2">
+                        <button
+                          type="button"
+                          disabled={syncState === 'syncing'}
+                          onClick={async () => {
+                            if (!sheetUrlInput.trim()) return;
+                            const ok = await onConnectSheet(sheetUrlInput.trim());
+                            if (ok) showToast('✓ Đã đồng bộ dữ liệu trực tiếp từ Google Sheets!');
+                          }}
+                          className="inline-flex items-center gap-1.5 bg-[#D95D24] px-4 py-2 text-xs font-semibold text-white hover:bg-[#C04D18]"
+                        >
+                          <RefreshCw
+                            aria-hidden="true"
+                            className={`h-3.5 w-3.5 ${syncState === 'syncing' ? 'animate-spin' : ''}`}
+                          />
+                          <span>Đồng bộ ngay</span>
+                        </button>
+                        {activeSheetId && (
+                          <>
+                            <button
+                              type="button"
+                              onClick={() => void onRefreshSheet()}
+                              className="border border-[#C6BEB0] bg-white px-3 py-2 text-xs font-semibold"
+                            >
+                              Làm mới
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() => {
+                                setSheetUrlInput('');
+                                onDisconnectSheet();
+                                showToast('Đã ngắt kết nối Sheets, quay về dữ liệu gốc.');
+                              }}
+                              className="inline-flex items-center gap-1 border border-rose-300 bg-white px-3 py-2 text-xs font-semibold text-rose-700"
+                            >
+                              <Unplug aria-hidden="true" className="h-3.5 w-3.5" />
+                              <span>Ngắt</span>
+                            </button>
+                          </>
+                        )}
+                      </div>
+                    </div>
+                    {syncError && (
+                      <p className="mt-2 bg-amber-100 px-3 py-1.5 text-xs text-amber-900">
+                        {syncError}
+                      </p>
+                    )}
                   </div>
                 </form>
               ) : editingMode !== 'none' ? (
