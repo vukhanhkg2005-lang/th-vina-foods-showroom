@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useState } from 'react';
-import { motion } from 'motion/react';
 import {
   ArrowUpRight,
   Check,
@@ -173,28 +172,28 @@ export function CatalogListDirectory({
     searchQuery.trim() !== '';
 
   return (
-    <section id="danh-muc" className="scroll-mt-20 bg-[#EFEAE1] py-14 sm:py-20">
-      <div className="mx-auto max-w-[1400px] px-4 sm:px-8">
-        {/* Section Title + Live Counter */}
-        <div className="flex flex-col justify-between gap-4 border-b border-[#D4CDC0] pb-6 lg:flex-row lg:items-end">
+    <section id="danh-muc" className="scroll-mt-24 bg-[#FBF9F3] py-14 sm:py-20">
+      <div className="mx-auto max-w-[1340px] px-4 sm:px-6">
+        {/* Section Title + Rounded Search & View Capsule */}
+        <div className="flex flex-col justify-between gap-4 border-b border-[#E6DEC8] pb-6 lg:flex-row lg:items-end">
           <div>
-            <div className="tabular-specs text-xs font-semibold tracking-wider uppercase text-[#D95D24]">
-              DANH MỤC ĐẦY ĐỦ · {products.length} THIẾT BỊ RIÊNG BIỆT
-            </div>
-            <h2 className="mt-1 font-industrial text-4xl font-extrabold tracking-wide uppercase text-[#141416] sm:text-5xl">
+            <span className="tabular-specs inline-flex items-center rounded-full bg-[#DCEAF8] px-3 py-1 text-xs font-bold text-[#1F4368]">
+              Danh mục đầy đủ · {products.length} thiết bị riêng biệt
+            </span>
+            <h2 className="mt-2.5 font-display text-3xl font-extrabold tracking-tight text-[#24160E] sm:text-4xl">
               Bảng tra cứu &amp; chọn máy trực tiếp
             </h2>
-            <p className="mt-2 max-w-2xl text-sm text-[#5A564F]">
-              Mỗi thiết bị sử dụng đúng hình ảnh thực tế từ Catalog — bấm vào bất kỳ máy nào trong {products.length} mẫu bên dưới để xem trọn bộ thông số kỹ thuật, chọn quy cách và nhận báo giá.
+            <p className="mt-1.5 max-w-2xl text-xs leading-relaxed text-[#625246] sm:text-sm">
+              Mỗi thiết bị sử dụng đúng hình ảnh thực tế tách nền từ Catalog — chạm vào bất kỳ máy nào bên dưới để xem thông số, chọn quy cách và nhận báo giá.
             </p>
           </div>
 
-          {/* Search + View Toggle */}
+          {/* Pill Search + Pill View Switcher */}
           <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center">
             <div className="relative min-w-[260px] sm:w-80">
               <Search
                 aria-hidden="true"
-                className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-[#6F6A61]"
+                className="pointer-events-none absolute top-1/2 left-4 h-4 w-4 -translate-y-1/2 text-[#625246]"
               />
               <input
                 type="search"
@@ -204,33 +203,33 @@ export function CatalogListDirectory({
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Tìm tên máy, mã YXD, HS-20, 30 lít…"
-                className="w-full border border-[#C6BEB0] bg-[#F7F4ED] py-2.5 pr-9 pl-10 text-sm text-[#141416] placeholder:text-[#857F75] focus:border-[#141416]"
+                className="w-full rounded-full border border-[#D4E3F3] bg-white py-2.5 pr-9 pl-10 text-sm text-[#24160E] shadow-[0_2px_10px_rgba(36,22,14,0.03)] transition-colors placeholder:text-[#8E7D70] focus:border-[#24160E] focus:outline-none"
               />
               {searchQuery && (
                 <button
                   type="button"
                   onClick={() => setSearchQuery('')}
                   aria-label="Xóa từ khóa"
-                  className="absolute top-1/2 right-2.5 -translate-y-1/2 p-1 text-[#6F6A61] hover:text-[#141416]"
+                  className="absolute top-1/2 right-2.5 flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full text-[#625246] hover:bg-[#F4EFE4] hover:text-[#24160E]"
                 >
                   <X className="h-3.5 w-3.5" />
                 </button>
               )}
             </div>
 
-            {/* List vs 2-Col Showcase Switcher */}
+            {/* List vs 2-Col Showcase Capsule */}
             <div
               role="group"
               aria-label="Chế độ hiển thị"
-              className="inline-flex self-start border border-[#C6BEB0] bg-[#E6E0D4] p-0.5 sm:self-auto"
+              className="inline-flex self-start rounded-full bg-[#DCEAF8] p-1 sm:self-auto"
             >
               <button
                 type="button"
                 onClick={() => setViewMode('list')}
-                className={`inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold transition-colors ${
+                className={`inline-flex cursor-pointer items-center gap-1.5 rounded-full px-3.5 py-2 text-xs font-bold transition-colors ${
                   viewMode === 'list'
-                    ? 'bg-[#141416] text-white'
-                    : 'text-[#4E4A43] hover:text-[#141416]'
+                    ? 'bg-[#24160E] text-[#FBF9F3] shadow-xs'
+                    : 'text-[#1F4368] hover:text-[#24160E]'
                 }`}
               >
                 <List aria-hidden="true" className="h-3.5 w-3.5" />
@@ -239,10 +238,10 @@ export function CatalogListDirectory({
               <button
                 type="button"
                 onClick={() => setViewMode('grid2')}
-                className={`inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold transition-colors ${
+                className={`inline-flex cursor-pointer items-center gap-1.5 rounded-full px-3.5 py-2 text-xs font-bold transition-colors ${
                   viewMode === 'grid2'
-                    ? 'bg-[#141416] text-white'
-                    : 'text-[#4E4A43] hover:text-[#141416]'
+                    ? 'bg-[#24160E] text-[#FBF9F3] shadow-xs'
+                    : 'text-[#1F4368] hover:text-[#24160E]'
                 }`}
               >
                 <LayoutGrid aria-hidden="true" className="h-3.5 w-3.5" />
@@ -252,13 +251,13 @@ export function CatalogListDirectory({
           </div>
         </div>
 
-        {/* Sticky Interactive 12-Category Filter Bar + Voltage Filter */}
-        <div className="sticky top-[66px] z-30 -mx-4 border-b border-[#D4CDC0] bg-[#EFEAE1]/95 px-4 py-3 backdrop-blur-md sm:-mx-8 sm:px-8">
-          {/* Row 1: Clickable 12 Category Pills */}
+        {/* Sticky 12-Category Pill Bar (High-opacity solid background without backdrop-blur for locked 120fps scrolling) */}
+        <div className="sticky top-[68px] z-30 -mx-4 border-b border-[#E6DEC8] bg-[#FBF9F3]/98 px-4 py-3 shadow-[0_6px_16px_rgba(36,22,14,0.03)] sm:top-[74px] sm:-mx-6 sm:px-6">
+          {/* Row 1: Clickable 12 Category Capsules */}
           <div
             role="tablist"
             aria-label="Lọc theo 12 nhóm thiết bị"
-            className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-2"
+            className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-1.5"
           >
             <button
               role="tab"
@@ -269,22 +268,13 @@ export function CatalogListDirectory({
                 setStageFilter(null);
                 setUseCaseFilter(null);
               }}
-              className={`relative shrink-0 px-3.5 py-2 text-xs font-bold transition-colors ${
+              className={`shrink-0 cursor-pointer rounded-full px-4 py-2 text-xs font-bold transition-colors ${
                 selectedCategory === 'all'
-                  ? 'text-white'
-                  : 'border border-[#CCC4B6] bg-[#F6F3EC] text-[#3E3B35] hover:border-[#141416] hover:text-[#141416]'
+                  ? 'bg-[#24160E] text-[#FBF9F3] shadow-xs'
+                  : 'border border-[#E6DEC8] bg-white text-[#3B261A] hover:border-[#24160E]/30 hover:bg-[#EBF3FC]'
               }`}
             >
-              {selectedCategory === 'all' && (
-                <motion.span
-                  layoutId="active-category-filter"
-                  transition={{ type: 'spring', stiffness: 400, damping: 34 }}
-                  className="absolute inset-0 bg-[#141416]"
-                />
-              )}
-              <span className="relative z-10">
-                Tất cả thiết bị ({products.length})
-              </span>
+              Tất cả thiết bị ({products.length})
             </button>
 
             {categories.map((cat) => {
@@ -301,32 +291,23 @@ export function CatalogListDirectory({
                     setStageFilter(null);
                     setUseCaseFilter(null);
                   }}
-                  className={`relative shrink-0 px-3.5 py-2 text-xs font-semibold transition-colors ${
+                  className={`shrink-0 cursor-pointer rounded-full px-3.5 py-2 text-xs font-bold transition-colors ${
                     isSelected
-                      ? 'text-white'
-                      : 'border border-[#CCC4B6] bg-[#F6F3EC] text-[#3E3B35] hover:border-[#141416] hover:text-[#141416]'
+                      ? 'bg-[#F2C96B] text-[#24160E] shadow-xs'
+                      : 'border border-[#E6DEC8] bg-white text-[#3B261A] hover:border-[#24160E]/30 hover:bg-[#EBF3FC]'
                   }`}
                 >
-                  {isSelected && (
-                    <motion.span
-                      layoutId="active-category-filter"
-                      transition={{ type: 'spring', stiffness: 400, damping: 34 }}
-                      className="absolute inset-0 bg-[#D95D24]"
-                    />
-                  )}
-                  <span className="relative z-10">
-                    {cat.shortName}{' '}
-                    <span className="tabular-specs opacity-80">({count})</span>
-                  </span>
+                  {cat.shortName}{' '}
+                  <span className="tabular-specs opacity-75">({count})</span>
                 </button>
               );
             })}
           </div>
 
-          {/* Row 2: Voltage Hardware Filters & Result Summary */}
-          <div className="mt-2 flex flex-wrap items-center justify-between gap-2 border-t border-[#DFD8CA] pt-2">
+          {/* Row 2: Voltage Capsule Filters & Result Summary */}
+          <div className="mt-2 flex flex-wrap items-center justify-between gap-2 border-t border-[#EDE6D6] pt-2">
             <div className="flex flex-wrap items-center gap-1.5">
-              <span className="mr-1 inline-flex items-center gap-1 text-[11px] font-semibold text-[#6E6960]">
+              <span className="mr-1 inline-flex items-center gap-1 text-[11px] font-semibold text-[#625246]">
                 <SlidersHorizontal aria-hidden="true" className="h-3 w-3" />
                 <span>Nguồn điện:</span>
               </span>
@@ -337,10 +318,10 @@ export function CatalogListDirectory({
                     key={opt.id}
                     type="button"
                     onClick={() => setVoltageFilter(opt.id)}
-                    className={`px-2.5 py-1 text-[11px] font-semibold transition-colors ${
+                    className={`cursor-pointer rounded-full px-3 py-1 text-[11px] font-bold transition-colors ${
                       active
-                        ? 'bg-[#141416] text-white'
-                        : 'bg-[#E4DDD0] text-[#4E4A43] hover:bg-[#D8D0C1] hover:text-[#141416]'
+                        ? 'bg-[#24160E] text-[#FBF9F3]'
+                        : 'bg-[#EBF3FC] text-[#1F4368] hover:bg-[#DCEAF8]'
                     }`}
                   >
                     {opt.label}
@@ -351,41 +332,43 @@ export function CatalogListDirectory({
 
             <div className="flex flex-wrap items-center gap-3 text-xs">
               {stageFilter && (
-                <span className="inline-flex items-center gap-1.5 bg-[#D95D24] px-2.5 py-1 text-[11px] font-bold text-white">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-[#F2C96B] px-3 py-1 text-[11px] font-bold text-[#24160E]">
                   <span>Khâu: {stageFilter.label}</span>
                   <button
                     type="button"
                     onClick={() => setStageFilter(null)}
                     aria-label="Bỏ lọc công đoạn"
+                    className="rounded-full p-0.5 hover:bg-[#24160E]/10"
                   >
                     <X className="h-3 w-3" />
                   </button>
                 </span>
               )}
               {useCaseFilter && (
-                <span className="inline-flex items-center gap-1.5 bg-[#D95D24] px-2.5 py-1 text-[11px] font-bold text-white">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-[#F2C96B] px-3 py-1 text-[11px] font-bold text-[#24160E]">
                   <span>Mô hình: {useCaseFilter.label}</span>
                   <button
                     type="button"
                     onClick={() => setUseCaseFilter(null)}
                     aria-label="Bỏ lọc mô hình"
+                    className="rounded-full p-0.5 hover:bg-[#24160E]/10"
                   >
                     <X className="h-3 w-3" />
                   </button>
                 </span>
               )}
-              <span className="tabular-specs font-medium text-[#5A564F]">
-                Hiển thị <strong className="text-[#141416]">{filteredProducts.length}</strong> /{' '}
+              <span className="tabular-specs font-medium text-[#625246]">
+                Hiển thị <strong className="text-[#24160E]">{filteredProducts.length}</strong> /{' '}
                 {products.length} sản phẩm
               </span>
               {hasActiveFilter && (
                 <button
                   type="button"
                   onClick={resetFilters}
-                  className="inline-flex items-center gap-1 font-semibold text-[#D95D24] hover:underline"
+                  className="inline-flex cursor-pointer items-center gap-1 rounded-full bg-[#F4EFE4] px-2.5 py-1 font-bold text-[#24160E] hover:bg-[#F2C96B]"
                 >
                   <RotateCcw aria-hidden="true" className="h-3 w-3" />
-                  <span>Đặt lại bộ lọc</span>
+                  <span>Đặt lại</span>
                 </button>
               )}
             </div>
@@ -394,44 +377,44 @@ export function CatalogListDirectory({
 
         {/* Empty State */}
         {filteredProducts.length === 0 ? (
-          <div className="my-12 border border-[#D4CDC0] bg-[#E8E2D6] p-10 text-center">
-            <p className="font-display text-base font-bold text-[#141416]">
+          <div className="my-12 rounded-3xl border border-[#E6DEC8] bg-[#F4EFE4] p-10 text-center">
+            <p className="font-display text-base font-bold text-[#24160E]">
               Không tìm thấy thiết bị khớp với bộ lọc hiện tại
             </p>
-            <p className="mt-1 text-xs text-[#5A564F]">
+            <p className="mt-1 text-xs text-[#625246]">
               Thử xóa từ khóa tìm kiếm hoặc chuyển nguồn điện về &ldquo;Mọi nguồn điện&rdquo;.
             </p>
             <button
               type="button"
               onClick={resetFilters}
-              className="mt-4 bg-[#141416] px-4 py-2 text-xs font-semibold text-white hover:bg-[#D95D24]"
+              className="mt-4 cursor-pointer rounded-full bg-[#24160E] px-5 py-2.5 text-xs font-bold text-[#FBF9F3] transition-colors hover:bg-[#3B261A]"
             >
               Xem lại toàn bộ {products.length} thiết bị
             </button>
           </div>
         ) : (
-          /* ALL 70 INDIVIDUAL PRODUCTS GROUPED CLEANLY WITH CLICK-TO-OPEN DETAIL DRAWER */
+          /* ALL 70 INDIVIDUAL PRODUCTS — Pure CSS GPU Hover + content-visibility: auto for 120fps scrolling */
           <div className="mt-8 space-y-12">
             {groupedSections.map(({ category, items }) => (
-              <div key={category.id}>
-                {/* Category Sticky Subheader */}
-                <div className="flex flex-wrap items-baseline justify-between gap-2 border-b-2 border-[#141416] pb-2.5">
-                  <div className="flex items-baseline gap-3">
-                    <span className="tabular-specs text-sm font-bold text-[#D95D24]">
+              <div key={category.id} className="catalog-group-cv">
+                {/* Category Header */}
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#D8CEB8] pb-3">
+                  <div className="flex items-center gap-3">
+                    <span className="tabular-specs inline-flex h-7 w-7 items-center justify-center rounded-full bg-[#F2C96B] text-xs font-extrabold text-[#24160E]">
                       {String(category.order).padStart(2, '0')}
                     </span>
-                    <h3 className="font-industrial text-2xl font-extrabold tracking-wide uppercase text-[#141416] sm:text-3xl">
+                    <h3 className="font-display text-xl font-extrabold tracking-tight text-[#24160E] sm:text-2xl">
                       {category.name}
                     </h3>
                   </div>
-                  <span className="tabular-specs text-xs font-semibold text-[#5A564F]">
-                    {items.length} thiết bị trong nhóm
+                  <span className="tabular-specs rounded-full bg-[#EBF3FC] px-3 py-1 text-xs font-bold text-[#1F4368]">
+                    {items.length} thiết bị
                   </span>
                 </div>
 
                 {viewMode === 'list' ? (
-                  /* MODERN INTERACTIVE LIST VIEW (Unified Seamless Background — Zero Inner Image Boxes!) */
-                  <div className="divide-y divide-[#D4CDC0] border-b border-[#D4CDC0]">
+                  /* MODERN INTERACTIVE LIST VIEW — Unified Seamless Background, Zero Inner Image Boxes, Zero Drop-Shadow Lag */
+                  <div className="mt-2 divide-y divide-[#EAE2D0]">
                     {items.map((item) => {
                       const priceInfo = formatProductPrice(
                         item.price,
@@ -440,9 +423,8 @@ export function CatalogListDirectory({
                       const qtyInQuote = getQuoteQuantity(item.id);
 
                       return (
-                        <motion.article
+                        <article
                           key={item.id}
-                          whileHover="hovered"
                           onClick={() => onSelectProduct(item, filteredProducts)}
                           onKeyDown={(e) => {
                             if (e.key === 'Enter' || e.key === ' ') {
@@ -453,85 +435,75 @@ export function CatalogListDirectory({
                           tabIndex={0}
                           role="button"
                           aria-label={`Xem chi tiết ${item.name} mã ${item.sku}`}
-                          className="group relative grid cursor-pointer grid-cols-1 items-center gap-4 bg-[#EFEAE1] px-2 py-5 transition-colors duration-200 hover:bg-[#E6DFD2] sm:grid-cols-12 sm:gap-6 sm:px-4"
+                          className="group relative grid cursor-pointer grid-cols-1 items-center gap-4 rounded-3xl px-3 py-5 transition-colors duration-150 hover:bg-[#F3EEE2] sm:grid-cols-12 sm:gap-6 sm:px-5"
                         >
-                          {/* Animated Left Accent Bar on Hover */}
-                          <span
-                            aria-hidden="true"
-                            className="pointer-events-none absolute inset-y-0 left-0 w-[3px] origin-center scale-y-0 bg-[#D95D24] transition-transform duration-200 group-hover:scale-y-100"
-                          />
-
-                          {/* Col 1 (3 cols): Individual Product's Own Catalog Cutout — Large & Frameless! */}
+                          {/* Col 1 (3 cols): Individual Product's Own Frameless Cutout on Unified Canvas */}
                           <div className="relative flex h-44 w-full items-center justify-center sm:col-span-3 sm:h-40">
                             <div
                               aria-hidden="true"
-                              className="pointer-events-none absolute bottom-0.5 h-5 w-[58%] rounded-full bg-[radial-gradient(50%_50%_at_50%_50%,rgba(20,20,22,0.22)_0%,rgba(20,20,22,0)_100%)]"
+                              className="pointer-events-none absolute bottom-1 h-5 w-[56%] rounded-full bg-[radial-gradient(50%_50%_at_50%_50%,rgba(36,22,14,0.16)_0%,rgba(36,22,14,0)_100%)]"
                             />
-                            <motion.div
-                              variants={{ hovered: { y: -5, scale: 1.06 } }}
-                              transition={{ type: 'spring', stiffness: 300, damping: 24 }}
-                              className="flex h-full w-full items-center justify-center"
-                            >
+                            <div className="flex h-full w-full items-center justify-center transition-transform duration-200 ease-out group-hover:-translate-y-1.5 group-hover:scale-[1.05]">
                               <ProductImage
                                 src={item.image}
                                 alt={item.name}
                                 fallbackCategorySlug={item.categoryId}
                                 width={420}
                                 height={420}
-                                className="machine-drop-light max-h-full max-w-[92%] object-contain"
+                                className="max-h-full max-w-[92%] object-contain"
                               />
-                            </motion.div>
+                            </div>
                           </div>
 
-                          {/* Col 2 (6 cols): Product Name, SKU, Specs & Variant Count */}
+                          {/* Col 2 (6 cols): Product Name, Pill Badges & Specs */}
                           <div className="min-w-0 sm:col-span-6">
                             <div className="flex flex-wrap items-center gap-2">
-                              <span className="tabular-specs bg-[#141416] px-2 py-0.5 text-[11px] font-semibold text-white">
+                              <span className="tabular-specs rounded-full bg-[#24160E] px-2.5 py-0.5 text-[11px] font-bold text-[#FBF9F3]">
                                 {item.sku}
                               </span>
-                              <span className="inline-flex items-center gap-1 bg-[#E1DAD0] px-2 py-0.5 text-[11px] font-semibold text-[#3B3833]">
-                                <Zap aria-hidden="true" className="h-3 w-3 text-[#D95D24]" />
+                              <span className="inline-flex items-center gap-1 rounded-full bg-[#DCEAF8] px-2.5 py-0.5 text-[11px] font-bold text-[#1F4368]">
+                                <Zap aria-hidden="true" className="h-3 w-3" />
                                 <span className="tabular-specs">{item.voltage}</span>
                               </span>
                               {item.variants && item.variants.length > 1 && (
-                                <span className="border border-[#D95D24]/40 bg-[#D95D24]/10 px-2 py-0.5 text-[11px] font-semibold text-[#B84814]">
+                                <span className="rounded-full bg-[#F2C96B]/45 px-2.5 py-0.5 text-[11px] font-bold text-[#24160E]">
                                   {item.variants.length} tùy chọn quy cách
                                 </span>
                               )}
                             </div>
 
-                            <h4 className="mt-2 font-display text-base font-bold text-[#141416] transition-colors group-hover:text-[#D95D24] sm:text-lg">
+                            <h4 className="mt-2 font-display text-base font-extrabold text-[#24160E] transition-colors group-hover:text-[#1F4368] sm:text-lg">
                               {item.name}
                             </h4>
 
-                            <p className="mt-1 line-clamp-1 text-xs text-[#5A564F]">
+                            <p className="mt-1 line-clamp-1 text-xs text-[#625246]">
                               {item.highlights[0]}
                             </p>
 
                             {/* Inline Key Technical Readout */}
-                            <div className="mt-3 grid grid-cols-3 gap-2 border-t border-[#DCD5C7] pt-2.5 text-xs">
+                            <div className="mt-3 grid grid-cols-3 gap-2 border-t border-[#E6DEC8] pt-2.5 text-xs">
                               <div>
-                                <span className="block text-[10px] text-[#78736A]">
+                                <span className="block text-[10px] text-[#7D6B5D]">
                                   Quy cách / Năng suất
                                 </span>
-                                <span className="font-semibold text-[#141416]">
+                                <span className="font-bold text-[#24160E]">
                                   {item.capacityLabel}
                                 </span>
                               </div>
                               <div>
-                                <span className="block text-[10px] text-[#78736A]">
+                                <span className="block text-[10px] text-[#7D6B5D]">
                                   Công suất
                                 </span>
-                                <span className="tabular-specs font-semibold text-[#141416]">
+                                <span className="tabular-specs font-bold text-[#24160E]">
                                   {item.powerLabel}
                                 </span>
                               </div>
                               <div>
-                                <span className="block text-[10px] text-[#78736A]">
+                                <span className="block text-[10px] text-[#7D6B5D]">
                                   Kích thước (mm)
                                 </span>
                                 <span
-                                  className="tabular-specs block truncate font-semibold text-[#141416]"
+                                  className="tabular-specs block truncate font-bold text-[#24160E]"
                                   title={item.dimensions}
                                 >
                                   {item.dimensions}
@@ -540,28 +512,28 @@ export function CatalogListDirectory({
                             </div>
                           </div>
 
-                          {/* Col 3 (3 cols): Price / Contact Status + Direct Buttons */}
-                          <div className="flex flex-row items-center justify-between gap-3 border-t border-[#DCD5C7] pt-3 sm:col-span-3 sm:flex-col sm:items-end sm:justify-center sm:border-t-0 sm:pt-0">
+                          {/* Col 3 (3 cols): Price / Contact Status + Rounded Pill Actions */}
+                          <div className="flex flex-row items-center justify-between gap-3 border-t border-[#E6DEC8] pt-3 sm:col-span-3 sm:flex-col sm:items-end sm:justify-center sm:border-t-0 sm:pt-0">
                             <div className="sm:text-right">
-                              <span className="block text-[10px] text-[#78736A]">
+                              <span className="block text-[10px] text-[#7D6B5D]">
                                 Báo giá thiết bị
                               </span>
-                              <span className="font-display text-sm font-extrabold text-[#B84814]">
+                              <span className="font-display text-sm font-extrabold text-[#24160E]">
                                 {priceInfo.text}
                               </span>
                             </div>
 
-                            <div className="flex flex-wrap items-center justify-end gap-2">
+                            <div className="flex flex-wrap items-center justify-end gap-1.5">
                               <button
                                 type="button"
                                 onClick={(e) => {
                                   e.stopPropagation();
                                   onAddToQuote(item);
                                 }}
-                                className={`inline-flex items-center gap-1 border px-3 py-2 text-xs font-semibold transition-colors ${
+                                className={`inline-flex cursor-pointer items-center gap-1 rounded-full px-3.5 py-2 text-xs font-bold transition-colors ${
                                   qtyInQuote > 0
-                                    ? 'border-[#D95D24] bg-[#D95D24] text-white hover:bg-[#C04D18]'
-                                    : 'border-[#C6BEB0] bg-[#F7F4ED] text-[#141416] hover:border-[#141416]'
+                                    ? 'bg-[#24160E] text-[#F2C96B]'
+                                    : 'bg-[#F2C96B] text-[#24160E] hover:bg-[#E7B94E]'
                                 }`}
                                 title="Thêm thiết bị này vào Danh sách yêu cầu báo giá"
                               >
@@ -572,7 +544,7 @@ export function CatalogListDirectory({
                                   </>
                                 ) : (
                                   <>
-                                    <Plus aria-hidden="true" className="h-3.5 w-3.5 text-[#D95D24]" />
+                                    <Plus aria-hidden="true" className="h-3.5 w-3.5" />
                                     <span>Báo giá</span>
                                   </>
                                 )}
@@ -581,29 +553,26 @@ export function CatalogListDirectory({
                               <button
                                 type="button"
                                 onClick={(e) => void handleQuickZalo(e, item)}
-                                className="inline-flex items-center gap-1 border border-[#C6BEB0] bg-[#F7F4ED] px-2.5 py-2 text-xs font-semibold text-[#141416] transition-colors hover:border-[#141416]"
+                                className="inline-flex cursor-pointer items-center gap-1 rounded-full bg-[#DCEAF8] px-3 py-2 text-xs font-bold text-[#1F4368] transition-colors hover:bg-[#CBE0F5]"
                                 title="Nhắn Zalo hỏi giá nhanh mẫu này"
                               >
-                                <MessageCircle
-                                  aria-hidden="true"
-                                  className="h-3.5 w-3.5 text-[#D95D24]"
-                                />
+                                <MessageCircle aria-hidden="true" className="h-3.5 w-3.5" />
                                 <span>Zalo</span>
                               </button>
 
-                              <span className="inline-flex items-center gap-1 bg-[#141416] px-3 py-2 text-xs font-semibold text-white transition-colors group-hover:bg-[#D95D24]">
+                              <span className="inline-flex items-center gap-1 rounded-full border border-[#24160E]/15 bg-white px-3 py-2 text-xs font-bold text-[#24160E] transition-colors group-hover:bg-[#24160E] group-hover:text-[#FBF9F3]">
                                 <span>Chi tiết</span>
                                 <ArrowUpRight aria-hidden="true" className="h-3.5 w-3.5" />
                               </span>
                             </div>
                           </div>
-                        </motion.article>
+                        </article>
                       );
                     })}
                   </div>
                 ) : (
-                  /* OPTIONAL 2-COLUMN LARGE SHOWCASE VIEW (Also 100% Frameless & Clickable) */
-                  <div className="grid grid-cols-1 border-r border-b border-[#D4CDC0] md:grid-cols-2">
+                  /* OPTIONAL 2-COLUMN LARGE SHOWCASE VIEW — Soft Rounded Cards with Unified Surface */
+                  <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2">
                     {items.map((item) => {
                       const priceInfo = formatProductPrice(
                         item.price,
@@ -611,9 +580,8 @@ export function CatalogListDirectory({
                       );
                       const qtyInQuote = getQuoteQuantity(item.id);
                       return (
-                        <motion.article
+                        <article
                           key={item.id}
-                          whileHover="hovered"
                           onClick={() => onSelectProduct(item, filteredProducts)}
                           tabIndex={0}
                           role="button"
@@ -623,13 +591,13 @@ export function CatalogListDirectory({
                               onSelectProduct(item, filteredProducts);
                             }
                           }}
-                          className="group flex cursor-pointer flex-col justify-between border-t border-l border-[#D4CDC0] bg-[#EFEAE1] p-6 transition-colors hover:bg-[#E6DFD2]"
+                          className="group flex cursor-pointer flex-col justify-between rounded-[28px] border border-[#E6DEC8] bg-white p-6 shadow-[0_8px_24px_rgba(36,22,14,0.03)] transition-[border-color,box-shadow] duration-200 hover:border-[#24160E]/25 hover:shadow-[0_14px_32px_rgba(36,22,14,0.08)]"
                         >
                           <div className="flex items-center justify-between gap-2">
-                            <span className="tabular-specs bg-[#141416] px-2.5 py-0.5 text-xs font-semibold text-white">
+                            <span className="tabular-specs rounded-full bg-[#24160E] px-3 py-0.5 text-xs font-bold text-[#FBF9F3]">
                               {item.sku}
                             </span>
-                            <span className="tabular-specs text-xs font-semibold text-[#5A564F]">
+                            <span className="tabular-specs rounded-full bg-[#DCEAF8] px-3 py-0.5 text-xs font-bold text-[#1F4368]">
                               {item.voltage} · {item.powerLabel}
                             </span>
                           </div>
@@ -637,33 +605,29 @@ export function CatalogListDirectory({
                           <div className="relative my-6 flex h-56 w-full items-center justify-center">
                             <div
                               aria-hidden="true"
-                              className="pointer-events-none absolute bottom-1 h-6 w-[55%] rounded-full bg-[radial-gradient(50%_50%_at_50%_50%,rgba(20,20,22,0.22)_0%,rgba(20,20,22,0)_100%)]"
+                              className="pointer-events-none absolute bottom-1 h-6 w-[55%] rounded-full bg-[radial-gradient(50%_50%_at_50%_50%,rgba(36,22,14,0.16)_0%,rgba(36,22,14,0)_100%)]"
                             />
-                            <motion.div
-                              variants={{ hovered: { y: -8, scale: 1.05 } }}
-                              transition={{ type: 'spring', stiffness: 280, damping: 22 }}
-                              className="flex h-full w-full items-center justify-center"
-                            >
+                            <div className="flex h-full w-full items-center justify-center transition-transform duration-200 ease-out group-hover:-translate-y-2 group-hover:scale-[1.05]">
                               <ProductImage
                                 src={item.image}
                                 alt={item.name}
                                 fallbackCategorySlug={item.categoryId}
                                 width={540}
                                 height={540}
-                                className="machine-drop-light max-h-full max-w-[90%] object-contain"
+                                className="max-h-full max-w-[90%] object-contain"
                               />
-                            </motion.div>
+                            </div>
                           </div>
 
                           <div>
-                            <h4 className="font-display text-lg font-bold text-[#141416] group-hover:text-[#D95D24]">
+                            <h4 className="font-display text-lg font-extrabold text-[#24160E] group-hover:text-[#1F4368]">
                               {item.name}
                             </h4>
-                            <p className="mt-1 text-xs text-[#5A564F]">
+                            <p className="mt-1 text-xs text-[#625246]">
                               {item.capacityLabel} · {item.dimensions}
                             </p>
-                            <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[#D4CDC0] pt-3">
-                              <span className="text-xs font-extrabold text-[#B84814]">
+                            <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[#EFE9DC] pt-3.5">
+                              <span className="text-xs font-extrabold text-[#24160E]">
                                 {priceInfo.text}
                               </span>
                               <div className="flex items-center gap-2">
@@ -673,10 +637,10 @@ export function CatalogListDirectory({
                                     e.stopPropagation();
                                     onAddToQuote(item);
                                   }}
-                                  className={`inline-flex items-center gap-1 border px-2.5 py-1.5 text-xs font-semibold transition-colors ${
+                                  className={`inline-flex cursor-pointer items-center gap-1 rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors ${
                                     qtyInQuote > 0
-                                      ? 'border-[#D95D24] bg-[#D95D24] text-white'
-                                      : 'border-[#C6BEB0] bg-[#F7F4ED] text-[#141416] hover:border-[#141416]'
+                                      ? 'bg-[#24160E] text-[#F2C96B]'
+                                      : 'bg-[#F2C96B] text-[#24160E] hover:bg-[#E7B94E]'
                                   }`}
                                 >
                                   {qtyInQuote > 0 ? (
@@ -686,20 +650,20 @@ export function CatalogListDirectory({
                                     </>
                                   ) : (
                                     <>
-                                      <Plus aria-hidden="true" className="h-3 w-3 text-[#D95D24]" />
+                                      <Plus aria-hidden="true" className="h-3 w-3" />
                                       <span>Báo giá</span>
                                     </>
                                   )}
                                 </button>
 
-                                <span className="inline-flex items-center gap-1 text-xs font-bold text-[#141416] group-hover:text-[#D95D24]">
+                                <span className="inline-flex items-center gap-1 rounded-full bg-[#EBF3FC] px-3 py-1.5 text-xs font-bold text-[#1F4368] transition-colors group-hover:bg-[#24160E] group-hover:text-[#FBF9F3]">
                                   <span>Chi tiết</span>
                                   <ArrowUpRight aria-hidden="true" className="h-3.5 w-3.5" />
                                 </span>
                               </div>
                             </div>
                           </div>
-                        </motion.article>
+                        </article>
                       );
                     })}
                   </div>

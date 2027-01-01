@@ -52,6 +52,7 @@ export function ProductImage({
       width={width}
       height={height}
       loading={loading}
+      decoding="async"
       fetchPriority={fetchPriority}
       onError={handleError}
       className={className}

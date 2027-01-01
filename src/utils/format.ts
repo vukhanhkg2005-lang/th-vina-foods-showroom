@@ -329,21 +329,21 @@ export function openPrintableQuoteSheet(
   <meta charset="utf-8" />
   <title>Phiếu Yêu Cầu Báo Giá - ${escapeHtml(company.shortBrand)}</title>
   <style>
-    body { font-family: "Segoe UI", Arial, sans-serif; color: #141416; margin: 28px; line-height: 1.45; }
-    .header { display: flex; justify-content: space-between; border-bottom: 2px solid #141416; padding-bottom: 14px; }
+    body { font-family: "Segoe UI", Arial, sans-serif; color: #24160E; margin: 28px; line-height: 1.45; }
+    .header { display: flex; justify-content: space-between; border-bottom: 2px solid #24160E; padding-bottom: 14px; }
     .brand { font-size: 20px; font-weight: 800; letter-spacing: 0.02em; }
-    .sub { font-size: 12px; color: #5A564F; margin-top: 3px; }
+    .sub { font-size: 12px; color: #625246; margin-top: 3px; }
     table { width: 100%; border-collapse: collapse; margin-top: 18px; font-size: 12px; }
-    th { background: #141416; color: #fff; text-align: left; padding: 9px 10px; font-size: 11px; text-transform: uppercase; }
-    td { border-bottom: 1px solid #D4CDC0; padding: 10px; vertical-align: top; }
-    .summary { margin-top: 18px; display: flex; justify-content: space-between; gap: 16px; border: 1px solid #141416; padding: 14px 16px; background: #FAF8F4; font-size: 12.5px; }
-    .offices { margin-top: 22px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; font-size: 11.5px; color: #4A4740; border-top: 1px solid #D4CDC0; padding-top: 14px; }
+    th { background: #24160E; color: #FBF9F3; text-align: left; padding: 9px 10px; font-size: 11px; text-transform: uppercase; }
+    td { border-bottom: 1px solid #E6DEC8; padding: 10px; vertical-align: top; }
+    .summary { margin-top: 18px; display: flex; justify-content: space-between; gap: 16px; border: 1px solid #24160E; border-radius: 12px; padding: 14px 16px; background: #FBF9F3; font-size: 12.5px; }
+    .offices { margin-top: 22px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; font-size: 11.5px; color: #625246; border-top: 1px solid #E6DEC8; padding-top: 14px; }
     @media print { .no-print { display: none; } body { margin: 12mm; } }
   </style>
 </head>
 <body>
   <div class="no-print" style="margin-bottom:16px;display:flex;justify-content:flex-end;gap:8px;">
-    <button onclick="window.print()" style="background:#D95D24;color:#fff;border:0;padding:8px 16px;font-weight:700;cursor:pointer;">In hoặc Lưu PDF</button>
+    <button onclick="window.print()" style="background:#F2C96B;color:#24160E;border:0;border-radius:999px;padding:9px 20px;font-weight:700;cursor:pointer;">In hoặc Lưu PDF</button>
   </div>
   <div class="header">
     <div>
@@ -352,7 +352,7 @@ export function openPrintableQuoteSheet(
       <div class="sub">Hotline / Zalo báo giá: <strong>${escapeHtml(company.hotlineDisplay)}</strong></div>
     </div>
     <div style="text-align:right;">
-      <div style="font-size:16px;font-weight:800;color:#D95D24;">PHIẾU YÊU CẦU BÁO GIÁ</div>
+      <div style="font-size:16px;font-weight:800;color:#1F4368;">PHIẾU YÊU CẦU BÁO GIÁ</div>
       <div class="sub">Ngày lập: ${escapeHtml(dateStr)}</div>
     </div>
   </div>

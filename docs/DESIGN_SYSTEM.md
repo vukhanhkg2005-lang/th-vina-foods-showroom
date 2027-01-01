@@ -1,43 +1,38 @@
-# DESIGN SYSTEM — "Atelier Inox & Nhiệt" (Anti-AI-Slop Industrial Flagship)
+# DESIGN SYSTEM — Hệ 2: "French Patisserie Sky & Butter" (120fps GPU Edition)
 
-Hệ thống thiết kế chuyên biệt cho **CÔNG TY TNHH TH VINA FOODS**, loại bỏ hoàn toàn các khuôn mẫu web đại trà (thẻ trắng bo góc đồng loạt, ảnh sản phẩm đóng khung nền lệch màu) và chắt lọc tinh hoa từ **Devialet**, **Aperture**, **Sonu Studio**, **Cordex**, **Polaroid** và **Work Louder**.
+Hệ thống thiết kế chuyên biệt cho **CÔNG TY TNHH TH VINA FOODS**, thay thế hoàn toàn tông công nghiệp đen-cam góc vuông nặng nề và các bảng màu be/cam đất đại trà bằng tinh thần **Tiệm Bánh Âu Sáng Thoáng (French Patisserie Daylight)** kết hợp hình học bo tròn viên thuốc mềm mại (`rounded-full` & `rounded-[28px]`).
 
 ---
 
 ## 1. Quy Tắc Hình Ảnh Tối Thượng: 100% Frameless Transparent Cutout
-- **Cấm đóng khung nền quanh ảnh sản phẩm:** Toàn bộ 70 ảnh thiết bị và 12 ảnh danh mục được tách nền trong suốt `RGBA WebP` bằng pipeline Hybrid (`IS-Net 1024px` + `Color Decontamination` + `Border-Connected Stainless Protection`).
-- **Cắt sát biên dạng thực (Tight Silhouette Crop):** Cắt bỏ toàn bộ khoảng trống dư quanh máy trước khi xuất file, giúp kích thước hiển thị thực tế của thiết bị phóng lớn gấp **2 – 2.5 lần**.
-- **Đồng nhất mặt nền tuyệt đối:** Dù máy có dáng cao đứng (tủ mát, lò xoay) hay dáng ngang rộng (máy cán bột, lò tầng), máy luôn đặt trực tiếp lên mặt màu nền liên tục của phân khu (`#0D0E10` ở sân khấu Hero, `#E6E0D4` ở sàn trưng bày ngang, `#EFEAE1` ở lưới kiến trúc 12 phân khu), chỉ neo bằng bóng tiếp đất vật lý (`drop-shadow` + `radial floor contact ellipse`).
+- **Cấm đóng khung nền quanh ảnh sản phẩm:** Toàn bộ 70 ảnh thiết bị riêng biệt và 12 ảnh danh mục được tách nền trong suốt `RGBA WebP` đặc ruột 100% (không thủng lỗ bề mặt inox/nhựa trắng).
+- **Cắt sát biên dạng thực (Tight Silhouette Crop):** Cắt bỏ khoảng trống dư quanh máy trước khi xuất file để thiết bị hiển thị lớn, rõ từng chi tiết cơ khí.
+- **Đồng nhất mặt nền tuyệt đối:** Máy luôn đứng trực tiếp trên mặt nền kem sữa đồng nhất của từng dòng/thẻ (`#FBF9F3` hoặc `#FFFFFF`), neo bằng bóng tiếp đất elip `radial-gradient` siêu nhẹ trên GPU (tuyệt đối không dùng `filter: drop-shadow` trên danh sách dài).
 
 ---
 
-## 2. Bảng Màu Kiến Trúc (Architectural Palette)
+## 2. Bảng Màu Hệ 2 — "French Patisserie Sky & Butter"
 
 | Token | Mã Hex | Vai trò sử dụng |
 | :--- | :--- | :--- |
-| `--color-forge` | `#0D0E10` | Sân khấu Hero tràn viền (`100vw`) và Footer pháp lý 2 miền |
-| `--color-canvas` | `#EFEAE1` | Nền đá ấm chủ đạo cho khu vực thông số & ma trận 12 phân khu |
-| `--color-canvas-deep` | `#E6E0D4` | Mặt sàn trưng bày ngang liên hoàn (Showroom Floor Plinth) |
-| `--color-ink` | `#141416` | Chữ tiêu đề & thông số chính (tương phản chuẩn AAA) |
-| `--color-muted` | `#5A564F` | Mô tả kỹ thuật phụ |
-| `--color-amber` | `#D95D24` | Sắc cam thanh nhiệt lò nướng cho điểm nhấn tương tác & CTA Báo Giá |
-| `--color-hairline` | `#D4CDC0` | Đường kẻ kiến trúc mảnh `1px` phân chia bố cục thay cho thẻ hộp |
+| `--color-canvas` | `#FBF9F3` | Nền Kem Sữa Sớm chủ đạo toàn trang (sáng, sạch, tôn chất liệu thép Inox 304) |
+| `--color-canvas-soft` | `#F4EFE4` | Nền Giấy Nến ấm cho khu vực Combo mở tiệm & thanh công cụ chân Drawer |
+| `--color-sky` | `#DCEAF8` | Xanh Trời Sớm cho thanh chọn công đoạn, thẻ thông số điện áp & nút phụ (`#1F4368` ink) |
+| `--color-butter` | `#F2C96B` | Vàng Bơ Croissant cho nút hành động chính (`+ Báo giá`, `Gửi qua Zalo`, tab đang chọn) |
+| `--color-espresso` | `#24160E` | Nâu Cà Phê Rang Đậm thay cho màu đen tuyền — dùng cho chữ chính, viên thuốc SKU, dải băng thông số & Footer |
+| `--color-muted` | `#625246` | Chữ mô tả phụ giàu độ ấm, đạt tương phản đọc tốt |
+| `--color-hairline` | `#E6DEC8` | Đường viền mảnh tự nhiên phân tách danh sách |
 
 ---
 
-## 3. Hệ Thống Typography Công Nghiệp
-- **Industrial Display (`--font-condensed`):** `Barlow Condensed` (`700`, `800`, hỗ trợ đầy đủ dấu tiếng Việt) — Tạo cá tính cơ khí châu Âu mạnh mẽ, thoát hoàn toàn cảm giác mẫu SaaS phổ thông.
-- **Editorial & UI (`--font-sans`):** `Be Vietnam Pro` (`400`, `500`, `600`, `700`) — Thân thiện, rõ nét cho người mua hàng ở mọi độ tuổi.
-- **Technical Readout (`--font-mono`):** `JetBrains Mono` (`500`, `600` kèm `tabular-nums`) — Dùng cho Mã SKU, Điện áp, Công suất, Kích thước và Giá bán.
+## 3. Hình Học Viên Thuốc & Bề Mặt Hữu Cơ (Organic Pill & Capsule Geometry)
+- **Tất cả nút bấm, bộ lọc 12 nhóm máy, ô tìm kiếm, thẻ SKU/điện áp, thanh Header nổi và thanh Phiếu báo giá nổi:** Bo tròn viên thuốc `rounded-full`.
+- **Bệ trưng bày máy trên Hero, thẻ Combo mở tiệm, thẻ thông số và Ngăn kéo chi tiết:** Bo cong mềm `rounded-3xl` đến `rounded-[32px]`.
 
 ---
 
-## 4. Hệ Thống 5 Lớp Motion Chủ Đích (60fps & Tôn Trọng `prefers-reduced-motion`)
-1. **Thermal Scroll Filament:** Sợi chỉ nhiệt cam `2px` trên thanh Header phản hồi mượt tiến độ cuộn toàn trang (`useScroll` + `useSpring`).
-2. **2.5D Mechanical Turntable Hero (*Aperture × Devialet*):**
-   - Vòng chia độ cơ khí SVG `600px` xoay khớp góc `72°` theo từng mẫu máy chủ lực và xoay nhẹ theo thanh cuộn.
-   - Chữ mã máy khổng lồ (`Ghost SKU`) ẩn phía sau thiết bị di chuyển ngược chiều tinh tế (`counter-parallax`) với ảnh máy tách nền phía trước và nguồn sáng spotlight bám theo con trỏ.
-   - Hỗ trợ kéo/vuốt trực tiếp (`drag="x"`) trên sân khấu máy hoặc chọn từ dock 5 thiết bị tách nền bên dưới.
-3. **Tactile Beveled Hardware Keycaps & Rolling Digits (*Work Louder*):** Nút bấm chọn biến thể có gờ nổi vật lý `3px` lún xuống khi nhấn, đồng thời các ô Mã SKU / Công suất / Điện áp trượt cuộn số dọc (`popLayout`).
-4. **Scroll-Velocity Kinetic Ribbon (*Cordex*):** Dải băng thông số kỹ thuật tự động tăng tốc và đảo chiều mượt mà theo vận tốc cuộn chuột thực tế (`useVelocity`).
-5. **Physical Machine Levitation & Viewport Telemetry (*Sonu Studio × Paris Bakery*):** Khi cuộn tới khu vực chỉ số, các con số (`0–300°C`, `-30%`, `304`, `70`) tự động đếm tăng dần kèm thanh đo nhiệt; khi rê chuột vào thiết bị trên sàn trưng bày, thân máy nổi nhẹ `-10px` trong khi bóng đổ dưới chân co giãn chân thực.
+## 4. Kiến Trúc Tối Ưu Tốc Độ Cuộn 120fps (Zero Scroll Bottlenecks)
+1. **Native 120Hz Compositor Scrolling:** Không can thiệp sự kiện `wheel` bằng thư viện JS trên `window`, giữ độ phản hồi tức thì của luồng cuộn GPU gốc trên trình duyệt.
+2. **Loại bỏ 100% Filter Rasterization khi cuộn:** Gỡ bỏ hoàn toàn lớp phủ nhiễu SVG `<feTurbulence>`, gỡ bỏ `filter: drop-shadow(...)` trên 70 ảnh `800×800`, và không đặt `backdrop-blur` trên thanh lọc danh mục dính (`sticky`) đè lên luồng ảnh sản phẩm.
+3. **Browser Viewport Culling (`content-visibility: auto`):** Mỗi nhóm trong 12 nhóm thiết bị sử dụng `.catalog-group-cv` (`content-visibility: auto; contain-intrinsic-size: auto 520px;`) giúp trình duyệt bỏ qua tính toán layout/paint cho các nhóm ngoài khung nhìn.
+4. **Pure CSS GPU Motion:** Dải băng chạy chữ (`@keyframes marqueeScroll` với `translate3d`) và hiệu ứng nâng máy khi rê chuột (`transition-transform`) chạy hoàn toàn trên GPU mà không tiêu tốn `requestAnimationFrame` JS khi cuộn trang.

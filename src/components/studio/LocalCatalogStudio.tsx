@@ -350,7 +350,7 @@ export function LocalCatalogStudio({
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={onClose}
-            className="fixed inset-0 bg-black/70 backdrop-blur-xs"
+            className="fixed inset-0 bg-[#24160E]/50"
           />
 
           <motion.div
@@ -359,22 +359,22 @@ export function LocalCatalogStudio({
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.97, y: 10 }}
             transition={{ duration: 0.22 }}
-            className="relative z-10 flex h-dvh w-full max-w-6xl flex-col overflow-hidden border border-[#2C2F37] bg-[#EFEAE1] text-[#141416] shadow-2xl sm:h-[90dvh]"
+            className="relative z-10 flex h-dvh w-full max-w-6xl flex-col overflow-hidden border border-[#E6DEC8] bg-[#FBF9F3] text-[#24160E] shadow-2xl sm:h-[90dvh] sm:rounded-[32px]"
           >
             {/* Top Bar */}
-            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#D4CDC0] bg-[#141416] px-5 py-3.5 text-[#F4F0E8]">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#3B261A] bg-[#24160E] px-5 py-3.5 text-[#FBF9F3]">
               <div className="flex items-center gap-3">
-                <span className="bg-[#D95D24] px-2 py-0.5 font-mono text-[11px] font-bold text-white">
+                <span className="rounded-full bg-[#F2C96B] px-2.5 py-0.5 font-mono text-[11px] font-bold text-[#24160E]">
                   LOCAL STUDIO
                 </span>
                 <div>
                   <h2
                     id="studio-modal-title"
-                    className="font-display text-sm font-bold text-white sm:text-base"
+                    className="font-display text-sm font-bold text-[#FBF9F3] sm:text-base"
                   >
                     Quản Trị Danh Mục Trực Quan (Không cần đăng nhập — Chỉ mở trên máy của bạn)
                   </h2>
-                  <p className="hidden text-[11px] text-[#9E9990] sm:block">
+                  <p className="hidden text-[11px] text-[#CBBBA8] sm:block">
                     Công cụ này tự động bị gỡ bỏ hoàn toàn khi xuất bản website lên Internet cho khách hàng.
                   </p>
                 </div>
@@ -387,10 +387,10 @@ export function LocalCatalogStudio({
                     setActiveTab('products');
                     setEditingMode('none');
                   }}
-                  className={`px-3 py-1.5 text-xs font-semibold transition-colors ${
+                  className={`cursor-pointer rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors ${
                     activeTab === 'products'
-                      ? 'bg-white text-[#141416]'
-                      : 'bg-white/8 text-[#D6D1C7] hover:bg-white/15'
+                      ? 'bg-[#F2C96B] text-[#24160E]'
+                      : 'bg-white/10 text-[#FBF9F3] hover:bg-white/18'
                   }`}
                 >
                   Sản phẩm ({allProducts.length})
@@ -398,10 +398,10 @@ export function LocalCatalogStudio({
                 <button
                   type="button"
                   onClick={() => setActiveTab('company')}
-                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold transition-colors ${
+                  className={`inline-flex cursor-pointer items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors ${
                     activeTab === 'company'
-                      ? 'bg-white text-[#141416]'
-                      : 'bg-white/8 text-[#D6D1C7] hover:bg-white/15'
+                      ? 'bg-[#F2C96B] text-[#24160E]'
+                      : 'bg-white/10 text-[#FBF9F3] hover:bg-white/18'
                   }`}
                 >
                   <Building2 aria-hidden="true" className="h-3.5 w-3.5" />
@@ -411,7 +411,7 @@ export function LocalCatalogStudio({
                   type="button"
                   onClick={onClose}
                   aria-label="Đóng Local Catalog Studio"
-                  className="ml-1 flex h-8 w-8 items-center justify-center bg-white/10 text-white hover:bg-[#D95D24]"
+                  className="ml-1 flex h-8 w-8 cursor-pointer items-center justify-center rounded-full bg-white/12 text-[#FBF9F3] hover:bg-[#F2C96B] hover:text-[#24160E]"
                 >
                   <X className="h-4 w-4" />
                 </button>
@@ -909,14 +909,14 @@ export function LocalCatalogStudio({
                     <button
                       type="button"
                       onClick={handleOpenCreate}
-                      className="inline-flex items-center justify-center gap-1.5 bg-[#D95D24] px-4 py-2 text-xs font-semibold text-white hover:bg-[#C04D18]"
+                      className="inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-full bg-[#F2C96B] px-4 py-2 text-xs font-bold text-[#24160E] hover:bg-[#E7B94E]"
                     >
                       <Plus aria-hidden="true" className="h-4 w-4" />
                       <span>Thêm sản phẩm mới</span>
                     </button>
                   </div>
 
-                  <div className="mt-4 divide-y divide-[#D4CDC0] border border-[#D4CDC0] bg-[#F7F4ED]">
+                  <div className="mt-4 divide-y divide-[#E6DEC8] overflow-hidden rounded-2xl border border-[#E6DEC8] bg-white">
                     {filteredList.map((item) => {
                       const isHidden = item.status === 'hidden';
                       const pInfo = formatProductPrice(
@@ -1031,10 +1031,10 @@ export function LocalCatalogStudio({
             </div>
 
             {/* Bottom Persist & Export Action Bar */}
-            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#D4CDC0] bg-[#E5DFD3] px-5 py-3.5">
-              <div className="text-xs text-[#5A564F]">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#E6DEC8] bg-[#F4EFE4] px-5 py-3.5">
+              <div className="text-xs text-[#625246]">
                 Tổng số:{' '}
-                <strong className="text-[#141416]">
+                <strong className="text-[#24160E]">
                   {allProducts.filter((p) => p.status === 'active').length} đang hiện
                 </strong>
                 {' / '}
@@ -1046,7 +1046,7 @@ export function LocalCatalogStudio({
                   type="button"
                   disabled={savingDisk}
                   onClick={() => void handlePersistToDisk()}
-                  className="inline-flex items-center gap-1.5 border-b-[3px] border-b-[#8C330C] bg-[#D95D24] px-4 py-2 text-xs font-semibold text-white hover:bg-[#C04D18] disabled:opacity-60"
+                  className="inline-flex cursor-pointer items-center gap-1.5 rounded-full bg-[#F2C96B] px-4 py-2 text-xs font-bold text-[#24160E] hover:bg-[#E7B94E] disabled:opacity-60"
                 >
                   <HardDriveDownload aria-hidden="true" className="h-3.5 w-3.5" />
                   <span>
@@ -1060,9 +1060,9 @@ export function LocalCatalogStudio({
                     downloadGoogleSheetsProductsCsv(allProducts);
                     showToast('✓ Đã xuất file CSV chuẩn 16 cột để Import lên Google Sheets.');
                   }}
-                  className="inline-flex items-center gap-1.5 border border-[#141416] bg-[#141416] px-3.5 py-2 text-xs font-semibold text-white hover:bg-[#2A2D34]"
+                  className="inline-flex cursor-pointer items-center gap-1.5 rounded-full bg-[#24160E] px-4 py-2 text-xs font-bold text-[#FBF9F3] hover:bg-[#3B261A]"
                 >
-                  <FileSpreadsheet aria-hidden="true" className="h-3.5 w-3.5 text-emerald-400" />
+                  <FileSpreadsheet aria-hidden="true" className="h-3.5 w-3.5 text-[#F2C96B]" />
                   <span>Xuất CSV Google Sheets</span>
                 </button>
 
@@ -1072,7 +1072,7 @@ export function LocalCatalogStudio({
                     downloadProductsJson(allProducts);
                     showToast('✓ Đã tải xuống file products.json.');
                   }}
-                  className="inline-flex items-center gap-1.5 border border-[#BDB5A6] bg-[#F7F4ED] px-3.5 py-2 text-xs font-semibold text-[#141416] hover:border-[#141416]"
+                  className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-[#DCEAF8] bg-white px-4 py-2 text-xs font-bold text-[#1F4368] hover:bg-[#DCEAF8]"
                 >
                   <Download aria-hidden="true" className="h-3.5 w-3.5" />
                   <span>Tải products.json</span>

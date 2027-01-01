@@ -138,9 +138,9 @@ export function ProductDetailDrawer({
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.22 }}
+            transition={{ duration: 0.2 }}
             onClick={onClose}
-            className="fixed inset-0 bg-black/60 backdrop-blur-[2px]"
+            className="fixed inset-0 bg-[#24160E]/45"
           />
 
           {/* Slide-Over Panel */}
@@ -149,17 +149,17 @@ export function ProductDetailDrawer({
             initial={{ x: '100%' }}
             animate={{ x: 0 }}
             exit={{ x: '100%' }}
-            transition={{ type: 'spring', stiffness: 340, damping: 34 }}
-            className="relative z-10 flex h-dvh max-h-dvh w-full max-w-2xl flex-col overflow-hidden bg-[#EFEAE1] text-[#141416] shadow-2xl"
+            transition={{ type: 'spring', stiffness: 360, damping: 34 }}
+            className="relative z-10 flex h-dvh max-h-dvh w-full max-w-2xl flex-col overflow-hidden bg-[#FBF9F3] text-[#24160E] shadow-2xl sm:rounded-l-[32px]"
           >
-            {/* Sticky Top Control Bar (Prev / Next across 70 items + Close) */}
-            <div className="flex items-center justify-between border-b border-[#D4CDC0] bg-[#EFEAE1] px-5 py-3.5 sm:px-7">
+            {/* Sticky Top Control Bar */}
+            <div className="flex items-center justify-between border-b border-[#E6DEC8] bg-[#FBF9F3] px-5 py-3.5 sm:px-7">
               <div className="flex items-center gap-3">
-                <span className="tabular-specs rounded bg-[#141416] px-2.5 py-1 text-xs font-semibold text-white">
+                <span className="tabular-specs rounded-full bg-[#24160E] px-3 py-1 text-xs font-bold text-[#FBF9F3]">
                   {displayedSku}
                 </span>
                 {currentIndex >= 0 && (
-                  <span className="tabular-specs text-xs font-medium text-[#5A564F]">
+                  <span className="tabular-specs text-xs font-semibold text-[#625246]">
                     Máy {currentIndex + 1} / {filteredList.length}
                   </span>
                 )}
@@ -179,7 +179,7 @@ export function ProductDetailDrawer({
                         )
                       }
                       aria-label="Xem máy trước đó"
-                      className="flex h-9 w-9 items-center justify-center border border-[#C6BEB0] bg-[#F6F3EC] text-[#141416] transition-colors hover:border-[#141416]"
+                      className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-[#DCEAF8] bg-white text-[#24160E] transition-colors hover:bg-[#DCEAF8]"
                     >
                       <ChevronLeft className="h-4 w-4" />
                     </button>
@@ -191,7 +191,7 @@ export function ProductDetailDrawer({
                         )
                       }
                       aria-label="Xem máy kế tiếp"
-                      className="flex h-9 w-9 items-center justify-center border border-[#C6BEB0] bg-[#F6F3EC] text-[#141416] transition-colors hover:border-[#141416]"
+                      className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-[#DCEAF8] bg-white text-[#24160E] transition-colors hover:bg-[#DCEAF8]"
                     >
                       <ChevronRight className="h-4 w-4" />
                     </button>
@@ -202,32 +202,32 @@ export function ProductDetailDrawer({
                   type="button"
                   onClick={onClose}
                   aria-label="Đóng chi tiết thiết bị"
-                  className="ml-1 flex h-9 w-9 items-center justify-center bg-[#141416] text-white transition-colors hover:bg-[#D95D24]"
+                  className="ml-1 flex h-9 w-9 cursor-pointer items-center justify-center rounded-full bg-[#24160E] text-[#FBF9F3] transition-colors hover:bg-[#3B261A]"
                 >
                   <X className="h-4 w-4" />
                 </button>
               </div>
             </div>
 
-            {/* Scrollable Body (Uniform Seamless Background — Zero Inner Box!) */}
+            {/* Scrollable Body (Uniform Seamless #FBF9F3 Canvas — Zero Inner Image Box) */}
             <div
               data-lenis-prevent
               onWheel={(e) => e.stopPropagation()}
               className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 py-6 sm:px-8"
             >
-              {/* Frameless Large Cutout on Uniform #EFEAE1 Canvas */}
+              {/* Frameless Large Cutout on Uniform #FBF9F3 Canvas */}
               <div className="relative flex h-64 w-full items-center justify-center sm:h-80">
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute bottom-1 h-8 w-[60%] rounded-full bg-[radial-gradient(50%_50%_at_50%_50%,rgba(20,20,22,0.24)_0%,rgba(20,20,22,0)_100%)]"
+                  className="pointer-events-none absolute bottom-1 h-8 w-[60%] rounded-full bg-[radial-gradient(50%_50%_at_50%_50%,rgba(36,22,14,0.18)_0%,rgba(36,22,14,0)_100%)]"
                 />
                 <AnimatePresence mode="wait">
                   <motion.div
                     key={product.id}
-                    initial={{ opacity: 0, scale: 0.94, y: 8 }}
+                    initial={{ opacity: 0, scale: 0.95, y: 8 }}
                     animate={{ opacity: 1, scale: 1, y: 0 }}
-                    exit={{ opacity: 0, scale: 0.95 }}
-                    transition={{ duration: 0.25 }}
+                    exit={{ opacity: 0, scale: 0.96 }}
+                    transition={{ duration: 0.22 }}
                     className="flex h-full w-full items-center justify-center"
                   >
                     <ProductImage
@@ -237,45 +237,45 @@ export function ProductDetailDrawer({
                       loading="eager"
                       width={800}
                       height={800}
-                      className="machine-drop-light max-h-full max-w-[92%] object-contain"
+                      className="max-h-full max-w-[92%] object-contain"
                     />
                   </motion.div>
                 </AnimatePresence>
               </div>
 
               {/* Category & Title */}
-              <div className="mt-5 border-t border-[#D4CDC0] pt-5">
+              <div className="mt-5 border-t border-[#E6DEC8] pt-5">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="text-xs font-semibold tracking-wider uppercase text-[#B84814]">
+                  <span className="rounded-full bg-[#DCEAF8] px-3 py-1 text-xs font-bold text-[#1F4368]">
                     {category?.name || 'Thiết bị công nghiệp'}
                   </span>
-                  <span className="inline-flex items-center gap-1 bg-[#E3DCD0] px-2.5 py-1 text-xs font-semibold text-[#141416]">
-                    <Zap aria-hidden="true" className="h-3.5 w-3.5 text-[#D95D24]" />
+                  <span className="inline-flex items-center gap-1 rounded-full bg-[#F4EFE4] px-3 py-1 text-xs font-bold text-[#24160E]">
+                    <Zap aria-hidden="true" className="h-3.5 w-3.5 text-[#1F4368]" />
                     <span className="tabular-specs">{displayedVoltage}</span>
                   </span>
                 </div>
 
                 <h2
                   id="drawer-product-title"
-                  className="mt-2 font-industrial text-3xl leading-[1.12] font-extrabold uppercase text-[#141416] sm:text-4xl"
+                  className="mt-3 font-display text-2xl leading-[1.2] font-extrabold text-[#24160E] sm:text-3xl"
                 >
                   {product.name}
                 </h2>
 
-                <div className="mt-3 flex flex-wrap items-baseline justify-between gap-2 border-y border-[#D4CDC0] py-3">
-                  <span className="text-xs font-medium text-[#5A564F]">
+                <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-[#F2C96B]/30 px-4 py-3">
+                  <span className="text-xs font-semibold text-[#625246]">
                     Báo giá xuất xưởng / dự án:
                   </span>
-                  <span className="font-display text-lg font-extrabold text-[#D95D24]">
+                  <span className="font-display text-base font-extrabold text-[#24160E] sm:text-lg">
                     {priceInfo.text}
                   </span>
                 </div>
               </div>
 
-              {/* Interactive Variants (Size / Trays / Voltage) */}
+              {/* Interactive Variants (Soft Pill Capsules) */}
               {product.variants && product.variants.length > 0 && (
                 <div className="mt-5">
-                  <div className="mb-2 text-xs font-bold tracking-wider uppercase text-[#5A564F]">
+                  <div className="mb-2 text-xs font-bold text-[#625246]">
                     Chọn cấu hình / quy cách máy:
                   </div>
                   <div className="flex flex-wrap gap-2">
@@ -286,10 +286,10 @@ export function ProductDetailDrawer({
                           key={v.id}
                           type="button"
                           onClick={() => setSelectedVariantId(v.id)}
-                          className={`border px-3.5 py-2 text-xs font-semibold transition-[background-color,border-color,color,transform] duration-100 active:translate-y-[1px] ${
+                          className={`cursor-pointer rounded-full px-4 py-2 text-xs font-bold transition-[background-color,color,transform,border-color] duration-150 active:scale-95 ${
                             active
-                              ? 'border-[#141416] border-b-[3px] bg-[#141416] text-white'
-                              : 'border-[#C6BEB0] border-b-[3px] bg-[#F6F3EC] text-[#141416] hover:border-[#141416]'
+                              ? 'bg-[#24160E] text-[#FBF9F3] shadow-sm'
+                              : 'border border-[#E6DEC8] bg-white text-[#24160E] hover:border-[#24160E]/30 hover:bg-[#EBF3FC]'
                           }`}
                         >
                           {v.label}
@@ -303,8 +303,8 @@ export function ProductDetailDrawer({
               {/* Optional Color Swatches from Catalog */}
               {product.colorSwatches && product.colorSwatches.length > 0 && (
                 <div className="mt-4 flex items-center gap-3">
-                  <span className="text-xs font-semibold text-[#5A564F]">
-                     Tùy chọn màu vỏ:
+                  <span className="text-xs font-semibold text-[#625246]">
+                    Tùy chọn màu vỏ:
                   </span>
                   <div className="flex items-center gap-2">
                     {product.colorSwatches.map((hex, idx) => (
@@ -314,10 +314,10 @@ export function ProductDetailDrawer({
                         onClick={() => setSelectedSwatchIdx(idx)}
                         aria-label={`Màu ${hex}`}
                         style={{ backgroundColor: hex }}
-                        className={`h-6 w-6 rounded-full border transition-transform ${
+                        className={`h-6 w-6 cursor-pointer rounded-full border transition-transform ${
                           selectedSwatchIdx === idx
-                            ? 'scale-110 border-[#D95D24] ring-2 ring-[#D95D24]/40'
-                            : 'border-black/25'
+                            ? 'scale-110 border-[#24160E] ring-2 ring-[#F2C96B]'
+                            : 'border-black/20'
                         }`}
                       />
                     ))}
@@ -328,18 +328,18 @@ export function ProductDetailDrawer({
               {/* Key Highlights */}
               {product.highlights.length > 0 && (
                 <div className="mt-6">
-                  <h3 className="text-xs font-bold tracking-wider uppercase text-[#5A564F]">
+                  <h3 className="text-xs font-bold tracking-wider uppercase text-[#625246]">
                     Đặc điểm vận hành nổi bật
                   </h3>
                   <ul className="mt-2.5 space-y-2">
                     {product.highlights.map((hl) => (
                       <li
                         key={hl}
-                        className="flex items-start gap-2.5 text-sm leading-relaxed text-[#242320]"
+                        className="flex items-start gap-2.5 text-sm leading-relaxed text-[#24160E]"
                       >
                         <span
                           aria-hidden="true"
-                          className="mt-2 h-1.5 w-1.5 shrink-0 bg-[#D95D24]"
+                          className="mt-2 h-2 w-2 shrink-0 rounded-full bg-[#F2C96B]"
                         />
                         <span>{hl}</span>
                       </li>
@@ -348,36 +348,36 @@ export function ProductDetailDrawer({
                 </div>
               )}
 
-              {/* Complete Technical Specification Table from Catalog PDF */}
+              {/* Complete Technical Specification Table */}
               <div className="mt-6">
-                <h3 className="text-xs font-bold tracking-wider uppercase text-[#5A564F]">
+                <h3 className="text-xs font-bold tracking-wider uppercase text-[#625246]">
                   Bảng thông số kỹ thuật chuẩn Catalog
                 </h3>
-                <dl className="mt-2.5 divide-y divide-[#D4CDC0] border-y border-[#D4CDC0]">
+                <dl className="mt-2.5 divide-y divide-[#EFE9DC] rounded-2xl border border-[#E6DEC8] bg-white px-4">
                   <div className="grid grid-cols-12 py-2.5 text-sm">
-                    <dt className="col-span-5 font-medium text-[#5A564F]">Mã sản phẩm</dt>
-                    <dd className="tabular-specs col-span-7 font-semibold text-[#141416]">
+                    <dt className="col-span-5 font-medium text-[#625246]">Mã sản phẩm</dt>
+                    <dd className="tabular-specs col-span-7 font-bold text-[#24160E]">
                       {displayedSku}
                     </dd>
                   </div>
                   <div className="grid grid-cols-12 py-2.5 text-sm">
-                    <dt className="col-span-5 font-medium text-[#5A564F]">Công suất</dt>
-                    <dd className="tabular-specs col-span-7 font-semibold text-[#141416]">
+                    <dt className="col-span-5 font-medium text-[#625246]">Công suất</dt>
+                    <dd className="tabular-specs col-span-7 font-bold text-[#24160E]">
                       {displayedPower}
                     </dd>
                   </div>
                   <div className="grid grid-cols-12 py-2.5 text-sm">
-                    <dt className="col-span-5 font-medium text-[#5A564F]">Kích thước</dt>
-                    <dd className="tabular-specs col-span-7 font-semibold text-[#141416]">
+                    <dt className="col-span-5 font-medium text-[#625246]">Kích thước</dt>
+                    <dd className="tabular-specs col-span-7 font-bold text-[#24160E]">
                       {displayedDimensions}
                     </dd>
                   </div>
                   {product.specs.map((spec) => (
                     <div key={spec.label} className="grid grid-cols-12 py-2.5 text-sm">
-                      <dt className="col-span-5 pr-2 font-medium text-[#5A564F]">
+                      <dt className="col-span-5 pr-2 font-medium text-[#625246]">
                         {spec.label}
                       </dt>
-                      <dd className="col-span-7 font-medium text-[#141416]">
+                      <dd className="col-span-7 font-semibold text-[#24160E]">
                         {spec.value}
                       </dd>
                     </div>
@@ -386,8 +386,8 @@ export function ProductDetailDrawer({
               </div>
             </div>
 
-            {/* Sticky Bottom Contact & Quote Bar */}
-            <div className="border-t border-[#D4CDC0] bg-[#E5DFD3] px-5 py-4 sm:px-8">
+            {/* Sticky Bottom Contact & Quote Capsule Bar */}
+            <div className="border-t border-[#E6DEC8] bg-[#F4EFE4] px-5 py-4 sm:px-8">
               <div className="mb-2.5 flex flex-wrap items-center gap-2">
                 <button
                   type="button"
@@ -396,16 +396,16 @@ export function ProductDetailDrawer({
                     setJustAdded(true);
                     window.setTimeout(() => setJustAdded(false), 1800);
                   }}
-                  className="inline-flex flex-1 items-center justify-center gap-1.5 border border-[#141416] border-b-[3px] bg-[#141416] px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#272A30] active:translate-y-[1px]"
+                  className="inline-flex flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-full bg-[#24160E] px-4 py-2.5 text-xs font-bold text-[#FBF9F3] transition-colors hover:bg-[#3B261A] active:scale-[0.99]"
                 >
                   {justAdded ? (
                     <>
-                      <Check aria-hidden="true" className="h-3.5 w-3.5 text-emerald-400" />
+                      <Check aria-hidden="true" className="h-3.5 w-3.5 text-[#F2C96B]" />
                       <span>Đã thêm mã {displayedSku} vào Phiếu báo giá</span>
                     </>
                   ) : (
                     <>
-                      <Plus aria-hidden="true" className="h-3.5 w-3.5 text-[#F49365]" />
+                      <Plus aria-hidden="true" className="h-3.5 w-3.5 text-[#F2C96B]" />
                       <span>
                         Thêm vào Danh sách báo giá
                         {inQuoteCount > 0 ? ` (Đã có ${inQuoteCount})` : ''}
@@ -421,7 +421,7 @@ export function ProductDetailDrawer({
                       onClose();
                       onOpenQuoteDrawer();
                     }}
-                    className="inline-flex items-center gap-1.5 border border-[#D95D24] bg-[#D95D24]/12 px-3.5 py-2.5 text-xs font-bold text-[#B84814] hover:bg-[#D95D24] hover:text-white"
+                    className="inline-flex cursor-pointer items-center gap-1.5 rounded-full bg-[#DCEAF8] px-4 py-2.5 text-xs font-bold text-[#1F4368] transition-colors hover:bg-[#CBE0F5]"
                   >
                     <ClipboardList aria-hidden="true" className="h-3.5 w-3.5" />
                     <span>Mở phiếu</span>
@@ -429,11 +429,11 @@ export function ProductDetailDrawer({
                 )}
               </div>
 
-              <div className="flex flex-col gap-2.5 sm:flex-row">
+              <div className="flex flex-col gap-2 sm:flex-row">
                 <button
                   type="button"
                   onClick={() => void handleZaloQuote()}
-                  className="inline-flex flex-1 items-center justify-center gap-2 border-b-[3px] border-b-[#8C330C] bg-[#D95D24] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#C04D18] active:translate-y-[1px]"
+                  className="inline-flex flex-1 cursor-pointer items-center justify-center gap-2 rounded-full bg-[#F2C96B] px-5 py-3 text-sm font-bold text-[#24160E] shadow-[0_6px_16px_rgba(242,201,107,0.38)] transition-colors hover:bg-[#E7B94E] active:scale-[0.99]"
                 >
                   <MessageCircle aria-hidden="true" className="h-4 w-4" />
                   <span>Nhận báo giá mã {displayedSku} qua Zalo</span>
@@ -441,9 +441,9 @@ export function ProductDetailDrawer({
 
                 <a
                   href={`tel:${company.hotline}`}
-                  className="inline-flex items-center justify-center gap-2 border border-[#141416] bg-[#141416] px-4 py-3 text-xs font-semibold text-white transition-colors hover:bg-[#2A2C32]"
+                  className="inline-flex items-center justify-center gap-2 rounded-full border border-[#E6DEC8] bg-white px-4 py-3 text-xs font-bold text-[#24160E] transition-colors hover:bg-[#DCEAF8]/50"
                 >
-                  <Phone aria-hidden="true" className="h-3.5 w-3.5 text-[#F49365]" />
+                  <Phone aria-hidden="true" className="h-3.5 w-3.5 text-[#1F4368]" />
                   <span className="tabular-specs">{company.hotlineDisplay}</span>
                 </a>
 
@@ -451,7 +451,7 @@ export function ProductDetailDrawer({
                   type="button"
                   aria-live="polite"
                   onClick={() => void handleCopySpec()}
-                  className="inline-flex items-center justify-center gap-1.5 border border-[#BDB5A6] bg-[#F6F3EC] px-3.5 py-3 text-xs font-semibold text-[#141416] transition-colors hover:border-[#141416]"
+                  className="inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-full bg-[#DCEAF8]/80 px-4 py-3 text-xs font-bold text-[#1F4368] transition-colors hover:bg-[#DCEAF8]"
                 >
                   {copied ? (
                     <>

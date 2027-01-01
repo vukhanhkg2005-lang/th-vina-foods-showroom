@@ -1,16 +1,17 @@
 @import "tailwindcss";
 
 @theme {
-  --color-canvas: #EFEAE1;
-  --color-canvas-deep: #E5DFD3;
-  --color-forge: #0D0E10;
-  --color-forge-elevated: #15171B;
-  --color-forge-line: #24272E;
-  --color-ink: #141416;
-  --color-muted: #5A564F;
-  --color-amber: #D95D24;
-  --color-amber-hover: #C04D18;
-  --color-hairline: #D4CDC0;
+  --color-canvas: #FBF9F3;
+  --color-canvas-soft: #F4EFE4;
+  --color-sky: #DCEAF8;
+  --color-sky-soft: #EBF3FC;
+  --color-sky-ink: #1F4368;
+  --color-butter: #F2C96B;
+  --color-butter-hover: #E7B94E;
+  --color-espresso: #24160E;
+  --color-espresso-soft: #3B261A;
+  --color-muted: #625246;
+  --color-hairline: #E6DEC8;
 
   --font-condensed: "Barlow Condensed", "Plus Jakarta Sans", sans-serif;
   --font-display: "Plus Jakarta Sans", "Be Vietnam Pro", system-ui, sans-serif;
@@ -18,25 +19,21 @@
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
+@keyframes marqueeScroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
 @layer base {
   html {
     font-family: var(--font-sans);
     background-color: var(--color-canvas);
-    color: var(--color-ink);
-    scroll-behavior: auto;
-  }
-
-  html.lenis,
-  html.lenis body {
-    height: auto;
-  }
-
-  .lenis.lenis-smooth {
-    scroll-behavior: auto !important;
-  }
-
-  .lenis.lenis-stopped {
-    overflow: hidden;
+    color: var(--color-espresso);
+    scroll-behavior: smooth;
   }
 
   .tabular-specs {
@@ -49,21 +46,18 @@
     letter-spacing: -0.01em;
   }
 
-  /* Subtle tactile industrial grain overlay (0.03 opacity, zero interaction block) */
-  .grain-overlay {
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  /* Pure GPU-compositor marquee animation (0% JS main-thread cost during scroll) */
+  .gpu-marquee {
+    animation: marqueeScroll 34s linear infinite;
+    will-change: transform;
   }
 
-  /* Realistic grounded contact shadow under frameless transparent machinery */
-  .machine-drop-dark {
-    filter: drop-shadow(0 26px 34px rgba(0, 0, 0, 0.62)) drop-shadow(0 6px 12px rgba(0, 0, 0, 0.45));
+  /* Browser skips off-screen layout & paint across the 70-item catalog for 120fps scrolling */
+  .catalog-group-cv {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 520px;
   }
 
-  .machine-drop-light {
-    filter: drop-shadow(0 20px 24px rgba(24, 22, 18, 0.16)) drop-shadow(0 4px 8px rgba(24, 22, 18, 0.08));
-  }
-
-  /* Hide native scrollbar on horizontal drag showroom rail */
   .no-scrollbar::-webkit-scrollbar {
     display: none;
   }
@@ -73,18 +67,23 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-amber);
+    outline: 2px solid #24160E;
     outline-offset: 2px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .gpu-marquee {
+    animation: none !important;
+  }
   *,
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
   }
 }

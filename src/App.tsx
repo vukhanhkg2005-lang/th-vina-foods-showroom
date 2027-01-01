@@ -58,7 +58,7 @@ export function App() {
     nonce: number;
   } | null>(null);
 
-  // Tạm khóa cuộn trang nền khi đang mở bất kỳ ngăn kéo chi tiết, phiếu báo giá hoặc Local Studio nào
+  // Tạm khóa cuộn trang nền khi đang mở ngăn kéo chi tiết, phiếu báo giá hoặc Local Studio
   useSmoothScroll(Boolean(selectedProduct) || quoteDrawerOpen || studioOpen);
 
   const handleOpenProduct = (product: Product, contextList?: Product[]) => {
@@ -75,10 +75,10 @@ export function App() {
   };
 
   return (
-    <div className="grain-overlay min-h-screen overflow-x-clip bg-[#EFEAE1] text-[#141416]">
+    <div className="min-h-screen overflow-x-clip bg-[#FBF9F3] text-[#24160E]">
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-[#D95D24] focus:px-4 focus:py-2 focus:text-xs focus:font-semibold focus:text-white"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-full focus:bg-[#F2C96B] focus:px-4 focus:py-2 focus:text-xs focus:font-bold focus:text-[#24160E]"
       >
         Bỏ qua đến nội dung chính
       </a>
@@ -160,10 +160,10 @@ export function App() {
             <button
               type="button"
               onClick={() => setStudioOpen(true)}
-              className="fixed bottom-4 left-4 z-40 inline-flex items-center gap-1.5 border border-white/15 bg-[#141416]/90 px-3 py-2 text-xs font-semibold text-[#EAE5DC] shadow-lg backdrop-blur-md transition-colors hover:border-[#D95D24] hover:bg-[#D95D24] hover:text-white"
+              className="fixed bottom-4 left-4 z-40 inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-[#3B261A] bg-[#24160E] px-4 py-2 text-xs font-bold text-[#FBF9F3] shadow-lg transition-colors hover:bg-[#3B261A]"
               title="Quản trị sản phẩm & kết nối Google Sheets (Chỉ hiện trên localhost)"
             >
-              <Sliders aria-hidden="true" className="h-3.5 w-3.5 text-[#FF7A3D]" />
+              <Sliders aria-hidden="true" className="h-3.5 w-3.5 text-[#F2C96B]" />
               <span>Quản lý SP</span>
             </button>
           )}

@@ -1,12 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import {
-  AnimatePresence,
-  motion,
-  useMotionTemplate,
-  useMotionValue,
-  useSpring,
-  useTransform,
-} from 'motion/react';
+import { AnimatePresence, motion } from 'motion/react';
 import { ArrowDown, ArrowDownRight } from 'lucide-react';
 import { ProductImage } from '@/components/common/ProductImage';
 import type { Category, CompanyConfig, Product, UseCaseTag } from '@/types/catalog';
@@ -97,7 +90,6 @@ export function HeroProductionPipeline({
   const [activeIdx, setActiveIdx] = useState<number>(0);
   const [userPaused, setUserPaused] = useState<boolean>(false);
 
-  // Tự chuyển nhẹ nhàng qua 4 bước cho đến khi khách chủ động bấm chọn
   useEffect(() => {
     if (userPaused) return;
     if (
@@ -150,65 +142,33 @@ export function HeroProductionPipeline({
     });
   }, [activeStage, categoryById, categoryCounts, productById, products]);
 
-  // Cursor spotlight nhẹ nhàng tôn bề mặt máy Inox
-  const pointerX = useMotionValue(0);
-  const pointerY = useMotionValue(0);
-  const smoothX = useSpring(pointerX, { stiffness: 110, damping: 26 });
-  const smoothY = useSpring(pointerY, { stiffness: 110, damping: 26 });
-  const spotX = useTransform(smoothX, [-0.5, 0.5], [30, 70]);
-  const spotY = useTransform(smoothY, [-0.5, 0.5], [35, 65]);
-  const ambientGlow = useMotionTemplate`radial-gradient(620px circle at ${spotX}% ${spotY}%, rgba(217, 93, 36, 0.16), rgba(255, 255, 255, 0.04) 45%, rgba(13, 14, 16, 0) 76%)`;
-
   return (
     <section
       id="may-chu-luc"
-      onMouseMove={(e) => {
-        const rect = e.currentTarget.getBoundingClientRect();
-        pointerX.set((e.clientX - rect.left) / rect.width - 0.5);
-        pointerY.set((e.clientY - rect.top) / rect.height - 0.5);
+      style={{
+        backgroundImage:
+          'radial-gradient(640px circle at 88% 12%, rgba(199, 221, 245, 0.58), transparent 65%), radial-gradient(560px circle at 10% 88%, rgba(247, 223, 156, 0.44), transparent 65%)',
       }}
-      onMouseLeave={() => {
-        pointerX.set(0);
-        pointerY.set(0);
-      }}
-      className="relative w-full overflow-hidden bg-[#0D0E10] pt-22 pb-10 text-[#F4F0E8] sm:pt-26 sm:pb-12"
+      className="relative w-full overflow-hidden bg-[#FBF9F3] pt-8 pb-10 text-[#24160E] sm:pt-11 sm:pb-14"
     >
-      <motion.div
-        aria-hidden="true"
-        style={{ background: ambientGlow }}
-        className="pointer-events-none absolute inset-0"
-      />
-
-      <div className="relative z-10 mx-auto max-w-[1360px] px-4 sm:px-8">
-        {/* 1. TIÊU ĐỀ NGẮN GỌN & HƯỚNG DẪN 1 DÒNG DUY NHẤT */}
+      <div className="relative z-10 mx-auto max-w-[1340px] px-4 sm:px-6">
+        {/* 1. Tiêu đề thoáng sáng & chỉ dẫn 1 dòng */}
         <div className="mx-auto max-w-3xl text-center">
-          <h1 className="font-industrial text-3xl leading-[1.12] font-extrabold tracking-wide uppercase text-white sm:text-5xl">
+          <h1 className="font-display text-3xl leading-[1.18] font-extrabold tracking-tight text-balance text-[#24160E] sm:text-5xl">
             Từ mẻ bột đầu tiên đến tủ bánh sáng đèn
           </h1>
-          <p className="mt-2.5 text-xs text-[#A7A298] sm:text-sm">
-            Chọn <strong className="text-white">1 trong 4 công đoạn</strong> bên dưới, sau đó bấm thẳng vào nhóm máy bạn cần xem giá
+          <p className="mt-2.5 text-xs text-[#625246] sm:text-sm">
+            Chọn <strong className="text-[#24160E]">1 trong 4 công đoạn</strong> bên dưới, sau đó chạm vào nhóm máy bạn cần xem báo giá
           </p>
         </div>
 
-        {/* 2. THANH 4 BƯỚC RÕ RÀNG — BẤM ĐỔI CÔNG ĐOẠN */}
-        <div className="mx-auto mt-6 max-w-4xl">
+        {/* 2. Thanh Viên Thuốc (Segmented Pill Capsule) màu Xanh Trời Sớm #DCEAF8 */}
+        <div className="mx-auto mt-6 flex max-w-3xl justify-center">
           <div
             role="tablist"
             aria-label="4 công đoạn làm bánh"
-            className="relative grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3"
+            className="grid w-full grid-cols-2 gap-1.5 rounded-3xl bg-[#DCEAF8] p-1.5 shadow-[inset_0_1px_2px_rgba(31,67,104,0.08)] sm:grid-cols-4 sm:rounded-full"
           >
-            {/* Đường mạch nối 4 bước trên Desktop */}
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute top-1/2 right-10 left-10 hidden h-[2px] -translate-y-1/2 bg-white/10 sm:block"
-            >
-              <motion.div
-                animate={{ scaleX: (activeIdx + 1) / PIPELINE_STAGES.length }}
-                transition={{ duration: 0.45, ease: MECHANICAL_EASE }}
-                className="h-full w-full origin-left bg-gradient-to-r from-[#FF5B22] to-[#F59E0B]"
-              />
-            </div>
-
             {PIPELINE_STAGES.map((stage, idx) => {
               const isActive = idx === activeIdx;
               return (
@@ -221,27 +181,27 @@ export function HeroProductionPipeline({
                     setUserPaused(true);
                     setActiveIdx(idx);
                   }}
-                  className={`relative z-10 flex cursor-pointer items-center justify-center gap-2 border px-3 py-3 text-center transition-colors sm:py-3.5 ${
+                  className={`relative flex cursor-pointer items-center justify-center gap-1.5 rounded-full px-3.5 py-2.5 text-center transition-colors ${
                     isActive
-                      ? 'border-[#FF6B2C] bg-[#1A1D24] text-white shadow-[0_8px_24px_rgba(217,93,36,0.22)]'
-                      : 'border-white/12 bg-[#121418] text-[#9A958C] hover:border-white/28 hover:text-white'
+                      ? 'text-white'
+                      : 'text-[#284B70] hover:text-[#24160E]'
                   }`}
                 >
                   {isActive && (
                     <motion.span
-                      layoutId="hero-step-indicator"
-                      transition={{ type: 'spring', stiffness: 380, damping: 32 }}
-                      className="pointer-events-none absolute inset-x-0 top-0 h-[3px] bg-[#FF6B2C]"
+                      layoutId="hero-patisserie-pill"
+                      transition={{ type: 'spring', stiffness: 400, damping: 32 }}
+                      className="pointer-events-none absolute inset-0 rounded-full bg-[#24160E] shadow-[0_4px_14px_rgba(36,22,14,0.2)]"
                     />
                   )}
                   <span
-                    className={`tabular-specs text-xs font-extrabold ${
-                      isActive ? 'text-[#FF7A3D]' : 'text-[#706B63]'
+                    className={`tabular-specs relative z-10 text-xs font-extrabold ${
+                      isActive ? 'text-[#F2C96B]' : 'text-[#3A6591]'
                     }`}
                   >
                     {stage.step}
                   </span>
-                  <span className="font-display text-xs font-bold sm:text-[13px]">
+                  <span className="relative z-10 font-display text-xs font-bold sm:text-[13px]">
                     {stage.label}
                   </span>
                 </button>
@@ -250,29 +210,21 @@ export function HeroProductionPipeline({
           </div>
         </div>
 
-        {/* 3. SÂN KHẤU 3 NHÓM MÁY TRỰC QUAN — BẤM THẲNG VÀO MÁY ĐỂ XEM DANH SÁCH */}
+        {/* 3. Sân khấu 3 Nhóm Máy Bo Cong Mềm Mại (Soft Rounded Pedestals — Zero Drop-Shadow Lag) */}
         <div className="mt-7">
           <AnimatePresence mode="wait">
             <motion.div
               key={activeStage.id}
-              initial={{ opacity: 0, y: 14 }}
+              initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -10 }}
-              transition={{ duration: 0.36, ease: MECHANICAL_EASE }}
-              className="grid grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-5"
+              exit={{ opacity: 0, y: -8 }}
+              transition={{ duration: 0.28, ease: MECHANICAL_EASE }}
+              className="grid grid-cols-1 gap-4 sm:grid-cols-3 sm:gap-5"
             >
-              {resolvedSlots.map((slot, slotIdx) => (
-                <motion.button
+              {resolvedSlots.map((slot) => (
+                <button
                   key={slot.categoryId}
                   type="button"
-                  whileHover="hovered"
-                  initial={{ opacity: 0, y: 16 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{
-                    duration: 0.38,
-                    delay: slotIdx * 0.05,
-                    ease: MECHANICAL_EASE,
-                  }}
                   onClick={() =>
                     onJumpAndFilter({
                       type: 'category',
@@ -280,57 +232,56 @@ export function HeroProductionPipeline({
                       categoryId: slot.categoryId,
                     })
                   }
-                  className="group relative flex cursor-pointer flex-col items-center justify-between border border-white/10 bg-white/[0.025] px-5 pt-6 pb-5 text-center transition-colors duration-200 hover:border-[#FF6B2C] hover:bg-white/[0.05]"
+                  style={{
+                    backgroundImage:
+                      'linear-gradient(160deg, rgba(220, 234, 248, 0.55) 0%, rgba(255, 255, 255, 0.94) 62%)',
+                  }}
+                  className="group relative flex cursor-pointer flex-col items-center justify-between rounded-[28px] border border-[#CFE1F2] px-5 pt-6 pb-5 text-center shadow-[0_12px_28px_rgba(36,22,14,0.04)] transition-[transform,box-shadow,border-color] duration-200 hover:-translate-y-1 hover:border-[#24160E]/25 hover:shadow-[0_16px_34px_rgba(36,22,14,0.09)]"
                 >
-                  {/* Ảnh máy tách nền cỡ lớn không khung */}
-                  <div className="relative flex h-52 w-full items-center justify-center sm:h-64">
-                    <motion.div
+                  {/* Ảnh máy tách nền cỡ lớn trên phông sáng tự nhiên */}
+                  <div className="relative flex h-52 w-full items-center justify-center sm:h-60">
+                    <div
                       aria-hidden="true"
-                      variants={{ hovered: { scaleX: 0.85, opacity: 0.5 } }}
-                      className="pointer-events-none absolute bottom-1 h-7 w-[60%] rounded-full bg-[radial-gradient(50%_50%_at_50%_50%,rgba(0,0,0,0.85)_0%,rgba(0,0,0,0)_100%)] blur-xs"
+                      className="pointer-events-none absolute bottom-1 h-6 w-[58%] rounded-full bg-[radial-gradient(50%_50%_at_50%_50%,rgba(36,22,14,0.14)_0%,rgba(36,22,14,0)_100%)] transition-transform duration-200 group-hover:scale-90"
                     />
-                    <motion.div
-                      variants={{ hovered: { y: -10, scale: 1.06 } }}
-                      transition={{ type: 'spring', stiffness: 280, damping: 22 }}
-                      className="flex h-full w-full items-center justify-center"
-                    >
+                    <div className="flex h-full w-full items-center justify-center transition-transform duration-200 ease-out group-hover:-translate-y-2 group-hover:scale-[1.04]">
                       <ProductImage
                         src={slot.image}
                         alt={slot.shortName}
                         fallbackCategorySlug={slot.categoryId}
                         loading="eager"
-                        width={520}
-                        height={520}
-                        className="machine-drop-dark max-h-full max-w-[88%] object-contain"
+                        width={500}
+                        height={500}
+                        className="max-h-full max-w-[88%] object-contain"
                       />
-                    </motion.div>
+                    </div>
                   </div>
 
-                  {/* Nhãn Tên Nhóm Máy + Nút Hành Động Gọn Rõ */}
-                  <div className="mt-4 flex w-full items-center justify-between border-t border-white/10 pt-3.5">
-                    <span className="font-display text-base font-bold text-white group-hover:text-[#FF854D]">
+                  {/* Nhãn Tên Nhóm Máy + Viên Thuốc Vàng Bơ Pháp */}
+                  <div className="mt-4 flex w-full items-center justify-between gap-2 pt-2">
+                    <span className="font-display text-base font-extrabold text-[#24160E]">
                       {slot.shortName}
                     </span>
 
-                    <span className="inline-flex items-center gap-1 bg-white/8 px-2.5 py-1 text-xs font-semibold text-[#E5E0D7] transition-colors group-hover:bg-[#D95D24] group-hover:text-white">
-                      <span className="tabular-specs">Xem {slot.count} mẫu</span>
+                    <span className="inline-flex items-center gap-1 rounded-full bg-[#F2C96B] px-3.5 py-1.5 text-xs font-bold text-[#24160E] shadow-[inset_0_1px_0_rgba(255,255,255,0.6)] transition-colors group-hover:bg-[#24160E] group-hover:text-[#FBF9F3]">
+                      <span className="tabular-specs">{slot.count} mẫu</span>
                       <ArrowDownRight aria-hidden="true" className="h-3.5 w-3.5" />
                     </span>
                   </div>
-                </motion.button>
+                </button>
               ))}
             </motion.div>
           </AnimatePresence>
         </div>
 
-        {/* 4. NÚT CUỘN XUỐNG TOÀN BỘ 70 MÁY ĐƠN GIẢN */}
+        {/* 4. Nút cuộn xuống nhẹ nhàng */}
         <div className="mt-6 flex justify-center">
           <a
             href="#danh-muc"
-            className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-[#B5B0A6] transition-colors hover:text-white"
+            className="inline-flex items-center gap-2 rounded-full bg-[#DCEAF8]/80 px-4 py-2 text-xs font-bold text-[#1F4368] transition-colors hover:bg-[#DCEAF8] hover:text-[#24160E]"
           >
-            <span>Hoặc kéo xuống xem toàn bộ {products.length} thiết bị</span>
-            <ArrowDown aria-hidden="true" className="h-3.5 w-3.5 text-[#FF6B2C]" />
+            <span>Xem toàn bộ {products.length} thiết bị bên dưới</span>
+            <ArrowDown aria-hidden="true" className="h-3.5 w-3.5" />
           </a>
         </div>
       </div>

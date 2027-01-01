@@ -1,5 +1,4 @@
 import { useMemo, useState } from 'react';
-import { motion } from 'motion/react';
 import { Check, Layers, Plus, Zap } from 'lucide-react';
 import { ProductImage } from '@/components/common/ProductImage';
 import type { Product } from '@/types/catalog';
@@ -16,7 +15,7 @@ interface ComboPreset {
 const COMBO_PRESETS: ComboPreset[] = [
   {
     id: 'combo-banh-ngot-cafe-220v',
-    badge: 'COMBO 01 · PHỔ BIẾN NHẤT',
+    badge: 'Combo 01 · Tiệm nhỏ & Cafe',
     title: 'Tiệm Bánh Ngọt, Sinh Nhật & Cafe',
     subtitle:
       'Trọn bộ 5 thiết bị cốt lõi vận hành 100% trên điện gia đình 220V — làm cốt bông lan, đánh kem tươi, chà láng bánh sinh nhật và trưng bày kính sấy 5 mặt.',
@@ -31,10 +30,10 @@ const COMBO_PRESETS: ComboPreset[] = [
   },
   {
     id: 'combo-lo-banh-mi-truyen-thong',
-    badge: 'COMBO 02 · NĂNG SUẤT CAO',
+    badge: 'Combo 02 · Năng suất cao',
     title: 'Dây Chuyền Lò Bánh Mì Vỏ Giòn',
     subtitle:
-      'Quy trình khép kín 4 công đoạn chuẩn xưởng bánh mì Việt Nam (80–120 ổ/mẻ): trộn bột Full Inox 10kg, chia tự động 36 phần, vê băng tải dài và nướng đối lưu phun sương 8 khay.',
+      'Quy trình khép kín 4 công đoạn chuẩn xưởng bánh mì Việt Nam (80–120 ổ/mẻ): trộn bột Full Inox 10kg, chia tự động 36 phần, vê băng tải dài và nướng đối lưu 8 khay.',
     voltageBadge: 'Điện 3 Pha 380V',
     items: [
       { productId: 'may-tron-bot-viet-nam-inox-m7i-m10i', variantId: 'm10i', quantity: 1 },
@@ -45,11 +44,11 @@ const COMBO_PRESETS: ComboPreset[] = [
   },
   {
     id: 'combo-bep-banh-bao-thuc-pham',
-    badge: 'COMBO 03 · CHẾ BIẾN & HẤP',
+    badge: 'Combo 03 · Chế biến & Hấp',
     title: 'Xưởng Bánh Bao & Thực Phẩm Hấp',
     subtitle:
       'Tự động hóa từ khâu nhào bột xoắn ốc 2 tốc độ, chia kết hợp vo tròn 30 viên, cán vỏ mịn ngàn lớp đến tủ hấp sống Inox 304 và tủ kính giữ nóng tại quầy.',
-    voltageBadge: '220V / 380V Linh Hoạt',
+    voltageBadge: '220V / 380V Linh hoạt',
     items: [
       { productId: 'may-tron-bot-20l-hs-20', variantId: '220v', quantity: 1 },
       { productId: 'may-chia-bot-vo-tron-30-phan', quantity: 1 },
@@ -124,82 +123,79 @@ export function ComboPresetsSection({
     <section
       id="combo-mo-tiem"
       aria-label="Gợi ý bộ thiết bị mở tiệm chuẩn"
-      className="scroll-mt-20 border-b border-[#D4CDC0] bg-[#E6E0D4] py-14 sm:py-18"
+      className="scroll-mt-24 bg-[#F4EFE4] py-14 sm:py-18"
     >
-      <div className="mx-auto max-w-[1400px] px-4 sm:px-8">
+      <div className="mx-auto max-w-[1340px] px-4 sm:px-6">
         <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
           <div>
-            <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-wider uppercase text-[#D95D24]">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#DCEAF8] px-3 py-1 text-xs font-bold text-[#1F4368]">
               <Layers aria-hidden="true" className="h-3.5 w-3.5" />
-              <span>GỢI Ý CẤU HÌNH ĐỒNG BỘ 1 CHẠM</span>
-            </div>
-            <h2 className="mt-1 font-industrial text-3xl font-extrabold tracking-wide uppercase text-[#141416] sm:text-5xl">
+              <span>Gợi ý cấu hình đồng bộ 1 chạm</span>
+            </span>
+            <h2 className="mt-2.5 font-display text-2xl font-extrabold tracking-tight text-[#24160E] sm:text-4xl">
               Combo thiết bị mở tiệm tiêu chuẩn
             </h2>
           </div>
-          <p className="max-w-md text-xs leading-relaxed text-[#5A564F] sm:text-[13px]">
-            Bấm 1 chạm để nạp trọn bộ dây chuyền gợi ý vào <strong>Phiếu yêu cầu báo giá</strong>, sau đó bạn có thể tự do thêm/bớt từng máy theo nhu cầu thực tế.
+          <p className="max-w-md text-xs leading-relaxed text-[#625246] sm:text-[13px]">
+            Chạm để nạp trọn bộ dây chuyền gợi ý vào <strong>Phiếu yêu cầu báo giá</strong>, sau đó tự do thêm hoặc bớt từng máy.
           </p>
         </div>
 
-        {/* 3 Architectural Hairline Columns — Seamless Uniform Plinth */}
-        <div className="mt-8 grid grid-cols-1 border border-[#CFC7B8] lg:grid-cols-3 lg:divide-x lg:divide-[#CFC7B8]">
+        {/* 3 Soft Rounded Cards (Zero Hard Square Grid Lines) */}
+        <div className="mt-8 grid grid-cols-1 gap-5 lg:grid-cols-3">
           {resolvedCombos.map((combo) => {
             const isLoaded = justLoadedId === combo.id;
             return (
               <article
                 key={combo.id}
-                className="flex flex-col justify-between border-b border-[#CFC7B8] bg-[#EAE4D8] p-6 transition-colors hover:bg-[#E2DBCD] last:border-b-0 lg:border-b-0 sm:p-7"
+                className="flex flex-col justify-between rounded-[28px] border border-[#E6DEC8] bg-[#FBF9F3] p-6 shadow-[0_10px_28px_rgba(36,22,14,0.04)] transition-shadow duration-200 hover:shadow-[0_16px_36px_rgba(36,22,14,0.08)] sm:p-7"
               >
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="tabular-specs text-[11px] font-bold text-[#B84814]">
+                    <span className="rounded-full bg-[#24160E] px-3 py-1 text-[11px] font-bold text-[#F7DF9C]">
                       {combo.badge}
                     </span>
-                    <span className="inline-flex items-center gap-1 bg-[#DCD4C5] px-2.5 py-0.5 text-[11px] font-semibold text-[#141416]">
-                      <Zap aria-hidden="true" className="h-3 w-3 text-[#D95D24]" />
+                    <span className="inline-flex items-center gap-1 rounded-full bg-[#DCEAF8] px-3 py-1 text-[11px] font-bold text-[#1F4368]">
+                      <Zap aria-hidden="true" className="h-3 w-3" />
                       <span>{combo.voltageBadge}</span>
                     </span>
                   </div>
 
-                  <h3 className="mt-2.5 font-industrial text-2xl font-extrabold uppercase text-[#141416] sm:text-3xl">
+                  <h3 className="mt-3.5 font-display text-xl font-extrabold text-[#24160E]">
                     {combo.title}
                   </h3>
-                  <p className="mt-2 text-xs leading-relaxed text-[#5A564F]">
+                  <p className="mt-1.5 text-xs leading-relaxed text-[#625246]">
                     {combo.subtitle}
                   </p>
 
-                  {/* Frameless Lineup of All Real Machines in This Combo */}
-                  <div className="relative my-6 flex h-32 items-end justify-between gap-1.5 border-b border-[#D2CABB] pb-3">
+                  {/* Frameless Machine Lineup on Soft Sky/Cream Plinth */}
+                  <div className="my-5 flex h-32 items-end justify-between gap-1.5 rounded-2xl bg-gradient-to-b from-[#EAF2FB]/70 to-white px-3 py-3">
                     {combo.resolvedMachines.map(({ product, sku }) => (
-                      <motion.div
+                      <div
                         key={product.id}
-                        whileHover={{ y: -6, scale: 1.08 }}
-                        transition={{ type: 'spring', stiffness: 320, damping: 22 }}
                         title={`${product.name} (${sku})`}
-                        className="flex h-28 flex-1 flex-col items-center justify-end"
+                        className="flex h-26 flex-1 flex-col items-center justify-end transition-transform duration-200 hover:-translate-y-1.5"
                       >
                         <ProductImage
                           src={product.image}
                           alt={product.name}
                           fallbackCategorySlug={product.categoryId}
-                          width={180}
-                          height={180}
-                          className="machine-drop-light max-h-22 max-w-full object-contain"
+                          width={160}
+                          height={160}
+                          className="max-h-20 max-w-full object-contain"
                         />
-                        <span className="tabular-specs mt-1.5 max-w-full truncate text-[9px] font-semibold text-[#5A564F]">
+                        <span className="tabular-specs mt-1 max-w-full truncate text-[9px] font-semibold text-[#625246]">
                           {sku}
                         </span>
-                      </motion.div>
+                      </div>
                     ))}
                   </div>
 
-                  {/* Machine Checklist */}
-                  <ul className="space-y-1.5 text-xs text-[#2B2925]">
+                  <ul className="space-y-1.5 text-xs text-[#38271D]">
                     {combo.resolvedMachines.map(({ product, sku }) => (
                       <li key={product.id} className="flex items-center justify-between gap-2">
                         <span className="truncate font-medium">{product.name}</span>
-                        <span className="tabular-specs shrink-0 text-[11px] font-semibold text-[#6E695F]">
+                        <span className="tabular-specs shrink-0 rounded-full bg-[#EFE9DC] px-2 py-0.5 text-[10px] font-semibold text-[#625246]">
                           {sku}
                         </span>
                       </li>
@@ -207,13 +203,13 @@ export function ComboPresetsSection({
                   </ul>
                 </div>
 
-                {/* Power Summary & 1-Tap Load Action */}
-                <div className="mt-6 border-t border-[#CFC7B8] pt-4">
+                {/* Power Summary & Pill CTA */}
+                <div className="mt-6 border-t border-[#EAE2D0] pt-4">
                   <div className="mb-3 flex items-center justify-between text-xs">
-                    <span className="text-[#5A564F]">
-                      Quy mô: <strong className="text-[#141416]">{combo.resolvedMachines.length} thiết bị</strong>
+                    <span className="text-[#625246]">
+                      Quy mô: <strong className="text-[#24160E]">{combo.resolvedMachines.length} thiết bị</strong>
                     </span>
-                    <span className="tabular-specs font-bold text-[#141416]">
+                    <span className="tabular-specs font-bold text-[#24160E]">
                       Tổng tải: ~{combo.totalKw} kW
                     </span>
                   </div>
@@ -221,16 +217,20 @@ export function ComboPresetsSection({
                   <button
                     type="button"
                     onClick={() => handleLoad(combo)}
-                    className="inline-flex w-full items-center justify-center gap-2 border-b-[3px] border-b-black bg-[#141416] px-4 py-3 text-xs font-semibold text-white transition-colors hover:border-b-[#8C330C] hover:bg-[#D95D24] active:translate-y-[1px]"
+                    className={`inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full px-5 py-3 text-xs font-bold shadow-[0_6px_16px_rgba(242,201,107,0.38),inset_0_1px_0_rgba(255,255,255,0.65)] transition-[background-color,transform] duration-150 active:scale-[0.98] ${
+                      isLoaded
+                        ? 'bg-[#24160E] text-[#FBF9F3]'
+                        : 'bg-[#F2C96B] text-[#24160E] hover:bg-[#E7B94E]'
+                    }`}
                   >
                     {isLoaded ? (
                       <>
-                        <Check aria-hidden="true" className="h-4 w-4 text-emerald-400" />
+                        <Check aria-hidden="true" className="h-4 w-4 text-[#F2C96B]" />
                         <span>Đã nạp vào Danh sách báo giá</span>
                       </>
                     ) : (
                       <>
-                        <Plus aria-hidden="true" className="h-4 w-4 text-[#F49365]" />
+                        <Plus aria-hidden="true" className="h-4 w-4" />
                         <span>Nạp bộ {combo.resolvedMachines.length} máy này vào Báo giá</span>
                       </>
                     )}
